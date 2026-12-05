@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beverage Alcohol Trend Monitor</title>
+<style>
+:root{
+  --bg:#f4e9d3; --nav2:#f4e9d3; --card:#fbf5e7; --card2:#f7eede; --dimmer:#ece0c6;
+  --ink:#441a1b; --mut:#7d5f52; --faint:#a08d74;
+  --line:#e3d5b5; --line2:#d0bd96;
+  --coral:#672532; --amber:#b39653; --violet:#7c954f; --em:#21493b;
+  --coral-s:rgba(103,37,50,.08); --amber-s:rgba(179,150,83,.14); --violet-s:rgba(124,149,79,.12); --em-s:rgba(33,73,59,.08);
+  --gold-hi:#c9ad6e; --gold-lo:#8f7433;
+  --grad:linear-gradient(100deg,#a3854a,#c9ad6e 45%,#9c8040 80%);
+  --wine:linear-gradient(150deg,#5a2226,#441a1b 55%,#381517);
+  --serif:"Didot","Bodoni MT","Playfair Display","Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --caps:"Inter","SF Pro Text",system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+/* ---------- night mode ---------- */
+body.dark{
+  --bg:#1d0f11; --nav2:#1d0f11; --card:#2a1417; --card2:#251216; --dimmer:#301a1d;
+  --ink:#f4e9d7; --mut:#c0a690; --faint:#93775f;
+  --line:#4a272b; --line2:#5f3034;
+  --coral-s:rgba(217,188,131,.05); --amber-s:rgba(217,188,131,.08); --violet-s:rgba(124,149,79,.08); --em-s:rgba(124,149,79,.1);
+}
+body.dark{background-image:
+  radial-gradient(1100px 500px at 88% -8%, rgba(179,150,83,.14), transparent 60%),
+  radial-gradient(760px 440px at -12% 4%, rgba(103,37,50,.25), transparent 55%),
+  linear-gradient(180deg,#221214,#1c0e10 60%,#170b0d)}
+body.dark .nav{background:rgba(29,15,17,.86)}
+body.dark .navlinks a.active{background:rgba(42,20,23,.9)}
+*{box-sizing:border-box; margin:0; padding:0}
+body{background:var(--bg); color:var(--ink); font:15px/1.6 var(--caps); padding-bottom:48px;
+  background-image:
+    radial-gradient(1100px 500px at 88% -8%, rgba(201,173,110,.22), transparent 60%),
+    radial-gradient(760px 440px at -12% 4%, rgba(103,37,50,.07), transparent 55%),
+    radial-gradient(900px 600px at 50% 118%, rgba(33,73,59,.05), transparent 60%),
+    linear-gradient(180deg,#f6ecd8,#f2e6cd 55%,#ecdfc4);
+  background-repeat:no-repeat}
+.wrap{max-width:1160px; margin:0 auto; padding:0 24px}
+/* ---------- nav ---------- */
+.nav{position:sticky; top:0; z-index:10; backdrop-filter:blur(14px);
+  background:rgba(246,236,216,.88); border-bottom:1px solid var(--line)}
+.nav::after{content:""; display:block; height:1px; background:linear-gradient(90deg, transparent, #b39653 30%, #b39653 70%, transparent)}
+.nav-in{display:flex; align-items:center; gap:30px; padding:14px 24px; max-width:1160px; margin:0 auto}
+.logo{display:flex; align-items:center; gap:12px; font-family:var(--serif); font-weight:600; font-size:23px; letter-spacing:.02em; color:var(--ink)}
+.logo .mark{width:32px; height:32px; border-radius:50%; background:var(--wine); color:#ecd9a8; font-family:var(--serif);
+  font-size:17px; font-style:italic; display:flex; align-items:center; justify-content:center;
+  box-shadow:0 0 0 1px rgba(179,150,83,.7), 0 0 0 4px rgba(179,150,83,.14)}
+.navlinks{display:flex; gap:10px; margin-left:10px}
+.navlinks a{color:var(--mut); text-decoration:none; font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase;
+  border:2px solid var(--line2); border-radius:8px; padding:7px 15px; background:transparent; transition:all .15s}
+.navlinks a:hover{color:var(--ink); border-color:#b39653; background:rgba(179,150,83,.08)}
+.navlinks a.active{color:var(--ink); border-color:rgba(179,150,83,.7); background:var(--card);
+  box-shadow:0 1px 4px rgba(0,0,0,.12), 0 0 0 2px rgba(179,150,83,.45)}
+.navright{margin-left:auto; display:flex; align-items:center; gap:14px}
+.livechip{display:inline-flex; align-items:center; gap:8px; background:transparent; border:1px solid rgba(179,150,83,.5);
+  border-radius:999px; padding:5px 14px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--mut)}
+.livechip .pulse{width:7px;height:7px;border-radius:50%;background:#7c954f; box-shadow:0 0 0 0 rgba(124,149,79,.5); animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(124,149,79,.45)}70%{box-shadow:0 0 0 7px rgba(124,149,79,0)}100%{box-shadow:0 0 0 0 rgba(124,149,79,0)}}
+/* ---------- hero ---------- */
+.hero{position:relative; padding:72px 58px 66px; border-radius:26px; margin:56px 0 8px; overflow:hidden;
+  background:
+    radial-gradient(700px 340px at 92% -20%, rgba(201,173,110,.18), transparent 60%),
+    radial-gradient(560px 300px at -8% 110%, rgba(120,48,58,.45), transparent 55%),
+    var(--wine);
+  border:1px solid rgba(179,150,83,.55);
+  box-shadow:0 34px 80px rgba(68,26,27,.35), inset 0 0 0 1px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.06)}
+.hero::after{content:""; position:absolute; inset:8px; border:1px solid rgba(201,173,110,.35); border-radius:20px; pointer-events:none}
+.eyebrow{display:inline-flex; align-items:center; gap:12px; font-size:11.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#c9ad6e}
+.eyebrow::before,.eyebrow::after{content:""; width:26px; height:1px; background:linear-gradient(90deg, transparent,#c9ad6e)}
+.eyebrow .dot{display:none}
+h1{font-family:var(--serif); font-size:52px; line-height:1.08; letter-spacing:-.005em; font-weight:500;
+  margin:26px 0 20px; max-width:660px; color:#f6eedb}
+h1 .grad{font-style:italic; background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;
+  animation:sheen 5s ease-in-out infinite}
+@keyframes sheen{0%,100%{filter:brightness(1)}50%{filter:brightness(1.4)}}
+.herocta{display:flex; gap:14px; margin-top:34px}
+.herosub{font-size:13px; color:#cfab9e; font-style:italic; max-width:720px; margin-top:18px; line-height:1.6}
+/* ---------- landing screen ---------- */
+.landhero{text-align:center}
+.landhero .landinner{max-width:780px; margin:0 auto; position:relative; z-index:1}
+.landhero .herocta{justify-content:center}
+.landhero .herosub{margin-left:auto; margin-right:auto}
+.landhero h1{margin-left:auto; margin-right:auto}   /* ui-port-issue8 #5: h1's 660px box left-pinned inside landinner; auto margins center the BOX so text stays centered at every width */
+.landtag{font-size:11.5px; font-style:italic; color:#c9ad6e; margin:28px auto 0; max-width:660px; line-height:1.7}
+.landfloor{margin-top:90px; width:100%; text-align:center; padding:0 0 12px}
+.floorline{display:block; height:1px; width:100%; margin:0 auto 32px;
+  background:linear-gradient(90deg, transparent, rgba(179,150,83,.7) 16%, rgba(179,150,83,.7) 84%, transparent)}
+.flooricons{display:flex; align-items:flex-end; justify-content:space-evenly; gap:16px; width:100%; padding:0 2vw; flex-wrap:nowrap; overflow:hidden}
+@media (max-width:900px){
+  .nav-in{flex-wrap:wrap; gap:16px} .flooricons svg:nth-child(n+10){display:none} }
+@media (max-width:640px){ .flooricons svg:nth-child(n+7){display:none} }
+.flooricons svg{color:#d9bc83; opacity:.85; animation:bob 6s ease-in-out infinite;
+  filter:drop-shadow(0 12px 18px rgba(68,26,27,.2))}
+.flooricons svg:nth-child(odd){animation-delay:-2.8s; opacity:.55; filter:drop-shadow(0 8px 12px rgba(68,26,27,.12))}
+@keyframes bob{0%,100%{transform:translateY(0) scale(1.06)}50%{transform:translateY(-9px) scale(1.12)}}
+.btn{display:inline-flex; align-items:center; gap:9px; border-radius:4px; padding:14px 26px; font-size:12px; font-weight:700;
+  letter-spacing:.16em; text-transform:uppercase; border:1px solid transparent; cursor:pointer; text-decoration:none; transition:transform .15s, box-shadow .15s, background .15s}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--grad); color:#3a1416; box-shadow:0 10px 28px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.4)}
+.btn.primary:hover{transform:translateY(-1px); box-shadow:0 14px 36px rgba(0,0,0,.48), inset 0 1px 0 rgba(255,255,255,.45)}
+.btn.ghost{background:transparent; color:#e8dcc3; border-color:rgba(201,173,110,.6)}
+.btn.ghost:hover{border-color:#c9ad6e; background:rgba(201,173,110,.08)}
+/* ---------- sections ---------- */
+section{margin-top:52px}
+.sechead{display:flex; align-items:center; gap:16px; margin-bottom:20px}
+.sechead h2{font-family:var(--serif); font-size:27px; letter-spacing:.01em; font-weight:500; white-space:nowrap}
+.sechead::before{content:""; width:44px; height:1px; background:linear-gradient(90deg, transparent, #b39653); flex:none}
+.sechead::after{content:"✦"; color:#b39653; font-size:12px; flex:none}
+.seg{display:inline-flex; background:var(--dimmer); border:1px solid var(--line); border-radius:999px; padding:4px; margin-left:auto}
+.seg button{border:1px solid transparent; background:transparent; font:600 11px var(--caps); letter-spacing:.12em; text-transform:uppercase;
+  color:var(--mut); padding:7px 18px; border-radius:999px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; text-align:center}
+.seg button:hover{border-color:var(--line2)}
+.seg button.active{background:var(--card); color:var(--ink); border-color:rgba(179,150,83,.7);
+  box-shadow:0 1px 4px rgba(0,0,0,.12), 0 0 0 2px rgba(179,150,83,.45)}
+/* ---------- trending cards ---------- */
+.trendgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px}
+.tcard{position:relative; background:linear-gradient(180deg,#462023,#3c1a1d); border:1px solid #5f3034; border-radius:18px;
+  padding:26px 26px 22px; box-shadow:0 14px 38px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.04);
+  transition:transform .18s, box-shadow .18s, border-color .18s}
+.tcard::before{content:""; position:absolute; inset:0; border-radius:18px; pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(217,188,131,.15)}
+.tcard::after{content:"✦"; position:absolute; top:14px; right:18px; color:rgba(217,188,131,.5); font-size:10px}
+.tcard:hover{transform:translateY(-4px); box-shadow:0 28px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.06); border-color:#b39653}
+.tcard:hover::before{box-shadow:inset 0 0 0 1px rgba(217,188,131,.38)}
+.tcard .tile{width:52px;height:52px;border-radius:50%;background:rgba(217,188,131,.07); display:flex;
+  align-items:center; justify-content:center; margin-bottom:18px;
+  box-shadow:0 0 0 1px rgba(217,188,131,.55), 0 0 0 5px rgba(217,188,131,.08)}
+.chip{display:inline-flex; align-items:center; gap:7px; font-size:10.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  border-radius:999px; padding:5px 13px; border:1px solid transparent}
+.chip::before{content:""; width:5px;height:5px;border-radius:50%;background:currentColor}
+.chip.buzz{color:#db93a1; background:transparent; border-color:rgba(219,147,161,.45)}
+.chip.rise{color:#d4b472; background:transparent; border-color:rgba(212,180,114,.5)}
+.chip.new{color:#bb93a8; background:transparent; border-color:rgba(187,147,168,.45)}
+.chip.em{color:#e8c27a; background:transparent; border-color:rgba(232,194,122,.5)}
+.chip.ad{color:#9fd3a8; background:transparent; border-color:rgba(159,211,168,.45)}
+.chip.df{color:#8cc4ff; background:transparent; border-color:rgba(140,196,255,.45)}
+.chip.sa{color:#bb93a8; background:transparent; border-color:rgba(187,147,168,.55)}
+.tcard h3{font-family:var(--serif); font-size:21px; font-weight:500; letter-spacing:.005em; margin:14px 0 7px; color:#f4e9d7}
+.tcard p{font-size:13.5px; color:#cfab9e; line-height:1.6; min-height:44px}
+.tcard .sparkrow{display:flex; align-items:center; justify-content:space-between; margin-top:16px; padding-top:16px; border-top:1px solid rgba(217,188,131,.16)}
+.cities{font-size:10.5px; color:#9d7d70; font-weight:600; letter-spacing:.1em; text-transform:uppercase}
+.cities b{color:#cfab9e; font-weight:700}
+/* ---------- city tiles ---------- */
+.citygrid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.city{position:relative; background:linear-gradient(180deg,#3f1b1e,#39171a); border:1px solid #5f3034; border-radius:14px; padding:16px 18px;
+  display:flex; align-items:center; gap:15px; cursor:pointer; transition:transform .15s, box-shadow .15s, border-color .15s;
+  text-align:left; font-family:var(--caps); box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
+.city:hover{transform:translateY(-3px); box-shadow:0 16px 36px rgba(0,0,0,.4); border-color:#b39653}
+.city .cico{width:40px;height:40px;border-radius:50%;background:rgba(217,188,131,.08);display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  box-shadow:0 0 0 1px rgba(217,188,131,.45)}
+.city .cname{font-family:var(--serif); font-weight:600; font-size:17px; color:#f6eedb}
+.city .ckey{font-size:10.5px; color:#cfab9e; letter-spacing:.08em; text-transform:uppercase; margin-top:2px; font-weight:600}
+.city .cnum{margin-left:auto; font-size:10.5px; font-weight:700; letter-spacing:.08em; padding:4px 11px; border-radius:999px;
+  background:transparent; border:1px solid rgba(187,147,168,.5); color:#bb93a8; white-space:nowrap; display:none}
+.city .cnum.show{display:inline-block}
+.city.active{border-color:#b39653; box-shadow:0 0 0 1px rgba(217,188,131,.4)}
+/* ---------- digest ---------- */
+.digest{position:relative; background:linear-gradient(180deg,#462124,#3d1a1d); border:1px solid #5f3034;
+  border-radius:20px; padding:36px 40px; box-shadow:0 16px 44px rgba(0,0,0,.35); overflow:hidden}
+.digest::before{content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--grad)}
+.digest::after{content:"❦"; position:absolute; right:26px; bottom:20px; color:rgba(217,188,131,.45); font-size:17px}
+.digest .dtop{display:flex; align-items:center; justify-content:space-between; margin-bottom:16px}
+.digest h3{font-family:var(--serif); font-size:25px; font-weight:500; letter-spacing:.01em; color:#f4e9d7}
+.digest p{font-family:var(--serif); font-size:17px; color:#cfab9e; max-width:740px; line-height:1.7}
+.digest p b{color:#f6eedb; font-style:italic}
+.digest .more{display:inline-flex; align-items:center; gap:8px; color:#db93a1; font-weight:700; font-size:11.5px;
+  letter-spacing:.14em; text-transform:uppercase; text-decoration:none; margin-top:20px}
+.digest .more:hover{color:#e8dcc3; text-decoration:underline}
+/* ---------- footer ---------- */
+.foot{margin-top:60px; padding-top:24px; border-top:1px solid var(--line); display:flex; justify-content:space-between;
+  gap:16px; flex-wrap:wrap; font-size:11.5px; letter-spacing:.06em; color:var(--faint)}
+.foot b{color:var(--mut); font-weight:700; font-family:var(--serif); font-size:13px; letter-spacing:0}
+@media (max-width:900px){
+  .nav-in{flex-wrap:wrap; gap:16px}
+  .trendgrid,.citygrid{grid-template-columns:1fr 1fr}
+  h1{font-size:40px}
+  .hero{padding:48px 32px}
+}
+@media (max-width:640px){
+  .trendgrid,.citygrid{grid-template-columns:1fr}
+  /* D1 (#14, 2026-11-30): tabs were display:none here — a phone-width
+     session had NO way to reach Review Queue / Operations. Now they wrap
+     to a second row and stay tappable; the nav-in container allows the
+     row to scroll if the labels ever exceed the wrap width. */
+  .nav-in{flex-wrap:wrap}
+  .navlinks{display:flex; flex-wrap:wrap; row-gap:6px; margin-left:0; width:100%}
+  .navlinks a{flex:1 1 auto; text-align:center}
+}
+@media (max-width:520px){
+  body{padding:0 0 30px}
+  .wrap{padding:0 14px}
+  .nav-in{padding:10px 12px; gap:10px}
+  .logo{font-size:19px}
+  .livechip{display:none}
+  .hero{margin:24px 0 0; padding:36px 22px 32px; border-radius:18px}
+  .hero::after{inset:6px; border-radius:13px}
+  h1{font-size:34px; line-height:1.12}
+  .eyebrow{font-size:9.5px; letter-spacing:.09em; gap:8px; flex-wrap:wrap; justify-content:center; text-align:center}
+  .eyebrow::before,.eyebrow::after{width:13px}
+  .herocta{flex-direction:column; gap:10px; margin-top:24px}
+  .btn{justify-content:center; padding:13px 18px}
+  section{margin-top:38px}
+  .sechead{flex-wrap:wrap; gap:10px}
+  .sechead h2{font-size:22px}
+  .seg button{padding:6px 12px}
+  .tcard{padding:20px 18px 18px}
+  .tcard p{min-height:0}
+  .digest{padding:24px 20px}
+  .excard{padding:16px 14px; overflow-x:auto}
+  .extable{min-width:560px}
+  .evhead,.evrow{min-width:560px}
+  .diffrow{gap:12px}
+  .diffrow .tent{width:auto}
+  .tl{min-width:230px}
+  .foot{flex-direction:column; gap:8px}
+}
+.screen{display:none}
+.screen.show{display:block; animation:fadein .28s ease}
+@keyframes fadein{from{opacity:0; transform:translateY(5px)} to{opacity:1; transform:none}}
+.exhead{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin:44px 0 16px}
+.kicker{font-size:10.5px; letter-spacing:.28em; text-transform:uppercase; color:#8f7433; margin-bottom:6px; font-weight:600}
+.extitle{font-family:var(--serif); font-size:31px; font-weight:500; letter-spacing:.01em}
+.exseg{margin-bottom:16px}
+.panel{display:none}
+.panel.show{display:block; animation:fadein .28s ease}
+.excard{background:linear-gradient(180deg,#462023,#3c1a1d); border:1px solid #5f3034; border-radius:18px;
+  padding:22px 24px; box-shadow:0 16px 44px rgba(0,0,0,.3); overflow-x:auto}
+.exint{font-family:var(--serif); font-size:14.5px; color:#cfab9e; margin-bottom:14px; line-height:1.6}
+.extable{width:100%; border-collapse:collapse}
+.extable thead th{font-size:10px; text-transform:uppercase; letter-spacing:.14em; color:#c9ad6e; text-align:left;
+  padding:10px 12px; border-bottom:1px solid rgba(217,188,131,.28); font-weight:700}
+.extable tbody td{padding:13px 12px; border-bottom:1px solid rgba(217,188,131,.10); font-size:13.5px; vertical-align:middle; color:#cfab9e}
+.extable td.life{color:#f4e9d7; font-weight:600}
+.extable tbody tr{cursor:pointer; transition:background .15s}
+.extable tbody tr:hover{background:rgba(217,188,131,.07)}
+.extable tbody tr:last-child td{border-bottom:none}
+.extable .ent{font-family:var(--serif); font-size:16px; color:#f4e9d7; font-weight:600}
+.mono2{font-family:ui-monospace,"Cascadia Code",Consolas,monospace}
+.scorebar{width:110px; height:7px; border-radius:4px; background:rgba(255,255,255,.08); overflow:hidden; display:inline-block; vertical-align:middle; margin-right:9px}
+.scorebar span{display:block; height:100%; border-radius:4px; background:var(--grad)}
+.gapnum{font-size:18px; font-weight:800; color:#f6eedb; font-family:ui-monospace,Consolas,monospace}
+.mini{display:inline-block; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:#cfab9e; border:1px solid rgba(217,188,131,.4); border-radius:999px; padding:2px 9px; margin:2px 4px 2px 0}
+.gapbadge{color:#9fd3a8; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700}
+.drill{color:#d9bc83; font-weight:700; font-size:11px; letter-spacing:.12em; text-transform:uppercase; white-space:nowrap}
+.drill:hover{color:#fff}
+.toolbar{display:flex; gap:10px; align-items:center; margin-bottom:14px; flex-wrap:wrap}
+select{background:#3a171a; border:1px solid var(--line2); color:#f4e9d7; border-radius:9px; padding:7px 11px; font-size:13px; font-family:var(--caps); outline:none}
+.prose{font-family:var(--serif); font-size:15.5px; line-height:1.7; color:#e6d8c2; margin-bottom:16px}
+.prose b{color:#f0c67a; font-weight:600}
+.evhead, .evrow{display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr 1.4fr; gap:10px; padding:9px 12px; align-items:center}
+.evhead{font-size:10px; text-transform:uppercase; letter-spacing:.14em; color:#c9ad6e; border-bottom:1px solid rgba(217,188,131,.3); font-weight:700}
+.evrow{font-size:13px; border-bottom:1px dashed rgba(217,188,131,.13)}
+.evrow:last-child{border-bottom:none}
+.evrow .city{font-family:var(--serif); font-size:14px; color:#f4e9d7; font-weight:600}
+.evrow .tn{color:#cfab9e} .tn.ctx{color:#b9a48e; font-style:italic; font-size:11px}
+.cite{display:block; font-size:12.5px; color:#b9a48e; padding:6px 0 6px 18px; position:relative; border-bottom:1px dashed rgba(217,188,131,.12)}
+.cite:last-of-type{border-bottom:none}
+.cite::before{content:"❝"; position:absolute; left:0; top:5px; color:#c9ad6e}
+.cite a{color:#d9bc83; font-style:italic; text-decoration:none; font-family:var(--serif)}
+.cite a:hover{color:#f4e9d7}
+.cap{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:#c9ad6e; margin:16px 0 8px; font-weight:700}
+.diffrow{display:flex; align-items:center; gap:18px; padding:16px 4px; border-bottom:1px solid rgba(217,188,131,.1); flex-wrap:wrap}
+.diffrow:last-child{border-bottom:none}
+.diffrow .tent{font-family:var(--serif); font-size:16.5px; color:#f4e9d7; width:180px; flex:none; font-weight:600}
+.tl{display:flex; align-items:center; flex:1; min-width:280px}
+.tnode{display:flex; flex-direction:column; align-items:center; gap:5px; z-index:1}
+.tnode .circ{width:13px;height:13px;border-radius:50%;background:var(--wine);border:2px solid #d9bc83;box-shadow:0 0 0 4px rgba(217,188,131,.12)}
+.tnode .wk{font-size:9.5px; letter-spacing:.1em; text-transform:uppercase; color:#c9ad6e; border:1px solid rgba(217,188,131,.35); border-radius:999px; padding:1px 7px; white-space:nowrap}
+.tnode .cname{font-family:var(--serif); font-size:12.5px; color:#f4e9d7; white-space:nowrap}
+.tlink{flex:1; height:2px; min-width:26px; background:linear-gradient(90deg,rgba(217,188,131,.6),rgba(217,188,131,.2))}
+.windowok{color:#9fd3a8; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; white-space:nowrap}
+.windowok b{font-size:12px; font-family:ui-monospace,Consolas,monospace}
+/* ---------- logo dropdown ---------- */
+.nav-in{position:relative}
+.logo{cursor:pointer; user-select:none}
+.dropdown{position:absolute; top:calc(100% + 12px); left:18px; z-index:30; min-width:248px;
+  background:var(--card); border:1px solid rgba(179,150,83,.65); border-radius:14px; padding:8px;
+  box-shadow:0 22px 54px rgba(68,26,27,.28), inset 0 1px 0 rgba(255,255,255,.9); display:none}
+.dropdown.show{display:block; animation:fadein .16s ease}
+.dropdown a{display:flex; align-items:center; gap:11px; padding:9px 11px; border-radius:9px; color:var(--ink);
+  text-decoration:none; font-size:13.5px; font-weight:600}
+.dropdown a:hover{background:rgba(179,150,83,.13)}
+.dropdown a .ic{width:26px;height:26px;border-radius:8px;background:var(--wine); color:#ecd9a8;
+  display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:800; letter-spacing:.02em; flex:none}
+.dropdown .sep{height:1px; background:var(--line); margin:6px 4px}
+.dropdown .cap{font-size:9.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--faint); padding:6px 12px 3px; font-weight:700}
+/* ---------- flags & events badges ---------- */
+.fchip{display:inline-flex; align-items:center; gap:6px; font-size:10.5px; font-weight:700; letter-spacing:.1em;
+  text-transform:uppercase; padding:3px 11px; border-radius:999px; border:1px solid}
+.fchip::before{content:""; width:5px;height:5px;border-radius:50%;background:currentColor}
+.fchip.em{color:#e8c27a; border-color:rgba(232,194,122,.5)}
+.fchip.ad{color:#9fd3a8; border-color:rgba(159,211,168,.45)}
+.fchip.df{color:#8cc4ff; border-color:rgba(140,196,255,.45)}
+.fchip.sa{color:#bb93a8; border-color:rgba(187,147,168,.5)}
+.lvb{display:inline-flex; align-items:center; gap:6px; font-size:10px; font-weight:800; letter-spacing:.08em;
+  text-transform:uppercase; padding:3px 10px; border-radius:7px; border:1px solid}
+.lvb.err{color:#ff8d83; border-color:rgba(255,141,131,.45)}
+.lvb.warn{color:#e8c27a; border-color:rgba(232,194,122,.45)}
+.lvb.info{color:#9fd3a8; border-color:rgba(159,211,168,.4)}
+.seg{flex-wrap:wrap}
+/* ---------- contract elements (UI_OUTPUT_CONTRACT.md) ---------- */
+.dstate{display:inline-flex; border:1px solid var(--line); border-radius:999px; padding:3px; background:var(--dimmer)}
+.dstate button{border:0; background:transparent; color:var(--mut); font:600 10.5px var(--caps); letter-spacing:.1em;
+  text-transform:uppercase; padding:6px 14px; border-radius:999px; cursor:pointer; transition:all .15s}
+.dstate button.active{background:var(--card); color:var(--ink); box-shadow:0 1px 4px rgba(0,0,0,.1), 0 0 0 1px rgba(179,150,83,.4)}
+.statesel{background:#3a171a; border:1px solid var(--line2); color:#f4e9d7; border-radius:9px; padding:8px 12px;
+  font:600 11px var(--caps); letter-spacing:.1em; text-transform:uppercase; cursor:pointer; outline:none; min-width:215px}
+.statesel:focus{border-color:#b39653}
+.statesel option{background:#3a171a; color:#f4e9d7}
+.qdec{background:#3a171a; border:1px solid rgba(201,173,110,.55); color:#f4e9d7; border-radius:8px; padding:6px 10px;
+  font:600 10.5px var(--caps); letter-spacing:.08em; text-transform:uppercase; cursor:pointer; outline:none}
+.qdec:focus{border-color:#b39653}
+.qdec option{background:#3a171a; color:#f4e9d7}
+.qcat{background:#241217; border:1px solid rgba(201,173,110,.35); color:#cdb28a; border-radius:8px; padding:6px 8px; font-size:10.5px; margin-left:6px; max-width:150px;
+  font:600 10px var(--caps); letter-spacing:.06em; cursor:pointer; outline:none}
+.qcat:focus{border-color:#b39653}
+.qcat option{background:#241217; color:#cdb28a}
+.confirm-hint{display:block; margin-top:6px; font-size:11px; font-weight:700; color:#ff8d83; letter-spacing:.06em}
+.bscap{display:block; margin-top:6px; font-size:10.5px; color:var(--mut); opacity:.85}
+.pgbtn{background:transparent; border:1px solid var(--line2); color:#f0c67a; border-radius:8px; padding:4px 12px;
+  font:700 11px var(--caps); letter-spacing:.08em; text-transform:uppercase; cursor:pointer}
+.refreshbtn{background:transparent; border:1px solid rgba(179,150,83,.5); color:#8f7433; border-radius:999px;
+  font:700 11px var(--caps); letter-spacing:.1em; text-transform:uppercase; padding:7px 14px; cursor:pointer}
+.refreshbtn:hover{border-color:#b39653; color:#6b5527}
+.gate{background:rgba(232,194,122,.08); border:1px dashed rgba(232,194,122,.5); color:#e8c27a; border-radius:12px;
+  padding:18px 20px; font-family:var(--serif); font-size:15px; line-height:1.6}
+.gate b{color:#f0c67a}
+.prov{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px dashed rgba(217,188,131,.18)}
+.prov span{font:11px ui-monospace,Consolas,monospace; color:#b9a48e; background:rgba(217,188,131,.07);
+  border:1px solid rgba(217,188,131,.22); border-radius:6px; padding:3px 8px}
+.dom{display:block; font-size:11px; font-style:italic; color:#d4b472; margin-top:2px}
+.evtog{cursor:pointer; color:#d9bc83; font-size:11px; letter-spacing:.1em; text-transform:uppercase; font-weight:700; white-space:nowrap}
+.evsub td{background:rgba(217,188,131,.05); padding:0}
+.evsubbox{margin:6px 10px 8px; border:1px dashed rgba(217,188,131,.3); border-radius:9px; overflow:hidden}
+.evsubbox .evhead, .evsubbox .evrow{grid-template-columns:1.3fr 1fr 1fr 1fr}
+.evsubbox .evhead span{min-width:0; overflow-wrap:anywhere}
+.metric-note{margin:10px 12px; color:var(--mut); font-size:12px; line-height:1.6; overflow-wrap:anywhere}
+.audit-scope-note{margin:0 0 14px; color:#cfab9e; font-size:12px; line-height:1.6}
+.revbtn{font:700 10.5px var(--caps); letter-spacing:.1em; text-transform:uppercase; border-radius:7px; padding:5px 12px; cursor:pointer; border:1px solid; background:transparent}
+.revbtn.promote{color:#9fd3a8; border-color:rgba(159,211,168,.5)}
+.revbtn.promote:hover{background:rgba(159,211,168,.12)}
+.revbtn.dismiss{color:#ff8d83; border-color:rgba(255,141,131,.45)}
+.revbtn.dismiss:hover{background:rgba(255,141,131,.1)}
+.emptystate{font-family:var(--serif); font-size:14.5px; color:#cfab9e; font-style:italic; padding:18px 6px;
+  text-align:center; border:1px dashed rgba(217,188,131,.3); border-radius:12px}
+.emptystate b{color:#e8c27a; font-style:normal}
+.watcharch{opacity:.55}
+.arch{font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:#bb93a8; border:1px solid rgba(187,147,168,.4); border-radius:999px; padding:2px 8px; margin-left:8px}
+.note2{font-size:11.5px; color:#9d7d70; font-style:italic; margin-top:10px}
+/* ---------- v2: console, refusals, controls, citations ---------- */
+.console{background:linear-gradient(180deg,#3d1a1d,#381517); border:1px solid #5f3034; border-radius:12px;
+  padding:14px 16px; margin-bottom:14px; font-family:ui-monospace,Consolas,monospace}
+.console .cline{font-size:12.5px; color:#e6d8c2; display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.console .cline .stg{color:#f0c67a; font-weight:700}
+.console .cline .eta{color:#b9a48e; margin-left:auto; white-space:nowrap}
+.console .cbar{height:6px; border-radius:3px; background:rgba(255,255,255,.07); margin-top:10px; overflow:hidden}
+.console .cbar span{display:block; height:100%; border-radius:3px; background:var(--grad); transition:width .4s}
+.console .term{color:#e6d8c2; font-size:11.5px; letter-spacing:.06em; margin-top:9px; font-weight:700}
+.console .term.warn{color:#e7c77e} .console .term.ok{color:#9fd3a8} .console .term.err{color:#ff8d83}
+.refusal{background:var(--rose-bg); border:1px solid rgba(255,141,131,.5); color:#ffb3ab; border-radius:11px;
+  padding:10px 14px; font-size:12.5px; margin-bottom:12px}
+.refusal b{color:#ff8d83}
+.qmeter{font-size:12px; color:#cfab9e; margin-bottom:10px}
+.qmeter b{color:#f0c67a; font-family:ui-monospace,Consolas,monospace}
+/* standalone mode: top "Review Queue" tab shows the table only */
+body.q-standalone #panel-queue .exint,
+body.q-standalone #panel-queue .qmeter{display:none}
+/* hidden-by-default helper (class-based so page-mode CSS can override it) */
+.hid{display:none}
+/* trend explorer page offers only Trend Report + Flags */
+#expTabs{display:inline-flex}
+body.q-standalone #expTabs, body.ops #expTabs{display:none}
+body.q-standalone #captureSelector{display:none !important}
+/* review queue page offers only Review Queue + Watched Set */
+body.q-standalone #qTabs{display:inline-flex}
+.queue-scope-note{display:none; margin:0 0 16px; color:var(--mut); font-size:12px; line-height:1.6}
+body.q-standalone .queue-scope-note{display:block}
+.qseg{margin-bottom:16px}
+/* operations page offers only Status + Audit Log */
+body.ops #opsTabs{display:inline-flex}
+.qfullerr{background:var(--rose-bg); border:1px solid rgba(255,141,131,.5); color:#ffb3ab; border-radius:10px;
+  padding:9px 13px; font-size:12px; margin-bottom:12px}
+.addrow{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:14px}
+.addrow input{flex:1; min-width:220px; background:#3a171a; border:1px solid var(--line2); color:#f4e9d7;
+  border-radius:9px; padding:9px 12px; font-size:13px; font-family:var(--caps); outline:none}
+.addrow input:focus{border-color:#b39653}
+.revbtn.vocab{color:#8cc4ff; border-color:rgba(140,196,255,.5)}
+.revbtn.vocab:hover{background:rgba(140,196,255,.12)}
+.lin{display:inline-block; font-size:10px; letter-spacing:.08em; text-transform:uppercase; font-weight:800;
+  padding:2px 9px; border-radius:999px; border:1px solid; margin-right:6px}
+.lin.cur{color:#f0c67a; border-color:rgba(240,198,122,.5)}
+.lin.prev{color:#b9a48e; border-color:rgba(185,164,142,.4)}
+.lin.none{color:#7d6b5c; border-color:rgba(125,107,92,.35); font-style:italic}
+.estate{background:rgba(217,188,131,.05); border:1px dashed rgba(179,150,83,.35); border-radius:12px;
+  padding:22px 24px; text-align:center; font-family:var(--serif); color:#cfab9e}
+.estate .esym{font-size:22px; color:#b39653; display:block; margin-bottom:8px}
+.estate b{color:#f0c67a}
+.estate .essub{font-size:12.5px; font-family:var(--caps); color:#9d7d70; margin-top:8px; letter-spacing:.03em}
+/* ---------- theme toggle + status panel ---------- */
+.themebtn{font:600 10.5px var(--caps); letter-spacing:.12em; text-transform:uppercase; color:var(--mut);
+  background:transparent; border:1px solid var(--line2); border-radius:8px; padding:6px 12px; cursor:pointer; transition:all .15s}
+.themebtn:hover{color:var(--ink); border-color:#b39653; background:rgba(179,150,83,.08)}
+.statusgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(255px,1fr)); gap:12px; margin-top:4px}
+.scard{background:linear-gradient(180deg,#3d1a1d,#381517); border:1px solid #5f3034; border-radius:12px; padding:14px 16px}
+.scard .sname{color:#f6eedb; font-weight:700; font-size:13.5px; display:flex; align-items:center; gap:10px}
+.scard .sname .sp{width:8px;height:8px;border-radius:50%; flex:0 0 auto}
+.scard .sdet{font-size:11.5px; color:#cfab9e; margin-top:8px; line-height:1.55}
+.sp.ok{background:#9fd3a8; box-shadow:0 0 0 3px rgba(159,211,168,.15)}
+.sp.deg{background:#e8c27a; box-shadow:0 0 0 3px rgba(232,194,122,.15)}
+.sp.fail{background:#ff8d83; box-shadow:0 0 0 3px rgba(255,141,131,.18)}
+.sp.pend{background:#7d6b5c; box-shadow:0 0 0 3px rgba(125,107,92,.15)}
+.pend{color:#8a7a6a; font-style:italic}
+.sdot{display:inline-block; width:7px;height:7px;border-radius:50%; margin-left:7px; vertical-align:middle}
+
+/* §5e item 7 — the Decision column must stay INSIDE its excard bubble at any
+   width. Compress the data tables on narrow panes instead of letting them
+   overflow the card (mockup's .extable min-width 560px + 7 columns pushed
+   the rightmost column past the bubble edge < ~700px). */
+@media (max-width: 760px){
+  .excard .extable{min-width:0 !important}
+  .excard .extable thead th{padding:7px 5px !important; letter-spacing:.06em; font-size:8.5px !important; white-space:normal}
+  .excard .extable tbody td{padding:9px 5px !important; font-size:12px !important}
+  .excard{overflow-x:auto}
+}
+/* tightest widths: keep Candidate/Metro/Prevalence/Decision visible — drop the
+   middle low-priority columns (elevation/known/rationale + attention context:
+   venues/bluesky/media) so the Decision column stays inside the bubble */
+@media (max-width: 640px){
+  #panel-flags .extable{table-layout:fixed}
+  #panel-flags .extable th:nth-child(3), #panel-flags .extable td.life{display:none}
+  #panel-flags .extable th:first-child{width:30%}
+  #panel-flags .extable th:nth-child(2){width:50%}
+  #panel-flags .extable td{overflow-wrap:anywhere}
+  #panel-flags .evtog{white-space:normal; font-size:9px}
+  #panel-queue .extable thead th:nth-child(3),
+  #panel-queue .extable thead th:nth-child(4),
+  #panel-queue .extable thead th:nth-child(5),
+  #panel-queue .extable thead th:nth-child(7),
+  #panel-queue .extable thead th:nth-child(8),
+  #panel-queue .extable thead th:nth-child(9),
+  #panel-queue .extable tbody td:nth-child(3),
+  #panel-queue .extable tbody td:nth-child(4),
+  #panel-queue .extable tbody td:nth-child(5),
+  #panel-queue .extable tbody td:nth-child(7),
+  #panel-queue .extable tbody td:nth-child(8),
+  #panel-queue .extable tbody td:nth-child(9){display:none}
+}
+/* Empty queues do not need a wide ten-column header. */
+#panel-queue .extable:has(.estate){table-layout:fixed}
+#panel-queue .extable:has(.estate) thead{display:none}
+/* Keep phone heading overrides after the desktop Explorer rules. */
+@media (max-width:520px){
+  .exhead{flex-direction:column; align-items:flex-start; gap:12px; margin:28px 0 14px}
+  .extitle{font-size:25px}
+}
+</style>
+<script>/* fetchbridge.js — injected into assets/app.html BEFORE the mockup's
+ * script. Provides loadAll() (fetch real data into the mockup's globals)
+ * and REST-backed replacements for the simulated handlers. The mockup's
+ * render functions are used verbatim; only the DATA SOURCE changes. */
+
+/* ---- global state (mirrors the mockup's consts — assigned by loadAll) ---- */
+let QUEUE = [];
+let WATCH = [];
+let EVENTS = [];
+/* Audit Log: latest capture only, most recent 50 events, no pagination.
+   The historical selector controls Explorer/Status, not this log. */
+let STATUS = { baseline: [{ ch: 'Store', st: 'ok', det: 'loading…' }], week1: [{ ch: 'Store', st: 'ok', det: 'loading…' }] };
+let FLAGS = [];
+let CAPTURE_REPORT_CACHE = {};
+let CAPTURE_REPORT_PENDING = {};
+let lastRun = { date: '—', time: '' }; // selected-view timestamp
+let latestCapture = { tag: '', at: '', state: 'loading' }; // global bubble
+let dst = 'baseline';
+let CAPS = { week1: { tag: '', at: '' }, baseline: { tag: 'baseline', at: '' }, fresh: { tag: '—', at: 'no capture' } };
+let CONSOLE_STAGES = [
+  ['fetching menus…', '~23:10'],
+  ['Bluesky tokens', '~18:40'],
+  ['Media Cloud tokens', '~11:40'],
+  ['novel context', '~6:20'],
+  ['flags', '~2:10'],
+  ['reports', '~0:50'],
+];
+let FCHIP = { emerging: 'em', 'emerging:media': 'em', 'emerging:bsky': 'em', adopting: 'ad', diffusing: 'df', saturating: 'sa' };
+
+/* Presentation-only cleanup: raw API/storage values and identity fields
+   remain intact. Only explanatory prose loses internal rule references. */
+function publicCopy(value){
+  if(typeof value !== 'string') return value;
+  const id = '(?:[DRCETBA]\\d+[a-z]?|Amd\\.?\\s*\\d+|Rule\\s+\\d+|§\\s*\\d+[a-z]?(?:\\.\\d+)*)';
+  const refs = new RegExp('(?:\\b|(?=§))' + id + '(?:\\s*[/,;+]\\s*' + id + ')*\\b', 'gi');
+  if(!refs.test(value)) return value;
+  refs.lastIndex = 0;
+  return value.replace(refs, '')
+    .replace(/([([])\s*[:,;/]\s*/g, '$1')
+    .replace(/[,;/]\s*([)\]])/g, '$1')
+    .replace(/\(\s*\)|\[\s*\]/g, '')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/[ \t]+([.,;:!?])/g, '$1').trim();
+}
+function publicPayload(value){
+  if(Array.isArray(value)) return value.map(publicPayload);
+  if(!value || typeof value !== 'object') return value;
+  const prose = new Set(['text','msg','det','reason','current','previous','rat','rationale']);
+  return Object.fromEntries(Object.entries(value).map(([key, val]) =>
+    [key, prose.has(key) && typeof val === 'string' ? publicCopy(val) : publicPayload(val)]));
+}
+
+async function apiJson(path) {
+  const r = await fetch(path, { cache: 'no-store' });
+  if (!r.ok) throw new Error(path + ' -> ' + r.status);
+  return publicPayload(await r.json());
+}
+
+let selectedCheckpoint = null;
+let loadRevision = 0;
+function h(value){ return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+async function loadAll(chosenTag) {
+  const revision = ++loadRevision;
+  try {
+    const st = await apiJson('/api/state');
+    if(!selectedCheckpoint){
+      const initialSelector=document.getElementById('stateSel');
+      if(initialSelector) initialSelector.replaceChildren(...st.tags.map(t=>{const o=document.createElement('option');o.value=t;o.textContent=t==='baseline'?'Baseline only':'Data: '+t;o.selected=t===dst;return o;}));
+    }
+    // A5 (astra_pass): honor an EXPLICIT checkpoint selection — stateSelChanged
+    // passes the chosen tag; boot/capture-refresh pass nothing and derive from
+    // the store's latest capture. Previously dst was always overwritten from
+    // st.latest AND every fetch omitted tag=, so selecting an earlier capture
+    // reloaded the latest state under the wrong label.
+    const tag = chosenTag || selectedCheckpoint || ((st.latest === 'baseline' || !st.latest) ? 'baseline' : st.latest);
+    // #7 (ui-port-issue8): 'Data as of' = the REAL checkpoint timestamp from
+    // /api/state.captures — never a hardcoded demo date. Old behavior:
+    // lastRun = { date: '2026-11-24', time: '' } and CAPS.baseline.at was
+    // never populated (rendered 'Data as of undefined' for baseline).
+    const caps = st.captures || {};
+    latestCapture = { tag: st.latest || 'baseline',
+                      at: caps[st.latest || 'baseline'] || '',
+                      state: st.data_state };
+    CAPS = {
+      week1: { tag: '', at: caps['week1'] || '' },
+      baseline: { tag: 'baseline', at: caps['baseline'] || '' },
+      fresh: { tag: '—', at: 'no capture' },
+    };
+    const capAt = caps[tag] || caps['baseline'] || '';
+    const m = String(capAt).match(/^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2})/);
+    lastRun = m ? { date: m[1], time: m[2] + ' UTC' } : { date: capAt.slice(0,10), time: '' };
+    const tq = tag ? '&tag=' + encodeURIComponent(tag) : '';
+    const [flags, queue, watched, events, status] = await Promise.all([
+      apiJson('/api/flags?' + tq.replace(/^&/,'')), 
+      // Queue actions always use the latest capture, never historical dst.
+      apiJson('/api/queue?tag=' + encodeURIComponent(st.latest || 'baseline')),
+      apiJson('/api/watched'),
+      // Audit Log follows the latest attempt, including unpublished failures.
+      apiJson('/api/events?tag=' + encodeURIComponent(st.audit_tag || st.latest || 'baseline') + '&limit=50'),
+      apiJson('/api/status?' + tq.replace(/^&/,'')),
+    ]);
+
+    if(revision !== loadRevision) return;
+    QUEUE = queue.rows.map(q => ({
+      tok: q.tok, grad: q.grad, metro: q.metro,
+      klass: q.klass, known: q.known, rat: q.rat, prev: q.prev,
+      venues: q.venues, bluesky: q.bluesky, media: q.media,
+      cat: q.cat || 'other',
+    }));
+
+    WATCH = watched.rows;
+
+    EVENTS = events.rows;
+
+    const scards = status.rows.map(c => ({ ch: c.ch || c.channel, st: c.st, det: c.det }));
+    STATUS = { [tag]: scards, baseline: scards, week1: scards };  // mockup reads STATUS[dst] || STATUS.week1
+
+    // A2 (astra_pass): per-flag C9 lineage from the real drill endpoint —
+    // 'prev' was hardcoded null and f.menu referenced a key load_rows never
+    // emits (menu incidence lives in metro_incidence). Trig/ev now use the
+    // real keys; prev parses the drill's Previous block unless it is
+    // honestly '— (no flag)'.
+    const nextFlags = await Promise.all(flags.rows.map(async f => {
+      let prev = null;
+      try {
+        const dr = await apiJson('/api/drill?entity=' + encodeURIComponent(f.entity) +
+                                 '&tag=' + encodeURIComponent(tag));
+        const pm = /Previous\*\*[\s\S]*?\n\n([\s\S]*)$/.exec(dr.previous || '');
+        const ptxt = pm ? pm[1].trim() : '';
+        prev = (ptxt && ptxt !== '— (no flag)') ? ptxt : null;
+      } catch (e) { /* drill best-effort; prev stays null */ }
+      return {
+        entity: f.entity, flag: f.flag, prev, life: f.lifecycle,
+        dom: (f.flag.includes('media') || f.flag.includes('bsky'))
+          ? 'attention-led (no menu corroboration required)' : 'menu-evidence',
+        trig: `menu ${f.metro_incidence} · Bluesky posts ${f.bluesky} · Media stories ${f.media}${f.lag ? ' · ' + f.lag : ''}`,
+        // Open-1 (astra_pass): per-city evidence rows from the server —
+        // the mockup's evsub renders each city; fall back to the aggregate
+        // single row when the server has none (no evidence for this flag).
+        ev: (f.ev_rows && f.ev_rows.length) ? f.ev_rows : [['—', f.metro_incidence, f.bluesky, f.media]],
+        prior: f.prior || null,
+      };
+    }));
+
+    if(revision !== loadRevision) return;
+    FLAGS = nextFlags;
+    dst = tag;
+    selectedCheckpoint = tag;
+    const selector = document.getElementById('stateSel');
+    if(selector){
+      selector.replaceChildren(...st.tags.map(t => {
+        const option = document.createElement('option');
+        option.value=t; option.textContent=t==='baseline' ? 'Baseline only' : 'Data: '+t;
+        option.selected=t===tag; return option;
+      }));
+    }
+    // Refresh the selected capture report on a data refresh.
+    delete CAPTURE_REPORT_CACHE[tag];
+  } catch (e) {
+    console.error('loadAll failed', e);
+    if(revision === loadRevision){
+      const selector=document.getElementById('stateSel'); if(selector) selector.value=dst;
+      refusal('Could not load that checkpoint. The previous view is still displayed. '+e.message);
+    }
+  }
+}
+
+/* REST-backed capture: POST /api/capture, then poll state until done. */
+let capturePoll = null;
+function renderCaptureProgress(run){
+  const steps=['starting','ingest','novel-context','flags','media-gate','bluesky-gate','reports','publish','snapshot','finished'];
+  const labels={'starting':'Starting capture','ingest':'Reading menus and attention channels','novel-context':'Collecting review context','flags':'Evaluating menu signals','media-gate':'Evaluating media signals','bluesky-gate':'Evaluating social signals','reports':'Writing trend report','publish':'Saving checkpoint','snapshot':'Freezing checkpoint','finished':'Capture finished'};
+  const active=['queued','running'].includes(run.status);
+  const percent=['complete','incomplete'].includes(run.status) ? 100 : Math.min(95,Math.max(2,steps.indexOf(run.stage)/9*100));
+  const partial=run.status==='incomplete';
+  const label=partial ? 'PARTIAL' : run.status.toUpperCase();
+  const saved=run.snapshot_saved ? ' · checkpoint frozen' : run.published ? ' · results saved; snapshot not frozen' : '';
+  $('#consoleBody').innerHTML=`<div class="cline"><span class="stg">${h(labels[run.stage] || run.stage)}</span><span class="eta">${h(run.tag)}</span></div><div class="cbar"><span style="width:${percent}%"></span></div><div class="term ${run.status==='complete'?'ok':partial?'warn':active?'':'err'}">${h(active ? run.message : label+': '+run.message+saved)}</div>`;
+}
+function watchCapture(runId){
+  if(capturePoll) clearInterval(capturePoll);
+  window.__capturing=true; setCaptureBusy(true);
+  let checking=false;
+  const poll=async()=>{
+    if(checking) return; checking=true;
+    try{
+      const state=await apiJson('/api/capture/state'+(runId?'?run_id='+encodeURIComponent(runId):''));
+      if(!state.run){ clearInterval(capturePoll);capturePoll=null;window.__capturing=false;setCaptureBusy(false);refusal('No capture attempt was recorded. Check Operations before retrying.'); return; }
+      renderCaptureProgress(state.run);
+      if(!state.inflight){
+        clearInterval(capturePoll);capturePoll=null;
+        window.__capturing=false;setCaptureBusy(false);
+        await loadAll(state.run.published ? state.run.tag : undefined);renderAll();
+      }
+    }catch(e){ refusal('Live status connection interrupted; the capture outcome is not yet known. '+e.message); }
+    finally{checking=false;}
+  };
+  capturePoll=setInterval(poll,2000);poll();
+}
+async function runCapture(force){
+  if(window.__capturing) return;
+  window.__capturing=true;setCaptureBusy(true);
+  renderCaptureProgress({status:'queued',stage:'starting',tag:'',message:'Requesting capture…'});
+  try{
+    const response=await fetch('/api/capture',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tag:''})});
+    if(!response.ok) throw new Error('Capture request returned '+response.status);
+    const result=await response.json();
+    if(!result.ok){window.__capturing=false;setCaptureBusy(false);refusal(result.msg || 'Capture refused');return;}
+    watchCapture(result.run_id);
+  }catch(e){
+    refusal('Capture launch could not be confirmed. Checking recorded status. '+e.message);
+    watchCapture(null);
+  }
+}
+
+async function doReview(token, action, category) {
+  const res = await fetch('/api/review', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ action, choice: token, confirm: true, note: 'UI review',
+                           category: category || 'other' }) });
+  const j = await res.json();
+  if (!j.ok) { refusal(j.msg || 'review refused'); return; }
+  QUEUE = QUEUE.filter(q => q.tok !== token);
+  await loadAll();
+  renderAll();
+}
+
+/* REST-backed add token. */
+async function doAddToken(name) {
+  const res = await fetch('/api/watch', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ entity: name, confirm: true }) });
+  const j = await res.json();
+  if (!j.ok) { refusal(j.msg); return; }
+  await loadAll();
+  renderAll();
+}
+
+/* REST-backed retire. */
+async function doRetire(entity) {
+  const res = await fetch('/api/retire', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ entity, confirm: true }) });
+  const j = await res.json();
+  if (!j.ok) { refusal(j.msg); return; }
+  await loadAll();
+  renderAll();
+}
+
+/* checkpoint selector: refetch everything for the chosen state */
+async function stateSelChanged(tag) {
+  if (!tag) return;
+  $('#stateSel').value = dst; // retain the displayed checkpoint until the new data arrives
+  await loadAll(tag);
+  renderAll();
+  syncCaptureLabels();
+}
+
+</script>
+</head>
+<body>
+<div class="nav">
+  <div class="nav-in">
+    <div class="logo" id="logoBtn"><span class="mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ecd9a8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5 h16"/><path d="M4 5 L12 15 M20 5 L12 15"/><path d="M12 15 V21"/><path d="M8 21 H16"/></svg></span>BevTrend</div>
+    <div class="navlinks">
+      <a href="#" class="active" id="navExplore" data-go="explore">Trend Explorer</a>
+      <a href="#" data-go="queue">Review Queue</a>
+      <a href="#" data-go="ops">Operations</a>
+    </div>
+    <div class="navright">
+      <button id="themeBtn" class="themebtn" type="button">☾ Night</button>
+      <span class="livechip"><span class="pulse"></span><span id="navCapture">Data as of —</span></span>
+    </div>
+  </div>
+</div>
+
+<div class="screen" id="screen-land">
+  <div class="wrap">
+    <div class="hero landhero">
+      <div class="landinner">
+        <h1>What's <span class="grad">Trending</span> on Drink Menus?</h1>
+        <p class="herosub">Reading a curated panel of drink lists, digital attention, and open-source media across major US metros to surface emerging beverage trends from measured evidence.</p>
+        <div class="herocta">
+          <button class="btn primary" id="landGo" type="button">⟳ Capture &amp; refresh</button>
+        </div>
+        <p class="landtag">Menu data: public venue websites. Attention signals: Bluesky (AT Protocol) and Media Cloud (Northeastern U / UMass Amherst). Recommended citation: Roberts et al., ICWSM 2021. Not affiliated with or endorsed by Bluesky or Media Cloud.</p>
+      </div>
+    </div>
+    <!-- issue #8 #2: status bar moved from the page bottom to sit just below the hero bubble -->
+    <div class="console" id="capConsole"><div id="consoleBody"></div></div>
+  </div>
+  <div class="landfloor">
+    <span class="floorline"></span>
+    <div class="flooricons" id="floorIconsLand"></div>
+  </div>
+</div>
+
+<div class="screen" id="screen-explore">
+  <div class="wrap">
+    <div class="exhead">
+      <div>
+        <h2 class="extitle" id="extitle">Trend Explorer</h2>
+      </div>
+    </div>
+    <div id="captureSelectorHome">
+    <div id="captureSelector" style="display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:12px">
+      <select id="stateSel" class="statesel" aria-label="Data state">
+        <option value="baseline">Baseline only</option>
+      </select>
+    </div>
+    </div>
+    <div class="refusal" id="refusalBox" style="display:none"></div>
+    <div class="seg qseg" id="expTabs">
+      <button class="active" data-exppanel="detail">Trend Report</button>
+      <button data-exppanel="flags">Flags</button>
+    </div>
+    <div class="seg qseg hid" id="qTabs">
+      <button class="active" data-spanel="queue">Review Queue</button>
+      <button data-spanel="watched">Watched Set</button>
+    </div>
+    <p id="queueScopeNote" class="queue-scope-note">Review Queue shows pending candidates from the most current capture. Watched Set shows the current active roster. The capture date appears in the top-right “Data as of” bubble.</p>
+    <div class="seg qseg hid" id="opsTabs">
+      <button class="active" data-opspanel="status" id="opsStatusTab">Status<span class="sdot" id="opsStatusDot" style="display:none"></span></button>
+      <button data-opspanel="events">Audit Log</button>
+    </div>
+
+    <div class="panel show" id="panel-flags">
+      <div class="excard">
+        <table class="extable">
+          <thead><tr><th>Drink</th><th>Flag</th><th>Lifecycle</th><th></th></tr></thead>
+          <tbody id="flagBody2"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-detail">
+      <div class="excard">
+        <div id="detailBody"></div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-queue">
+      <div class="excard">
+        <p class="exint">Review queue — the <b>only</b> discovery→detection path (K=15 batch, M=5 no-hit floor, N=3 graduation). Three actions per token; human review decides; nothing auto-approves. <span class="bscap">Bluesky sample — review-queue context uses a most-recent-50 sample without a fixed time window; it is separate from the tracked-token 7-day count.</span></p>
+        <div id="qmeter" class="qmeter"></div>
+        <div class="qfullerr" id="qfullBox" style="display:none"></div>
+        <table class="extable">
+          <thead><tr><th>Candidate token</th><th>Metro / City</th><th>Elevation class</th><th>Known to world</th><th>Rationale</th><th>Baseline prevalence</th><th>Venues</th><th>Bluesky sample</th><th>Media</th><th>Decision</th></tr></thead>
+          <tbody id="queueBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-watched">
+      <div class="excard">
+        <div class="addrow">
+          <input type="text" id="addTokenInput" placeholder="Drink, e.g. yuzu salt">
+          <button class="refreshbtn" id="addTokenBtn">+ Add token</button>
+          <span class="chip" id="addNote" style="font-style:italic;color:#9d7d70"></span>
+        </div>
+        <table class="extable">
+          <thead><tr><th>Entity</th><th>Type</th><th>Initial state</th><th>Baseline venues</th><th>Status</th><th></th></tr></thead>
+          <tbody id="watchBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-status">
+      <div class="excard">
+        <div id="statusCaptureControls"></div>
+        <div class="statusgrid" id="statusGrid"></div>
+      </div>
+    </div>
+    <div class="panel" id="panel-events">
+      <div class="excard">
+        <p class="audit-scope-note">Events for the latest capture attempt are shown (up to 50 log entries), including failed attempts. “Data as of” refers to the latest saved capture.</p>
+        <table class="extable">
+          <thead><tr><th>When (UTC)</th><th>Level</th><th>Source</th><th>Message</th></tr></thead>
+          <tbody id="eventBody2"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="landfloor">
+    <span class="floorline"></span>
+    <div class="flooricons" id="floorIconsExp"></div>
+  </div>
+</div>
+
+<script>
+/* Illustrative preview content only — no real data behind it */
+const TRENDS = [
+ {name:'Espresso Martini', chip:['Diffusing','df'],
+  line:'The comeback keeps going — now on lists across three metros.', cities:['New York','Los Angeles','Denver']},
+ {name:'Amaro Spritz', chip:['Emerging','em'],
+  line:'People are asking for it — most places haven\'t added it yet.', cities:['Chicago','Seattle','Denver']},
+ {name:'Fat-Wash', chip:['Adopting','ad'],
+  line:'From niche technique to listed drinks — steady pickup this month.', cities:['New York','Denver']},
+ {name:'Old Fashioned', chip:['Saturating','sa'],
+  line:'Everywhere — and still holding the classic lane.', cities:['New York','Chicago','Houston']}
+];
+const ICONS = {
+ nyc:`<path d="M3 21 H21"/><path d="M5 21 V14 H8 V21"/><path d="M10 21 V8 H13 V21"/><path d="M16 21 V11 H19 V21"/>`,
+ la:`<path d="M12 21 V13"/><path d="M12 13 C8 12 5.5 10 4 7"/><path d="M12 13 C9.5 11 8.5 8.5 8.5 6"/><path d="M12 13 C14.5 11 15.5 8.5 15.5 6"/><path d="M12 13 C16 12 18.5 10 20 7"/><path d="M9 21 H15"/>`,
+ chi:`<path d="M3 21 H21"/><path d="M5 21 V16 H8 V21"/><path d="M10 21 V6 H13 V21"/><path d="M15 21 V13 H18 V21"/>`,
+ sea:`<path d="M5 9 H17 V14 A4.5 4.5 0 0 1 12.5 18.5 H9.5 A4.5 4.5 0 0 1 5 14 Z"/><path d="M17 11 H19 A2 2 0 0 1 19 15 H17"/><path d="M8 6 V4.5 M11 6 V5.5 M14 6 V4.8"/>`,
+ den:`<path d="M3 20 L10 7 L14 13 L17 9.5 L21 20 Z"/><path d="M7.5 16 H15"/>`,
+ hou:`<path d="M3 12 H21"/><path d="M6 12 V10 C6 7 18 7 18 10 V12"/><path d="M6 12 V15 M18 12 V15"/>`
+};
+const ICONSVG = k => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d9bc83" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k]}</svg>`;
+
+const CITIES = [
+ {name:'New York', ic:'nyc', n:3}, {name:'Los Angeles', ic:'la', n:2},
+ {name:'Chicago', ic:'chi', n:2}, {name:'Seattle', ic:'sea', n:1},
+ {name:'Denver', ic:'den', n:2}, {name:'Houston', ic:'hou', n:1}
+];
+const $ = s => document.querySelector(s);
+
+function spark(color){
+  const W=74, H=26, pts=[];
+  for(let i=0;i<6;i++){
+    const t = i/5;
+    const y = H/2 - Math.sin(t*Math.PI*2 + (color.charCodeAt(1)%7))*(H/2-5) + (i===5? 5 : 0);
+    pts.push(`${(4+i*(W-8)/5).toFixed(1)},${y.toFixed(1)}`);
+  }
+  const area = `M${pts[0].split(',')[0]},${H-2} L${pts.join(' L')} L${pts[5].split(',')[0]},${H-2} Z`;
+  return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="display:block">
+    <polygon points="${area}" fill="${color}" fill-opacity=".14"/>
+    <polyline points="${pts.join(' ')}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="${pts[5].split(',')[0]}" cy="${pts[5].split(',')[1]}" r="3" fill="${color}"/></svg>`;
+}
+
+let activeCity = null, period = 'This week';
+const GLASS = `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d9bc83" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M4 5 h16"/><path d="M4 5 L12 15 M20 5 L12 15"/><path d="M12 15 V21"/><path d="M8 21 H16"/></svg>`;
+const CC = {em:'#e8c27a', ad:'#9fd3a8', df:'#8cc4ff', sa:'#bb93a8'};
+
+/* glassware floor artwork — shared by every page */
+const FLOOR = `
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5 h16"/><path d="M4 5 L12 15 M20 5 L12 15"/><path d="M12 15 V21"/><path d="M8 21 H16"/></svg>
+<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 H17"/><path d="M9 4 V21"/><path d="M15 4 V21"/><path d="M8 14 H16"/></svg>
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6 H18"/><path d="M6 6 C7 12 17 12 18 6"/><path d="M9 12 L11.6 20"/><path d="M15 12 L12.4 20"/><path d="M10 20 H14"/></svg>
+<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4 H14"/><path d="M10 4 C9.6 9 9 13 9.5 17.5 H14.5 C15 13 14.4 9 14 4"/><path d="M10.5 20.5 H13.5"/></svg>
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7 H18"/><path d="M6 7 C6 13 18 13 18 7"/><path d="M12 13 V19"/><path d="M9 21 H15"/></svg>
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 H13.5"/><path d="M10.5 3 V9 C8.5 10.5 8 15 8.5 21 H15.5 C16 15 15.5 10.5 13.5 9 V3"/><path d="M9 15.5 H15"/></svg>
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H16"/><path d="M9 5 L8.5 20.5 H15.5 L16 5"/><path d="M9.5 16.5 H14.5"/></svg>
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5 h16"/><path d="M4 5 L12 15 M20 5 L12 15"/><path d="M12 15 V21"/><path d="M8 21 H16"/></svg>
+<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 H17"/><path d="M9 4 V21"/><path d="M15 4 V21"/><path d="M8 14 H16"/></svg>
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6 H18"/><path d="M6 6 C7 12 17 12 18 6"/><path d="M9 12 L11.6 20"/><path d="M15 12 L12.4 20"/><path d="M10 20 H14"/></svg>
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4 H14"/><path d="M10 4 C9.6 9 9 13 9.5 17.5 H14.5 C15 13 14.4 9 14 4"/><path d="M10.5 20.5 H13.5"/></svg>
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7 H18"/><path d="M6 7 C6 13 18 13 18 7"/><path d="M12 13 V19"/><path d="M9 21 H15"/></svg>
+<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 H13.5"/><path d="M10.5 3 V9 C8.5 10.5 8 15 8.5 21 H15.5 C16 15 15.5 10.5 13.5 9 V3"/><path d="M9 15.5 H15"/></svg>
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H16"/><path d="M9 5 L8.5 20.5 H15.5 L16 5"/><path d="M9.5 16.5 H14.5"/></svg>`;
+
+
+function renderCities(){
+  $('#cityGrid').innerHTML = CITIES.map(c =>
+    `<button class="city" data-city="${c.name}">
+       <span class="cico">${ICONSVG(c.ic)}</span>
+       <span><div class="cname">${c.name}</div><div class="ckey">${c.n} new ${c.n===1?'drink':'drinks'} on tracked lists · this capture</div></span>
+       <span class="cnum show">${c.n} new</span>
+     </button>`).join('');
+  document.querySelectorAll('.city').forEach(b => b.addEventListener('click', () => {
+    activeCity = activeCity===b.dataset.city ? null : b.dataset.city;
+    renderCities(); renderTrends();
+  }));
+}
+
+function renderTrends(){
+  const grid = $('#trendGrid');
+  const list = activeCity ? TRENDS.filter(t => t.cities.includes(activeCity)) : TRENDS;
+  if(!list.length){
+    grid.innerHTML = `<div class="tcard" style="grid-column:1/-1;text-align:center;color:var(--mut)">Nothing trending in ${activeCity} this ${period==='This month'?'month':'week'} — check back soon.</div>`;
+    return;
+  }
+  grid.innerHTML = list.map(t =>
+    `<div class="tcard">
+       <div class="tile">${GLASS}</div>
+       <span class="chip ${t.chip[1]}">${t.chip[0]}</span>
+       <h3>${t.name}</h3>
+       <p>${t.line}</p>
+       <div class="sparkrow">
+         <span class="cities">in <b>${t.cities.join(' · ')}</b></span>
+         ${spark(CC[t.chip[1]])}
+       </div>
+     </div>`).join('');
+}
+
+/* segment toggle */
+document.querySelectorAll('#seg button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#seg button').forEach(x => x.classList.toggle('active', x===b));
+  period = b.dataset.r;
+  renderCities(); renderTrends();
+}));
+
+/* ============ EXPLORE APP LAYER — per docs/UI_OUTPUT_CONTRACT.md ============ */
+
+const QUEUE_CAP = 25, WATCHED_CAP = 25; // queue cap parallel to watched set
+
+/* decl removed — owned by fetchbridge */
+/* decl removed — owned by fetchbridge */
+/* decl removed — owned by fetchbridge */
+/* decl removed — owned by fetchbridge */
+
+function showScreen(name){
+  const home = $('#screen-home');
+  if(home) home.style.display = 'none';
+  $('#screen-explore').classList.toggle('show', name==='explore');
+  $('#screen-land').classList.toggle('show', name==='land');
+  const consolePanel=$('#capConsole');
+  if(consolePanel){
+    if(name==='explore'){
+      const wrap=$('#screen-explore .wrap');
+      wrap.insertBefore(consolePanel,wrap.firstChild);
+    }
+    else $('#screen-land .wrap').appendChild(consolePanel);
+    const refusalBox = $('#refusalBox');
+    if(refusalBox) consolePanel.insertAdjacentElement('afterend', refusalBox);
+  }
+  document.querySelectorAll('.navlinks a').forEach(a => a.classList.toggle('active', a.dataset.go===name || (name==='home' && a.dataset.go==='home')));
+}
+function showPanel(p){
+  document.querySelectorAll('#exseg button').forEach(b => b.classList.toggle('active', b.dataset.panel===p));
+  document.querySelectorAll('.panel').forEach(x => x.classList.toggle('show', x.id==='panel-'+p));
+}
+function evidenceMetricNote(){
+  return `<p class="metric-note">Menus show each metro's readable venue panel. Bluesky and Media counts repeat across metro rows for reference; they are not city-specific. Current tracked-token captures use provider-reported matching Bluesky posts in a trailing 7-day search window (platform-wide, not US-geofiltered). Media counts matching news stories in the US collection, with a query starting 8 days before the pull date and ending on that date. Older, legacy captures may retain a latest-50 Bluesky sample without a fixed time window. Posts and stories are different units, not directly comparable as channel strength or reach. Counts reflect provider search coverage; 0 is measured zero and — is unmeasured.</p>`;
+}
+function evSub(ev){
+  return `<div class="evsubbox"><div class="evhead"><span>City</span><span>Menus</span><span>Bluesky posts</span><span>Media stories</span></div>
+    ${ev.map(r=>`<div class="evrow"><span class="city">${h(r[0])}</span><span class="mono2 tn">${h(r[1])}</span><span class="mono2 tn">${h(r[2])}</span><span class="mono2 tn">${h(r[3])}</span></div>`).join('')}</div>`;
+}
+function empty(msg){ return `<div class="emptystate">${msg}</div>`; }
+function estate(sym, title, sub){ return `<div class="estate"><span class="esym">${sym}</span><b>${h(publicCopy(title))}</b><div class="essub">${h(publicCopy(sub))}</div></div>`; }
+function renderFlags(){
+  const tb = $('#flagBody2');
+  if(dst==='fresh'){ tb.innerHTML = `<tr><td colspan="4">${estate('✦','Awaiting baseline freeze','Fresh store — no venue corpus, no baseline, nothing seeded. Flags appear after the first capture.')}</td></tr>`; return; }
+  if(dst==='baseline'){ tb.innerHTML = `<tr><td colspan="4">${estate('✦','Baseline only — no capture yet','Flags render per capture. Current store: 0 captures, 0 real flag rows. Channel-qualified flags — emerging (menu), emerging:media, emerging:bsky — appear once a capture exists; each channel-qualified flag is kept separate.')}</td></tr>`; return; }
+  tb.innerHTML = FLAGS.map((f, index) => `<tr>
+    <td class="ent">${h(f.entity)}</td>
+    <td><span class="fchip ${FCHIP[f.flag]}">${h(f.flag)}</span><span class="dom">${h(f.dom)}</span></td>
+    <td class="life">${h(f.life)}</td>
+    <td><span class="evtog" data-ev="${index}">Drill ⌄</span></td></tr>
+    <tr class="evsub" id="evsub-${index}" style="display:none"><td colspan="4">
+      <div class="evsubbox">
+        <div class="evhead"><span>City</span><span>Menus</span><span>Bluesky posts</span><span>Media stories</span></div>
+        ${f.ev.map(r=>`<div class="evrow"><span class="city">${h(r[0])}</span><span class="mono2 tn">${h(r[1])}</span><span class="mono2 tn">${h(r[2])}</span><span class="mono2 tn">${h(r[3])}</span></div>`).join('')}
+      </div>
+      ${evidenceMetricNote()}
+      <div style="margin:10px 12px 4px"><span class="lin prev">Flag lineage</span></div>
+      <div style="margin:0 12px 8px">
+        <span class="lin cur">Current: ${h(f.flag)}</span>
+        <span class="lin ${f.prev?'prev':'none'}">Previous: ${h(f.prev||'— (no flag)')}</span>
+        <span class="tn small" style="margin-left:6px">capture-ordered · flag-only · previous = capture before selected</span>
+      </div>
+      <div class="tn" style="margin:0 12px 10px;font-size:11.5px">trigger facts: ${h(f.trig)}</div>
+      ${f.prior ? `<div class="tn" style="margin:0 12px 10px;font-size:11.5px">prior window: ${f.prior.prior} → current ${f.prior.current} · 3×prior floor ${f.prior.threshold}</div>` : ''}
+    </td></tr>`).join('');
+}
+function renderDetail(){
+  const body = $('#detailBody');
+  if(dst === 'fresh'){
+    body.innerHTML = estate('✦','Awaiting baseline freeze','No captured report yet.'); return;
+  }
+  if(dst === 'baseline'){
+    body.innerHTML = estate('✦','Baseline only — no capture yet','Trend Report presents the capture-wide narrative over flagged tokens. Evidence is available under Flags → Drill.'); return;
+  }
+  const r = CAPTURE_REPORT_CACHE[dst];
+  if(r){
+    body.innerHTML = r.error
+      ? estate('✖','Trend report unavailable', r.error)
+      : `<div class="prose" style="white-space:pre-wrap"></div>` + (r.prov ? provLine(r.prov) : '');
+    if(!r.error) body.querySelector('.prose').textContent = r.text || 'No stored report for this capture.';
+    body.insertAdjacentHTML('beforeend', '<p class="metric-note">Generating or retrying a report updates the live report only. The original capture outcome and frozen snapshot remain unchanged. Report availability does not verify factual accuracy.</p>');
+    return;
+  }
+  body.innerHTML = '<div class="gate">Loading trend report…</div>';
+  ensureCaptureReport(dst);
+}
+/* D16 (#12 run 1, 2026-11-30): report provenance line (E7, Rule 5) —
+   model/temperature/max_tokens/status were stored per row but never shown. */
+function provLine(p){
+  const bits = [];
+  if (p.model) bits.push(`model ${p.model}`);
+  if (p.temperature != null && p.temperature !== '') bits.push(`temp ${p.temperature}`);
+  if (p.max_tokens != null && p.max_tokens !== '') bits.push(`max_tokens ${p.max_tokens}`);
+  if (p.status) bits.push(`status ${p.status}`);
+  if (p.created_at) bits.push(`at ${p.created_at}`);
+  if (p.prompt_hash) bits.push(`prompt ${p.prompt_hash}`);
+  return `<div class="prov">${bits.length ? bits.map(h).join(' · ') : 'provenance pending'}</div>`;
+}
+function renderQueue(){
+  $('#qmeter').innerHTML = `unreviewed <b>${QUEUE.length}/${QUEUE_CAP}</b> · cap parallel to watched set (=${WATCHED_CAP}) · batch K=15 · M=5 no-hit floor · N=3 graduation — graduates are a priority class · capture is refused until the queue is EMPTY`;
+  const full = QUEUE.length >= QUEUE_CAP;
+  const qb = $('#qfullBox');
+  qb.style.display = full ? 'block' : 'none';
+  // D17 (#12 run 1, 2026-11-30): old wording claimed "Radar floats refuse
+  // (queue_full)" — untrue since Option A: floats now STAGE during a scan
+  // and rank-fill at ingest end; a full queue no longer refuses discovery.
+  if(full) qb.innerHTML = `⚠ Review queue FULL — ${QUEUE.length}/${QUEUE_CAP} unreviewed. Add-token refuses at the cap. Promote, file to vocabulary, or dismiss to drain.`;
+  // D18 (#12 run 1, 2026-11-30): an empty queue rendered bare column
+  // headers with no message — the honest empty state was missing.
+  $('#queueBody').innerHTML = QUEUE.length ? QUEUE.map(q => `<tr>
+    <td class="ent">${h(q.tok)}${q.grad?'<span class="arch">graduate · priority review</span>':''}</td>
+    <td class="tn">${h(q.metro)}</td>
+    <td class="tn">${q.klass==='unclassified'?'<span class="pend">unclassified · awaiting review</span>':h(q.klass)}</td><td class="tn">${h(q.known)}</td><td class="tn">${h(q.rat)}</td>
+    <td class="mono2 tn">${h(q.prev)}</td>
+    <td class="tn">${h(q.venues ?? '—')}</td>
+    <td class="tn ctx">${h(q.bluesky ?? '—')}</td>
+    <td class="tn ctx">${h(q.media ?? '—')}</td>
+    <td><select class="qdec" data-q="${h(q.tok)}">
+      <option value="">Review…</option>
+      <option value="promote">Promote</option>
+      <option value="vocab">Add to vocab</option>
+      <option value="dismiss">Dismiss</option>
+    </select>
+    <select class="qcat" data-q="${h(q.tok)}" title="Category for vocabulary or dismissal">
+      <option value="other">cat: other</option>
+      <option value="beer">cat: beer</option>
+      <option value="wine">cat: wine</option>
+      <option value="spirits">cat: spirits</option>
+      <option value="cocktail_formats">cat: cocktail formats</option>
+      <option value="low_abv_aperitif">cat: low-abv/aperitif</option>
+      <option value="mixers_ingredients">cat: mixers/ingredients</option>
+      <option value="brands">cat: brands</option>
+      <option value="menu_chrome_service">cat: menu chrome/service</option>
+      <option value="non_alcoholic_out_of_scope">cat: non-alc/out-of-scope</option>
+    </select></td></tr>`).join('')
+    : `<tr><td colspan="10">${estate('✓','Queue empty','No unreviewed candidates — discovery has nothing pending. The queue is clear for the next capture.')}</td></tr>`;
+}
+function renderWatch(){
+  $('#watchBody').innerHTML = WATCH.map(w => `<tr class="${w.status==='retired'?'watcharch':''}">
+    <td class="ent">${h(w.entity)}${w.status==='retired'?'<span class="arch">archived · history kept</span>':''}</td>
+    <td class="tn">${h(w.type)}</td><td class="tn">${h(w.state)}</td>
+    <td class="mono2 tn">${h(w.venues)}/74</td><td class="tn">${h(w.status)}</td>
+    <td>${w.status==='tracked'?`<span class="revbtn dismiss" data-ret="${h(w.entity)}">Retire</span>`:''}</td></tr>`).join('');
+}
+function renderEvents(){
+  // loadAll fetches the latest attempt tag's most recent 50 events.
+  // Status history selection does not change the log. No pager.
+  const list = EVENTS;
+  $('#eventBody2').innerHTML = list.length ? list.map(e =>
+    `<tr><td class="mono2 tn">${h(e.when)}</td><td><span class="lvb ${h(e.lvl)}">${h(e.lvl)}</span></td><td class="tn">${h(e.src)}</td><td class="tn">${h(e.msg)}</td></tr>`).join('')
+    : `<tr><td colspan="4">${estate('✦','Fresh store','No events yet — nothing has run. The audit log starts at the baseline freeze.')}</td></tr>`;
+}
+/* system status — per-integration health for the selected capture */
+/* decl removed — owned by fetchbridge */
+function renderStatus(){
+  const s = STATUS[dst] || STATUS.week1 || [];
+  $('#statusGrid').innerHTML = s.map(x =>
+    `<div class="scard"><div class="sname"><span class="sp ${h(x.st)}"></span>${h(x.ch)}</div><div class="sdet">${h(x.det)}</div></div>`).join('');
+  const bad = s.filter(x => x.st === 'fail').length, deg = s.filter(x => x.st === 'deg').length;
+  [$('#statusDot'), $('#opsStatusDot')].forEach(dot => {
+    if(!dot) return;
+    if(bad){ dot.style.display = 'inline-block'; dot.style.background = '#ff8d83'; }
+    else if(deg){ dot.style.display = 'inline-block'; dot.style.background = '#e8c27a'; }
+    else { dot.style.display = 'none'; }
+  });
+  [$('#statusTab'), $('#opsStatusTab')].forEach(tab => {
+    if(!tab) return;
+    tab.title = bad ? `Status — ${bad} failed, ${deg} degraded` : deg ? `Status — ${deg} degraded` : 'Status — all systems nominal';
+  });
+}
+/* capture console (§6) — idle + staged run */
+/* CONSOLE_STAGES owned by fetchbridge */
+function renderConsole(state, idx, term){
+  const body = $('#consoleBody');
+  if(state==='idle'){ body.innerHTML = `<div class="cline"><span>No capture running</span><span class="eta">idle</span></div>`; return; }
+  const s = CONSOLE_STAGES[Math.min(idx, CONSOLE_STAGES.length-1)];
+  body.innerHTML = `<div class="cline"><span class="stg">${s[0]}</span><span class="eta">time remaining: ~${s[1]} <span style="opacity:.65">(estimate · pacing floor included)</span></span></div>
+    <div class="cbar"><span style="width:${Math.round((idx+1)/CONSOLE_STAGES.length*100)}%"></span></div>
+    ${term?`<div class="term ${term.cls}">${term.txt}</div>`:''}`;
+}
+function refusal(msg){
+  // D21 (#12 run 1, 2026-11-30): the box auto-hid after 7s — exit-4 /
+  // refusal wording is long enough to need deliberate reading. Stays until
+  // the operator closes it (✕) or the next action clears it.
+  const b = $('#refusalBox');
+  b.innerHTML = '⚠ ' + h(publicCopy(msg)) +
+    ' <button class="pgbtn" id="refusalClose" style="margin-left:10px">✕ Dismiss</button>';
+  b.style.display = 'block';
+  const closeBtn = document.getElementById('refusalClose');
+  if (closeBtn) closeBtn.addEventListener('click', () => { b.style.display = 'none'; });
+}
+/* The same selector lives in the Status card in Operations, and returns
+   to the Explorer header there. No duplicate controls or event listeners. */
+function placeCaptureSelector(){
+  const target = pageMode === 'ops' ? $('#statusCaptureControls') : $('#captureSelectorHome');
+  const control = $('#captureSelector');
+  if(target && control && control.parentElement !== target) target.appendChild(control);
+  $('#stateSel').setAttribute('aria-label', pageMode === 'ops' ? 'Status capture' : 'Data state');
+}
+/* explore wiring */
+document.querySelectorAll('.navlinks a').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  const go = a.dataset.go;
+  if(!go) return;
+  if(go==='explore'){
+    showScreen('explore'); showPanel('detail');
+    pageMode='explore'; extTitle('Trend Explorer');
+    document.querySelectorAll('#expTabs button').forEach(x => x.classList.toggle('active', x.dataset.exppanel==='detail'));
+  }
+  else if(go==='ops'){
+    showScreen('explore'); showPanel('status');
+    pageMode='ops'; extTitle('Operations'); setNavActive('ops');
+    document.querySelectorAll('#opsTabs button').forEach(x => x.classList.toggle('active', x.dataset.opspanel==='status'));
+  }
+  else if(go==='queue'){
+    // Re-entering this operational surface refreshes current state, not
+    // the historical checkpoint selected in Explorer or Operations.
+    loadAll().then(() => { renderAll(); syncCaptureLabels(); });
+    showScreen('explore'); showPanel('queue');
+    pageMode='queue'; extTitle('Review Queue'); setNavActive('queue');
+    document.querySelectorAll('#qTabs button').forEach(x => x.classList.toggle('active', x.dataset.spanel==='queue'));
+  }
+  document.body.classList.toggle('q-standalone', go==='queue');
+  document.body.classList.toggle('ops', go==='ops');
+  placeCaptureSelector();
+}));
+/* operations page tabs: Status / Audit Log only */
+document.querySelectorAll('#opsTabs button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#opsTabs button').forEach(x => x.classList.toggle('active', x===b));
+  showPanel(b.dataset.opspanel);
+}));
+/* standalone page tabs: Review Queue / Watched Set only */
+document.querySelectorAll('#qTabs button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#qTabs button').forEach(x => x.classList.toggle('active', x===b));
+  showPanel(b.dataset.spanel);
+}));
+/* night-mode toggle */
+$('#themeBtn').addEventListener('click', () => {
+  const dark = document.body.classList.toggle('dark');
+  $('#themeBtn').textContent = dark ? '☀ Day' : '☾ Night';
+});
+/* One capture-wide Trend Report; token evidence belongs to Flags. */
+document.querySelectorAll('#expTabs button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#expTabs button').forEach(x => x.classList.toggle('active', x===b));
+  showPanel(b.dataset.exppanel);
+  if(b.dataset.exppanel === 'detail') renderDetail();
+}));
+async function ensureCaptureReport(tag){
+  if(CAPTURE_REPORT_PENDING[tag]) return;
+  CAPTURE_REPORT_PENDING[tag] = true;
+  try{
+    const r = await apiJson('/api/report?batch=true&tag=' + encodeURIComponent(tag));
+    CAPTURE_REPORT_CACHE[tag] = r;
+  }catch(e){
+    CAPTURE_REPORT_CACHE[tag] = {error:String(e?.message || e)};
+  }finally{
+    delete CAPTURE_REPORT_PENDING[tag];
+    if(dst === tag) renderDetail();
+  }
+}
+/* R3: per-tone evidence + lineage expandable on the flag row */
+function wireEvToggles(){
+  document.querySelectorAll('#flagBody2 .evtog').forEach(t => t.addEventListener('click', () => {
+    const r = document.getElementById('evsub-' + t.dataset.ev);
+    if(r) r.style.display = r.style.display==='none' ? '' : 'none';
+  }));
+}
+function fmtDate(iso){ const m = String(iso).match(/(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[2]}/${m[3]}/${m[1]}` : iso; }
+function syncCaptureLabels(){
+  const sel = $('#stateSel');
+  // D14 (#12 run 1, 2026-11-30): the FIRST option was unconditionally
+  // relabelled with the latest capture's date ("Data: 11/30/2026") even
+  // when it is the baseline option — the baseline read as a capture. Label
+  // per option's own tag; baseline never borrows a capture's date.
+  if(sel && sel.options){
+    for (const o of sel.options){
+      o.textContent = (o.value === 'baseline')
+        ? `Baseline only · ${fmtDate(CAPS.baseline.at)}`
+        : `Data: ${fmtDate(o.value)}`;
+    }
+  }
+  const asOfW = `Data as of ${fmtDate(lastRun.date)}`;
+  const asOfB = `Data as of ${fmtDate(CAPS.baseline.at)}`;
+  const nc = $('#navCapture'), he = $('#heroCapture'), lc = $('#landCapture'), cc = $('#capChip');
+  // Global freshness is independent of historical Status/Explorer selection.
+  if(nc){
+    nc.textContent = latestCapture.state === 'fresh' ? 'No data yet'
+      : `Data as of ${fmtDate(String(latestCapture.at).slice(0,10)) || '—'}`;
+    nc.title = latestCapture.tag === 'baseline' ? 'Baseline freeze — no capture yet'
+      : `Latest capture: ${latestCapture.tag || 'not available'}`;
+  }
+  if(dst==='fresh'){
+    if(he) he.textContent = 'No data yet — awaiting baseline freeze';
+    if(lc) lc.textContent = he.textContent;
+    if(cc) cc.textContent = 'No data yet — fresh store (awaiting baseline freeze)';
+    return;
+  }
+  if(dst==='baseline'){
+    if(he) he.textContent = asOfB;
+    if(lc) lc.textContent = asOfB;
+    if(cc) cc.textContent = `${asOfB} — no capture yet`;
+    return;
+  }
+  if(he) he.textContent = asOfW;
+  if(lc) lc.textContent = asOfW;
+  if(cc) cc.textContent = `${asOfW} ${lastRun.time}`;
+}
+function renderAll(){
+  syncCaptureLabels();
+  renderFlags(); renderDetail(); renderQueue(); renderWatch(); renderStatus(); renderEvents(); wireEvToggles();
+}
+let pageMode = 'explore'; // 'explore' | 'ops' | 'queue' — which top-level page owns the explorer screen
+/* C7: capture-state selector — week1 sample / baseline (no capture yet) — dropdown */
+$('#stateSel').addEventListener('change', e => { stateSelChanged(e.target.value); });
+/* R1/D69: on-demand capture with preconditions (§5 R2 + Amd.7) — refusals render at the capture action */
+let capturing = false;
+function setCaptureBusy(on){
+  [$('#landGo')].forEach(el => {
+    if(!el) return;
+    el.textContent = on ? '⟳ capturing…' : '⟳ Capture & refresh';
+    el.style.opacity = on ? .6 : 1;
+    el.style.pointerEvents = on ? 'none' : '';
+  });
+}
+/* D10 (#12 run 1, 2026-11-30): a SECOND session (fresh page load) never
+   saw an in-flight capture — the console always rendered 'idle' and the
+   button stayed active. Poll /api/capture/state on a boot interval: any
+   session shows the running capture in the console, greys the button,
+   and auto-refreshes the data when it completes. */
+let __inflightPoll = null;
+function startInflightPoll(){
+  if(__inflightPoll) return;
+  __inflightPoll=setInterval(async()=>{
+    if(capturePoll || window.__capturing) return;
+    try{
+      const state=await apiJson('/api/capture/state');
+      if(state.run){
+        renderCaptureProgress(state.run);
+        if(state.inflight) watchCapture(state.run.run_id);
+      }
+    }catch(e){ /* retain last known status; active polling reports outages */ }
+  },3000);
+}
+/* Review confirmation is explicit and bound to the selected action/category. */
+$('#queueBody').addEventListener('change', e => {
+  const row=e.target.closest('tr'); if(!row) return;
+  row.querySelector('.confirm-review')?.remove();
+  const decision=row.querySelector('.qdec'), category=row.querySelector('.qcat');
+  if(!decision?.value) return;
+  const action=decision.value, token=decision.dataset.q, cat=category?.value || 'other';
+  const button=document.createElement('button');button.className='pgbtn confirm-review';
+  button.textContent='Confirm '+action+' ('+cat+')';
+  button.addEventListener('click', async()=>{
+    button.disabled=true;
+    try{await doReview(token,action,cat);}catch(error){refusal('Review failed: '+error.message);}finally{button.disabled=false;}
+  });
+  decision.parentElement.appendChild(button);
+});
+/* C4/D66: add-token intake with refuse-to-clobber.
+   D7 (#12 run 1, 2026-11-30): the add path (Bluesky/Media Cloud fetch +
+   baseline write) takes ~10–30s and previously gave ZERO feedback — the
+   button sat static. Now it shows a busy state ('adding…') and disables
+   while the request is in flight; refusals still render in the box. */
+$('#addTokenBtn').addEventListener('click', () => {
+  const v = $('#addTokenInput').value.trim();
+  if(!v) return;
+  const btn = $('#addTokenBtn'), inp = $('#addTokenInput');
+  if (btn.dataset.busy === '1') return;      // D7: no double-submit mid-add
+  btn.dataset.busy = '1';
+  btn.textContent = 'adding…'; btn.style.opacity = .6; btn.style.pointerEvents = 'none';
+  inp.disabled = true;
+  doAddToken(v).finally(() => {
+    delete btn.dataset.busy;
+    btn.textContent = '+ Add token'; btn.style.opacity = ''; btn.style.pointerEvents = '';
+    inp.disabled = false;
+  });
+});
+/* C5/D69: retire with confirm + history retention */
+$('#watchBody').addEventListener('click', e => {
+  const t = e.target.closest('.revbtn[data-ret]'); if(!t) return;
+  if(t.dataset.arm !== '1'){
+    t.dataset.arm = '1'; t.textContent = 'Confirm?'; t.style.borderColor = '#ff8d83'; t.style.color = '#ff8d83';
+    setTimeout(()=>{ t.dataset.arm = ''; t.textContent = 'Retire'; t.style.borderColor = ''; t.style.color = ''; }, 2600);
+    return;
+  }
+  doRetire(t.dataset.ret);
+});
+/* BevTrend logo → landing */
+$('#logoBtn').addEventListener('click', () => showScreen('land'));
+/* Start capture in place; navigation remains under the user's control. */
+$('#landGo').addEventListener('click', () => runCapture(true));
+/* page header: Capture & refresh — refreshes the data no matter which page you're on */
+
+/* page title + nav highlight helpers */
+function extTitle(t){ const e = $('#extitle'); if(e) e.textContent = t; }
+function setNavActive(go){ document.querySelectorAll('.navlinks a').forEach(a => a.classList.toggle('active', a.dataset.go===go)); }
+
+renderFlags(); renderDetail(); renderQueue(); renderWatch(); renderStatus(); renderEvents(); renderConsole('idle'); wireEvToggles(); syncCaptureLabels(); showScreen('land'); startInflightPoll();
+$('#floorIconsLand').innerHTML = FLOOR;
+$('#floorIconsExp').innerHTML = FLOOR;
+</script>
+
+<script>
+(function boot(){
+  const tryBoot = async function(){
+    try{ await loadAll(); }catch(e){ console.error('boot loadAll failed', e); }
+    syncCaptureLabels();
+    renderAll();
+    renderConsole('idle');
+    try{const state=await apiJson('/api/capture/state');if(state.run){renderCaptureProgress(state.run);if(state.inflight)watchCapture(state.run.run_id);}}catch(e){refusal('Live status unavailable: '+e.message);}
+    showScreen('land');
+  };
+  tryBoot();
+})();
+</script>
+</body>
+</html>
