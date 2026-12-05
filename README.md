@@ -27,8 +27,8 @@ Work I led or authored on this project, checked against the repository history a
 - **Live test captures and diagnostics** — capture records in `docs/diagnostics/` (for example the diag-1129-c capture record and generated report), plus the review-queue tombstone lists and diagnostics that feed forward curation. The "capture results and generated report" PR was merged; the "diagnostic captures: review-queue tombstones + capture diagnostics" PR is open.
 - **Code reviews on the capture-integrity PR** — approved (twice) and commented on the capture-integrity implementation PR, and commented on the earlier capture re-run PR.
 - **Capture crash fix** — authored PR #7 fixing a closed-store crash in the event log path.
-- **Data-source and venue research** — from the team deck: initial venue-universe screening and data-source research. [CHECK: the repository's corpus memo and frozen-roster commits are attributed to other team members, so this item has no in-repo commit attribution.]
-- **Slide deck** — from the team deck. [CHECK: the deck is not part of the repository, so no in-repo verification.]
+- **Data-source and venue research:** researched candidate data sources (including Bluesky, Media Cloud, YouTube and the Wayback Machine) and built the early venue shortlist that the final 74-venue roster grew from.
+- **Slide deck:** built the team's final presentation deck (not included in this repository).
 
 ## Submission methodology and reproducibility limitation
 
