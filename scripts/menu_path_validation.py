@@ -105,27 +105,31 @@ def main():
     # S4 uses highball (4 baseline venues — B open) because the adopt->diffuse
     # path requires a non-saturated entity (D56: Adopting is now B-subject;
     # ginger beer at 21 baseline venues would correctly be news-regime-typed).
-    # week8: 1 venue NYC + bluesky corroboration -> Adopting
-    injections(store, 'week8', 'highball', 'NYC', 1, bsky=40)
+    # Metro choice: LA and Chicago have NO baseline highball presence, which
+    # matters under the D86 arrival-lag window (lag > 8 suppresses Diffusing).
+    # Houston/NYC/Denver are already baseline-sustained for highball, so a
+    # leader there would measure the arrival lag from baseline and never fire.
+    # week8: 1 venue LA + bluesky corroboration -> Adopting
+    injections(store, 'week8', 'highball', 'LA', 1, bsky=40)
     eng('week8').run()
     f8 = {x['flag'] for x in store.flags('week8') if x['entity'] == 'highball'}
-    # week9: 2 NYC + 1 CHI + corroboration — CHI's FIRST appearance is the
+    # week9: 2 LA + 1 CHI + corroboration — CHI's FIRST appearance is the
     # LATEST capture, so its persistence floor's second observation doesn't
     # exist yet -> PENDING CONFIRM (D86), never a false-final diffusing.
-    injections(store, 'week9', 'highball', 'NYC', 2, bsky=55)
+    injections(store, 'week9', 'highball', 'LA', 2, bsky=55)
     injections(store, 'week9', 'highball', 'Chicago', 1, bsky=55)
     eng('week9').run()
     f9 = {x['flag'] for x in store.flags('week9') if x['entity'] == 'highball'}
-    # week10: CHI recurs -> first-sustained (week9) + NYC sustained (week8)
+    # week10: CHI recurs -> first-sustained (week9) + LA sustained (week8)
     # -> arrival lag 1 -> Diffusing.
-    injections(store, 'week10', 'highball', 'NYC', 2, bsky=60)
+    injections(store, 'week10', 'highball', 'LA', 2, bsky=60)
     injections(store, 'week10', 'highball', 'Chicago', 1, bsky=60)
     eng('week10').run()
     f10 = {x['flag'] for x in store.flags('week10') if x['entity'] == 'highball'}
     check('Adopting in week8', 'adopting' in f8, f'flags={sorted(f8)}')
     check('NO diffusing at week9 (CHI pending confirm — D86 floor)',
           'diffusing' not in f9, f'flags={sorted(f9)}')
-    check('Diffusing at week10 (lag 1: NYC week8 -> CHI week9)',
+    check('Diffusing at week10 (lag 1: LA week8 -> CHI week9)',
           'diffusing' in f10, f'flags={sorted(f10)}')
 
     # ---- E1 (Astra B4): repeat sightings of the SAME venue must collapse ----
