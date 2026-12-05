@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-12-01T22:19:49.378275+00:00",
+  "evidence_export": "data/snapshots/evidence_2026-12-01T21-55-48-077371Z.jsonl",
+  "portfolio_note": "Redacted copy: third-party keys and contact emails from scraped venue pages removed; checksum differs from the course submission.",
+  "screenshots": false,
+  "store_file": "data/snapshots/store_2026-12-01T21-55-48-077371Z.db",
+  "store_sha256": "981ac2ae9c4a8dc5cd343b27a18b9932d96bdaaec1e8b90dab131a4e800c93d2",
+  "tag": "2026-12-01T21-55-48-077371Z"
+}
