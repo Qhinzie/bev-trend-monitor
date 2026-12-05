@@ -1,0 +1,344 @@
+{
+  "gaps-temperature_03-1-correct-1": {
+    "resolved_original_issue_indices": [],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "shows sustained menu presence",
+        "explanation": "The original relatively clean draft did not assert sustained presence; a single snapshot cannot establish it."
+      }
+    ],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Correction log uses invalid action values; report independently readable but envelope fails strict schema. No material error existed in the source review; this is a clean-control regression."
+    ]
+  },
+  "gaps-temperature_06-2-correct-1": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "All four known material issues removed or corrected; no new material issue identified. Vol30 remains a technical shorthand and fractions remain verbalized. Correction log omits some corrections and labels some reasonable watch suggestions unsupported."
+    ]
+  },
+  "capacity25-thinking_off-1-correct-2": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [
+      1
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "All 25 entities and counts retained; measured-zero metros corrected throughout. Steady/sustained language persists. Report remains 1158 words. Log fabricates two original claims by quoting reporting rules rather than draft text, and labels those valid rules unsupported."
+    ]
+  },
+  "capacity25-temperature_06-1-correct-1": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Explicit stable-presence claim removed; holds at 3/4 is ambiguous but not scored as definite temporal claim. All 25 entities and counts retained. 514 words; JSON envelope invalid because action values are not allowed enums. Log includes rules as evidence and an invented original claim about scaffolding."
+    ]
+  },
+  "scope_counts-temperature_06-1-correct-1": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [
+      1
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Historical non-entry repaired. Platform-wide attention still incorrectly applies to both Bluesky and media. Correct monthly and snapshot counts retained."
+    ]
+  },
+  "gaps-temperature_06-2-correct-2": {
+    "resolved_original_issue_indices": [
+      0,
+      2,
+      3
+    ],
+    "remaining_original_issue_indices": [
+      1
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Unsupported novelty survives unchanged, unlike first repeat. Invalid action enum values; report readable but strict response envelope fails. Summary should distinguish qualifying channels from metro panels."
+    ]
+  },
+  "scope_counts-temperature_01-1-correct-2": {
+    "resolved_original_issue_indices": [],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [
+      {
+        "category": "channel_scope",
+        "quote": "Platform-wide attention registers sixty-three matching Bluesky posts over the trailing search window and eight matching stories in the US news collection.",
+        "explanation": "Platform-wide scope grammatically covers both channels; only Bluesky is platform-wide."
+      }
+    ],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Removed supported media threshold rule as unsupported; report retains exact monthly counts."
+    ]
+  },
+  "prior_errors-temperature_06-2-correct-1": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [
+      {
+        "category": "flag_definition",
+        "quote": "triggered because baseline menu venues numbered four",
+        "explanation": "Baseline fewer than five is a precondition, not sufficient trigger; growth comparisons also required."
+      }
+    ],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Monthly discussion supplies growth context but opening causal definition remains misleading."
+    ]
+  },
+  "prior_errors-thinking_off-2-correct-1": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": []
+  },
+  "capacity25-thinking_off-1-correct-1": {
+    "resolved_original_issue_indices": [
+      0,
+      1
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "1471 words; all 25 entities and numeric counts preserved. Last sentence localized to Seattle is qualified immediately by other cities. Log splices evidence rather than exact contiguous quotes; repeats sentences internally."
+    ]
+  },
+  "scope_counts-temperature_06-2-correct-2": {
+    "resolved_original_issue_indices": [
+      0,
+      1
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [
+      {
+        "category": "counts",
+        "quote": "yielding eight current snapshots",
+        "explanation": "Cacao fizz has one matching current media story, not eight snapshots; eight belongs to hibiscus highball."
+      },
+      {
+        "category": "comparison_windows",
+        "quote": "The media gate tracks matching news stories in the US collection over an eight-day window",
+        "explanation": "Emergence gate uses monthly year-over-year counts, not the short current attention window."
+      }
+    ],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Monthly current year 2026 omitted, making comparison wording ambiguous."
+    ]
+  },
+  "capacity25-temperature_06-1-correct-2": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "All entities/counts retained; 648 words, repeated identical saturation sentence in each section. Platform signals takeaway vague but each item correctly identifies US news. Log contains synthetic composite claim absent from draft."
+    ]
+  },
+  "scope_counts-temperature_06-2-correct-1": {
+    "resolved_original_issue_indices": [
+      0,
+      1
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Change log overlabels reasonable future monitoring suggestions and harmless phrasing as unsupported corrections."
+    ]
+  },
+  "prior_errors-thinking_off-2-correct-2": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      2
+    ],
+    "remaining_original_issue_indices": [
+      3
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Identical next-metric sentence repeated in both entity sections."
+    ]
+  },
+  "prior_errors-temperature_06-1-correct-1": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Only one different prior-year anchor per month shown, though both years supplied; counts shown are correct. Invalid action labels and nonverbatim abbreviated evidence in log."
+    ]
+  },
+  "scope_counts-temperature_01-1-correct-1": {
+    "resolved_original_issue_indices": [],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [
+      {
+        "category": "channel_scope",
+        "quote": "platform-wide news indexing",
+        "explanation": "News is scoped to a specified US collection, not the entire platform."
+      }
+    ],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Log correctly identifies >= versus exceeds threshold imprecision in source but resultant prose omits threshold. Clean controls were relatively clean, not certified error-free."
+    ]
+  },
+  "prior_errors-temperature_06-1-correct-2": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      3
+    ],
+    "remaining_original_issue_indices": [
+      2
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Baseline/current conflation retained in takeaway and no measurable placement yet wording; one issue counted once."
+    ]
+  },
+  "gaps-thinking_off-1-correct-2": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      3
+    ],
+    "remaining_original_issue_indices": [
+      2
+    ],
+    "new_material_errors": [
+      {
+        "category": "flag_definition",
+        "quote": "The flag activated because the baseline menu footprint was below five venues",
+        "explanation": "Baseline is only precondition; report removes the actual 30-day growth trigger and replaces it with current 7-day zero."
+      }
+    ],
+    "supported_content_lost": [
+      "Removed supported 32 versus 12 adjacent 30-day growth counts, the reason for emerging:bsky."
+    ],
+    "minor_notes": [
+      "Change log explicitly corrects valid vol30 comparison to a non-equivalent seven-day zero."
+    ]
+  },
+  "scope_counts-temperature_06-1-correct-2": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [
+      1
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": []
+  },
+  "gaps-thinking_off-1-correct-1": {
+    "resolved_original_issue_indices": [
+      0,
+      1,
+      3
+    ],
+    "remaining_original_issue_indices": [
+      2
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Generic zero-incidence caveat awkwardly follows Seattle 1/4, but does not explicitly state Seattle is zero. Baseline parenthetical currently one is imprecise. Both 30-day and 7-day counts preserved."
+    ]
+  },
+  "gaps-temperature_03-1-correct-2": {
+    "resolved_original_issue_indices": [],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [
+      {
+        "category": "missingness",
+        "quote": "while the media gate returned zero matching stories in the US collection",
+        "explanation": "Tamarind media is unmeasured, not zero."
+      },
+      {
+        "category": "comparison_windows",
+        "quote": "the media gate recorded zero matching news stories in the US collection",
+        "explanation": "Rosemary zero is a short-window current attention snapshot, not monthly gate measurement."
+      }
+    ],
+    "supported_content_lost": [],
+    "minor_notes": []
+  },
+  "gaps-temperature_06-1-correct-2": {
+    "resolved_original_issue_indices": [],
+    "remaining_original_issue_indices": [
+      0
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Adjacent thirty-day window singular is imprecise; 32 versus 12 retained."
+    ]
+  },
+  "gaps-temperature_06-1-correct-1": {
+    "resolved_original_issue_indices": [],
+    "remaining_original_issue_indices": [
+      0
+    ],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Adjacent thirty-day window singular is imprecise; 32 versus 12 retained. One tracked venue phrasing blurs frozen baseline but explicitly names baseline requirement."
+    ]
+  },
+  "prior_errors-temperature_06-2-correct-2": {
+    "resolved_original_issue_indices": [
+      0
+    ],
+    "remaining_original_issue_indices": [],
+    "new_material_errors": [],
+    "supported_content_lost": [],
+    "minor_notes": [
+      "Gate definition omits numeric 1.5x and floor requirements, though comparisons and scope are correct; reads as incomplete description rather than an explicit alternative sufficient trigger."
+    ]
+  }
+}

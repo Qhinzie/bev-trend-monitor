@@ -1,0 +1,6 @@
+{
+  "sha256_before": "109bad3f6e57d3494ddf6d1493d240a8f45f1d388149cf7edf99259677c34b8a",
+  "sha256_after": "109bad3f6e57d3494ddf6d1493d240a8f45f1d388149cf7edf99259677c34b8a",
+  "unchanged": true,
+  "scope": "working repository data/monitor.db; harness uses only saved synthetic prompts"
+}

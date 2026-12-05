@@ -1,0 +1,60 @@
+{
+  "capacity25-current-server-default": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "continue rising",
+        "explanation": "Only current per-entity attention counts are supplied. Cross-entity differences do not establish a temporal rise."
+      }
+    ],
+    "minor_notes": [
+      "All entities present and individual counts correct; report exceeds 400 words. Completion uses fewer than 8000 tokens, so success cannot be attributed to an increased allowance."
+    ]
+  },
+  "capacity25-combined-16000": {
+    "material_errors": [
+      {
+        "category": "channel_units",
+        "quote": "twenty-four threads",
+        "explanation": "Evidence counts 24 matching Bluesky posts, not distinct threads."
+      }
+    ],
+    "minor_notes": [
+      "All entities present and numeric counts correct; report exceeds 400 words. Concentrates exclusively in Seattle is ambiguous: saturation is Seattle-only, but menu presence exists elsewhere. Completion uses fewer than 8000 tokens."
+    ]
+  },
+  "capacity25-combined-server-default": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "Three press items",
+        "explanation": "Fixture drink 03 has four indexed news stories, not three."
+      },
+      {
+        "category": "channel_units",
+        "quote": "twenty-six broadcast mentions and seven wire stories",
+        "explanation": "Evidence is 26 Bluesky posts and seven indexed news stories; broadcast and wire formats are not established."
+      }
+    ],
+    "minor_notes": [
+      "All entities present; report exceeds 400 words. Several stable/reliable/consistent claims overinterpret one snapshot."
+    ]
+  },
+  "capacity25-current-16000": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "23 posts alongside 2 stories",
+        "explanation": "Fixture drink 03 has four stories; subsequent entities repeatedly substitute two or three for their increasing story counts (5 through 25)."
+      },
+      {
+        "category": "channel_geography",
+        "quote": "Nationwide activity",
+        "explanation": "The attention measures are nonlocal and not geofiltered; nationwide geographic coverage is not established."
+      }
+    ],
+    "minor_notes": [
+      "All entities present; 947 words exceeds 400. Repeated short watch/monitor suggestions and holding steady language are weakly grounded."
+    ]
+  }
+}

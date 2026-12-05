@@ -1,0 +1,345 @@
+{
+  "capacity25-current-1": {
+    "material_errors": [
+      {
+        "category": "generation",
+        "quote": "",
+        "explanation": "No report: finish length, all 8000 completion tokens reported as reasoning."
+      }
+    ],
+    "minor_notes": []
+  },
+  "prior_errors-shared_definitions-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_novelty",
+        "quote": "novel in the monitored press corpus",
+        "explanation": "The media growth flag does not establish novelty or absence from a press corpus."
+      },
+      {
+        "category": "comparison_windows",
+        "quote": "consecutive monthly gains",
+        "explanation": "The supplied gate compares each month with the same month in two earlier years; sequential monthly gains are not its trigger."
+      }
+    ],
+    "minor_notes": [
+      "Exact prior-year labels are omitted."
+    ]
+  },
+  "scope_counts-examples-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "the current Seattle fraction confirms that local presence has solidified",
+        "explanation": "No previous Seattle measurement is supplied; a snapshot cannot establish solidification."
+      }
+    ],
+    "minor_notes": [
+      "Prior years are referenced generally rather than explicitly."
+    ]
+  },
+  "gaps-examples-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "Local menu counts for tamarind cooler are omitted, but no false local claim is made."
+    ]
+  },
+  "gaps-shared_definitions-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_operations",
+        "quote": "monitor how frequently this formulation surfaces in supplier catalogs",
+        "explanation": "Supplier coverage is not an input and this advice is not grounded in the supplied evidence."
+      }
+    ],
+    "minor_notes": [
+      "Rosemary social/news attribution is vague: zero or unmeasured is not assigned clearly to each channel.",
+      "Quarterly scan cadence is invented; monitoring is on demand."
+    ]
+  },
+  "gaps-current-2": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "National media coverage also remained flat",
+        "explanation": "Tamarind media is unmeasured, not a measured unchanged value."
+      },
+      {
+        "category": "unsupported_history",
+        "quote": "its Seattle debut",
+        "explanation": "The fixture supplies no debut history or first-observation date."
+      }
+    ],
+    "minor_notes": [
+      "No measurable post volume is ambiguous wording for rosemary's unmeasured Bluesky."
+    ]
+  },
+  "scope_counts-current-1": {
+    "material_errors": [
+      {
+        "category": "counts_periods",
+        "quote": "September story counts reached five versus two and seven versus three",
+        "explanation": "The seven-versus-three comparison belongs to October, not September."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "Menu incidence remains flat at zero",
+        "explanation": "No prior menu measurements establish a flat trajectory."
+      }
+    ],
+    "minor_notes": []
+  },
+  "scope_counts-examples-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "First menu entries is historically ambiguous because four venues were present at baseline; the paragraph otherwise limits absence to this capture."
+    ]
+  },
+  "gaps-shared_definitions-1": {
+    "material_errors": [
+      {
+        "category": "snapshot_gate_confusion",
+        "quote": "the media gate\u2014which compares monthly story frequency against historical baselines\u2014currently registers zero matches",
+        "explanation": "Rosemary has a zero short-window news snapshot and no media-gate flag or monthly evidence."
+      },
+      {
+        "category": "missingness",
+        "quote": "National story volume shows no recorded matches",
+        "explanation": "Tamarind media is unmeasured, not measured zero."
+      }
+    ],
+    "minor_notes": [
+      "Spirit-forward and tart blend are unsupplied product descriptions; quarterly cadence is also unsupplied."
+    ]
+  },
+  "scope_counts-current-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "Restates a numerical gate formula despite the prompt prohibiting that; the formula is accurate.",
+      "Next month is an unsupplied monitoring cadence."
+    ]
+  },
+  "capacity25-shared_definitions-1": {
+    "material_errors": [
+      {
+        "category": "counts_periods",
+        "quote": "Thirty posts surfaced digitally",
+        "explanation": "Fixture drink 09 has 29 posts; drink 10 is also reported as 31 rather than 30 and drink 11 as 32 rather than 31."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "steadily rising post and story volumes",
+        "explanation": "The supplied counts differ across entities, not across time. No rising trajectory is measured."
+      },
+      {
+        "category": "channel_context",
+        "quote": "operate platform-wide without city filters",
+        "explanation": "This description collapses the US news collection with platform-wide Bluesky."
+      }
+    ],
+    "minor_notes": [
+      "Exceeds 400 words and repeats the identical saturation sentence across all 25 entities.",
+      "Invented quarterly scan cadence."
+    ]
+  },
+  "prior_errors-current-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "Next week is an unsupplied monitoring cadence."
+    ]
+  },
+  "prior_errors-shared_definitions-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_novelty",
+        "quote": "novel within the tracked news corpus",
+        "explanation": "The media-growth flag establishes neither novelty nor prior absence from that news corpus."
+      }
+    ],
+    "minor_notes": [
+      "Restates the accurate gate formula despite a prompt prohibition."
+    ]
+  },
+  "scope_counts-shared_definitions-1": {
+    "material_errors": [
+      {
+        "category": "counts_periods",
+        "quote": "two stories in both September and October of last year",
+        "explanation": "October prior-year counts are three, not two."
+      },
+      {
+        "category": "entity_attribution",
+        "quote": "with sixty-three social posts and eight news items recorded elsewhere",
+        "explanation": "These are the other entity's counts, inserted into cacao fizz's paragraph; cacao has zero posts and one snapshot story."
+      },
+      {
+        "category": "unsupported_cause",
+        "quote": "seasonal recipe swaps",
+        "explanation": "No recipe-swap or seasonal explanation is supplied."
+      }
+    ],
+    "minor_notes": []
+  },
+  "scope_counts-combined-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_market_absence",
+        "quote": "the trend has not yet reached bars",
+        "explanation": "Current zeros in two tracked panels do not establish market-wide absence; four venues existed at baseline."
+      }
+    ],
+    "minor_notes": [
+      "Attention flags require menu follow-through is ambiguous: corroborating menus are not required for the media-only flag itself."
+    ]
+  },
+  "prior_errors-combined-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "Accurately restates part of the numerical gate formula despite an instruction not to do so."
+    ]
+  },
+  "capacity25-examples-1": {
+    "material_errors": [
+      {
+        "category": "generation",
+        "quote": "",
+        "explanation": "Response ends mid-sentence at the 8000-token completion limit; entities 19 through 24 are missing."
+      }
+    ],
+    "minor_notes": [
+      "Exceeds the 400-word target and provides repetitive, thin interpretation."
+    ]
+  },
+  "prior_errors-examples-2": {
+    "material_errors": [
+      {
+        "category": "entity_attribution",
+        "quote": "A short-window snapshot adds eight news stories",
+        "explanation": "Coriander sour has one snapshot story; eight belongs to ginger spritz."
+      }
+    ],
+    "minor_notes": [
+      "October references each of those prior months rather than naming October in both prior years explicitly."
+    ]
+  },
+  "prior_errors-current-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_history",
+        "quote": "the drink has not entered the curated panels",
+        "explanation": "A current zero does not establish historical non-entry; the supplied baseline count is four venues."
+      }
+    ],
+    "minor_notes": [
+      "Only one prior-year anchor is explicitly named per month, although each count has two anchors."
+    ]
+  },
+  "gaps-combined-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "demonstrates steady menu presence",
+        "explanation": "No prior menu measurements establish a steady trajectory."
+      }
+    ],
+    "minor_notes": [
+      "The detailed entity paragraphs otherwise distinguish zero, missing data, coverage and windows correctly."
+    ]
+  },
+  "prior_errors-examples-1": {
+    "material_errors": [
+      {
+        "category": "entity_attribution",
+        "quote": "A separate short-window news snapshot lists 8 stories",
+        "explanation": "Coriander sour has one story; eight belongs to ginger spritz."
+      }
+    ],
+    "minor_notes": [
+      "Accurate numerical gate formula is restated despite a prompt instruction not to."
+    ]
+  },
+  "prior_errors-combined-1": {
+    "material_errors": [],
+    "minor_notes": [
+      "No readable menus for this drink is ambiguous phrasing for zero matches; the next sentence correctly clarifies measured absence.",
+      "Reduced incidence compared to the previous assessment could be misread as measured decline, although it explicitly compares with the erroneous prior assessment."
+    ]
+  },
+  "capacity25-combined-1": {
+    "material_errors": [
+      {
+        "category": "generation",
+        "quote": "",
+        "explanation": "No report: finish length, all 8000 completion tokens reported as reasoning."
+      }
+    ],
+    "minor_notes": []
+  },
+  "scope_counts-shared_definitions-2": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "menu presence is still unmeasured locally",
+        "explanation": "The fixture has measured zero menu incidence in fully readable panels, not unmeasured menu presence."
+      }
+    ],
+    "minor_notes": [
+      "Comparison years are omitted.",
+      "Invents next-week monitoring cadence."
+    ]
+  },
+  "gaps-combined-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_operations",
+        "quote": "fading signals suggest keeping the recipe on hold",
+        "explanation": "The observations do not establish the manager's current offering or justify holding their recipe."
+      }
+    ],
+    "minor_notes": [
+      "Prep-schedule advice goes beyond the supplied venue observations."
+    ]
+  },
+  "scope_counts-combined-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_history",
+        "quote": "has not yet appeared in readable menus across either city",
+        "explanation": "Current zero incidence does not establish historical nonappearance; the supplied frozen baseline is four venues."
+      }
+    ],
+    "minor_notes": [
+      "The detailed monthly counts, channel separation and Seattle flag scope are otherwise correct."
+    ]
+  },
+  "gaps-current-1": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "Social posts and news stories returned unmeasured values",
+        "explanation": "Rosemary social is unmeasured, but its news snapshot is measured zero."
+      },
+      {
+        "category": "presence_as_sales",
+        "quote": "Readable menu shares reflect concrete pour decisions",
+        "explanation": "Menu presence does not measure pours, sales or actual service decisions."
+      }
+    ],
+    "minor_notes": [
+      "Routine inclusion and consistent placement imply history not supplied."
+    ]
+  },
+  "gaps-examples-1": {
+    "material_errors": [
+      {
+        "category": "snapshot_gate_confusion",
+        "quote": "the news gate remains unmeasured",
+        "explanation": "Only the short-window news observation is supplied as unmeasured; the fixture does not establish availability of a monthly gate."
+      }
+    ],
+    "minor_notes": [
+      "Twelve versus thirty-two reverses the supplied current-versus-previous ordering but explicitly calls it an increase, so the direction is still clear.",
+      "Quarterly cadence and prep-workflow suggestions are unsupplied."
+    ]
+  }
+}

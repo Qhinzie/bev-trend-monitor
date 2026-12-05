@@ -1,0 +1,101 @@
+{
+  "recorded_at_utc": "2026-12-01T06:03:52.124907+00:00",
+  "model": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+  "temperature": 0.6,
+  "method": "Actual course-model calls via both report functions, synthetic evidence in temporary SQLite stores. Project database hash unchanged for each round. Generation status ok is not a semantic pass.",
+  "offline_checks": {
+    "report_memory": 13,
+    "bluesky_d13": 10,
+    "report_grounding": 3
+  },
+  "final_review": {
+    "geographic_saturation": "Both batch samples restrict saturation to the New York tracked panel.",
+    "channel_comparison": "No cross-unit ranking in final samples; both batch samples still misname the short-window media snapshot as a media gate contribution.",
+    "arithmetic": "All final samples use five-versus-two counts without doubled/tripled claims. First batch omits the current comparison year; other samples identify 2026.",
+    "audience": "No retail assortment or shelf-placement recommendations in final samples. Unsupported references to the manager's own shelves/glassware or local drink lists remain in batch prose.",
+    "other_limits": "Batch prose overstates small-count momentum and can conflate present menu absence with the frozen baseline. Per-entity prose calls social attention inactive from zero search matches. These require human review.",
+    "style": "Variation and no-verbatim-sentence instructions retained. No exact repeated sentences detected across the two final batch reports by a simple punctuation split; this is not a general guarantee.",
+    "identical_sentences_between_final_batches": [],
+    "verdict": "Improved, but not cleared for unattended factual publication. Do not claim all semantic cases passed."
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "samples": [
+        {
+          "case": "batch-cap-1",
+          "status": "ok",
+          "prompt_hash": "9ec7e6a9428b9ac2",
+          "text": "**whiskey smash | emerging:media**\nThis flag places the drink in the early stage, signaling qualifying press growth while it still rests on fewer than five menus. Of the venues we track, the menu signal is currently absent: Chicago 0/4 and NYC 0/4. External attention is carrying the story. Bluesky, which tracks platform-wide posts regardless of location, recorded zero matching posts in the trailing seven-day window. The US news collection pulled 41 snapshots, driven by a media gate firing\u2014coverage more than 1.5x the same months of both prior years\u2014while it was still on few menus. The monthly anchor confirms the pattern: October and November 2026 each delivered five stories against two in both 2025 and 2024. Because those comparisons run same-month year-over-year, the press bump may simply reflect recurring seasonal demand rather than a structural shift. Watch whether bartenders translate this press cycle into actual pour-list additions beyond our current sample.\n\n**yuzu | saturating**\nThis flag places the drink in the established stage, confirming it has filled a high share of standard slots in a dense market. Of the venues we track, presence is already measurable: Chicago 1/4 and NYC 3/4. Outside the venue panel, Bluesky logged 75 matching posts platform-wide and the US news collection captured 41 stories. The item has moved past early testing and is occupying regular cocktail positions. Monitor whether Chicago\u2019s 1/4 count climbs toward parity or if New York begins rotating it out as bartenders hit practical capacity limits.\n\n**Capture Takeaway**\nPress volume spiked around whiskey smash while it remains completely off our tracked menus, whereas yuzu is already entrenched in a major metro. For your floor, treat the first as a press-to-pour test and the second as an inventory rotation checkpoint. Track which signals actually convert to back-bar movement before adjusting procurement.",
+          "word_count": 297
+        },
+        {
+          "case": "batch-cap-2",
+          "status": "ok",
+          "prompt_hash": "a6f855ff5c384332",
+          "text": "**whiskey smash**\n`whiskey smash` carries an `emerging:media` flag, signaling early-stage attention where press volume qualifies relative to its baseline while the drink rests on fewer than five menus. Of the venues we track, presence is absent among successfully read menus: Chicago 0/4 and NYC 0/4. Bluesky logged zero matching posts platform-wide. The media gate triggered\u2014coverage more than 1.5x the same months of both prior years\u2014anchored by five matching news stories in October 2026 versus two in each of the previous two Octobers, and the same five-to-two ratio holding in November. Because the anchor compares identical calendar months, the lift may simply reflect recurring seasonal demand rather than a structural shift. Watch whether bartenders translate this cycle into pour-list additions beyond our current sample.\n\n**yuzu**\nWith a `saturating` tag, `yuzu` indicates the drink has secured a dominant footprint in a key market. In our monitored venues, New York shows 3/4 availability, which qualifies the saturation flag. Chicago trails at 1/4. Off-menu, Bluesky captured 75 matching posts platform-wide and the news feed pulled 41 stories. Current placement confirms the category is well established. Watch if Chicago closes the gap or if New York starts culling the ingredient from the lineup as staff face constraint pressures.\n\n**Capture Takeaway**\nNews attention surged for whiskey smash even as it stays off all monitored menus, while yuzu holds strong menu presence in New York. Use the first signal to gauge potential adoption interest and review yuzu's stock levels for rotation risks. Let actual pour counts validate external signals before acting.",
+          "word_count": 254
+        },
+        {
+          "case": "per-entity-media",
+          "status": "ok",
+          "prompt_hash": "51b014fed3712649",
+          "text": "Whiskey smash holds an emerging:media flag triggered by growth anchored to 2026-10. Media coverage increased to 5 stories against 2 in October 2025, holding steady at 5 stories versus 2 in November 2025. These year-over-year comparisons indicate rising press interest, yet the lack of seasonal adjustment requires caution; recurring calendar demand may drive the increase rather than a shift in underlying trends.\n\nOn the menu side, incidence remains flat. Our tracked panel shows 0/4 in Chicago and 0/4 in NYC. Both metros display measured zero presence among the sampled venues. Bluesky contributes 0 matching posts platform-wide over the trailing seven-day window.\n\nRemember that media stories measure narrative volume, not purchase intent or local demand. With no menu footprint appearing in the monitored samples, the signal stays isolated to press. Monitor venue incidence for movement beyond these measured zeros; absent that traction, the trend has not yet reached the glass.",
+          "word_count": 149
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "samples": [
+        {
+          "case": "batch-cap-1",
+          "status": "ok",
+          "prompt_hash": "1b80c771e4c71833",
+          "text": "### whiskey smash\nWhiskey smash carries an emerging:media flag driven by story volume that doubled against prior-year baselines for two consecutive months. The media gate evaluates same-month historical anchors; in October 2026, five stories appeared compared to two in October 2025 and two in October 2024, with November repeating this pattern of five stories against two-year comparisons. This attention remains national in scope and does not indicate local demand. Local menu incidence is zero across both Chicago and New York panels, and Bluesky volume shows zero matching posts. The emerging:media signal highlights rising editorial coverage despite the absence of menu presence in the curated venue set. Watch for shifts in local fractions as news momentum continues.\n\n### yuzu\nYuzu registers a saturating flag limited to the New York panel, where the ingredient occupies three of four readable menus. Chicago presents a lower fraction of one occurrence in four menus. Nonlocal attention channels show 75 Bluesky posts and 41 US news stories, reflecting broader visibility that cannot be attributed to specific city performance. The saturation claim applies strictly to the tracked New York panel and does not generalize to other metros. For beverage planning, this indicates a mature adoption level in New York, whereas the lighter footprint in Chicago may warrant investigation into local guest preferences before committing resources.\n\n### Capture Takeaway\nThese captures reveal distinct states: whiskey smash is accumulating news interest without translating to menu placement, while yuzu shows established saturation in New York alongside a restrained presence in Chicago. Track whiskey smash for potential menu conversion as coverage persists, and assess yuzu opportunities in regions where local fractions lag.",
+          "word_count": 271
+        },
+        {
+          "case": "batch-cap-2",
+          "status": "ok",
+          "prompt_hash": "4e2b0e7591a913e9",
+          "text": "### emerging:media\nNational editorial interest in whiskey smash has accelerated, triggering an emerging:media flag, a signal that activates when monthly story volume doubles against equivalent months from the last two years. In October 2026, five stories appeared compared to two in October 2025 and two in October 2024; November repeated this pattern with five stories against two-story comparisons for both prior years. This attention reflects national momentum rather than local adoption. Local menu incidence shows zero occurrences in four readable menus for both Chicago and New York, indicating the drink has not yet entered the tracked venue set despite the news activity. Bluesky volume reports zero matching posts. Monitor local fractions to see if this coverage translates to actual menu placement.\n\n### saturating\nYuzu meets the saturation threshold in New York, earning a saturating flag based on local menu density within that specific panel. The ingredient appears in three of four readable menus in NYC, suggesting established integration there, though this conclusion does not extend to other markets. Chicago presents a narrower footprint with one occurrence in four menus. Broader nonlocal channels display 75 Bluesky posts and 41 US news stories, reflecting general visibility that stands apart from local menu incidence. Consider whether the lower Chicago fraction points to regional taste differences worth exploring.\n\n### Capture Takeaway\nWhiskey smash shows news growth without current menu traction in the tracked markets, requiring observation for potential adoption. Yuzu demonstrates confirmed saturation in New York alongside a restrained presence in Chicago, suggesting distinct regional maturity levels that may guide local planning decisions.",
+          "word_count": 259
+        },
+        {
+          "case": "per-entity-media",
+          "status": "ok",
+          "prompt_hash": "3b2404891f1c3e5e",
+          "text": "**Emerging in Media Coverage**\n\nMonthly news mentions for whiskey smash reveal a small-count signal of growth anchored to prior years. October 2026 produced 5 matching stories versus 2 stories in October 2025; November 2026 mirrored this pattern with 5 stories compared to 2 in November 2025. These same-month comparisons highlight increased editorial visibility, though the absolute volumes remain low.\n\nOn-premise adoption has not followed this media trend. Readable menus in the Chicago and New York City panels currently feature the drink 0/4 times each. Digital attention is similarly quiet, recording zero matching posts on Bluesky over the trailing seven-day window. A single news story appeared in the Media Cloud US collection during its capture window, separate from the monthly gates.\n\nWhile conversation around the cocktail is rising in press, this attention has not yet driven menu placement in the monitored metros. Track local menu fractions to determine if this editorial interest converts to drink listings in your market.",
+          "word_count": 158
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "samples": [
+        {
+          "case": "batch-cap-1",
+          "status": "ok",
+          "prompt_hash": "472118c712c5737b",
+          "text": "whiskey smash\n\nUnder the emerging:media flag, the news gate records a lift to five versus two stories compared to October 2025 and 2024, repeating that comparison for November. This growth triggers the emergence result while the drink remains below five menus in the baseline set. Readable menus show zero instances in four tracked venues in Chicago and zero in four in New York, so the media activity has not produced visible menu presence in these panels. Bluesky reports zero matching posts. Track whether the media persistence leads to menu additions, since the current absence suggests the signal hasn't reached your shelves or glassware yet.\n\nyuzu\n\nWithin the saturating flag scope for the New York panel, yuzu appears in three out of four readable menus, marking high measured presence in that specific tracked group. Chicago holds just one instance across four menus, so the item does not reach saturation levels there. The media gate contributes forty-one matching stories to the national collection, while Bluesky registers seventy-five posts; neither channel provides metro-level demand evidence, and their distinct units prevent ranking them against each other. Watch menu fractions in additional cities to determine if the New York footprint expands or remains localized.\n\nCAPTURE TAKEAWAY\n\nWhiskey smash displays strong media momentum against historical baselines but lacks any measurable menu footprint in the sampled markets, whereas yuzu demonstrates clear saturation in New York's venue panel despite lower presence in Chicago. Verify local menu counts before assuming the media surge for whiskey smash will drive immediate inventory needs, and track whether yuzu's New York concentration extends to other regions you serve.",
+          "word_count": 265
+        },
+        {
+          "case": "batch-cap-2",
+          "status": "ok",
+          "prompt_hash": "a5dfda2ef3b31e44",
+          "text": "whiskey smash\n\nThe `emerging:media` flag activates based on the news gate, which records five versus two matching stories in October 2026 relative to both October 2025 and October 2024, repeating that comparison in November. This growth reflects a lift in coverage while the drink maintains zero instances across four readable menus in Chicago and zero in four tracked venues in New York, keeping the baseline venue count below five to satisfy the emergence precondition. Bluesky shows zero matching posts platform-wide, isolating the signal to editorial content rather than social discussion. Observe whether these monthly comparisons persist and eventually lead to menu additions, since the current lack of presence means the media activity has not yet influenced your local drink lists.\n\nyuzu\n\nUnder the `saturating` designation for the New York panel, yuzu occupies three out of four readable menus, indicating high measured presence within that specific group of tracked establishments. Chicago differs sharply with only one instance across four menus, confirming the saturation is limited to the New York scope rather than applying market-wide. The media gate notes forty-one matching stories in the US collection, and Bluesky counts seventy-five posts platform-wide; these attention metrics operate on separate units and windows, so they cannot be ranked against each other or treated as proof of local demand. Continue monitoring menu fractions in surrounding metros to see if the New York footprint widens or stays confined to the current panel.\n\nCAPTURE TAKEAWAY\n\nNews coverage for whiskey smash has lifted consistently against prior yearly benchmarks, yet zero menu readings in Chicago and New York suggest this interest hasn't translated to beverage availability; watch for concrete menu changes to validate adoption. Meanwhile, yuzu reveals a split pattern where New York venues heavily feature the ingredient compared to minimal usage in Chicago, pointing toward a regional focus that warrants checking neighboring panels for expansion signals.",
+          "word_count": 308
+        },
+        {
+          "case": "per-entity-media",
+          "status": "ok",
+          "prompt_hash": "6b1f4774cc0a7697",
+          "text": "emerging:media flags rising news coverage compared to historical baselines. Media gate data shows five matching stories in October 2026 versus two in October 2025 and two in October 2024. November 2026 repeats this level with five stories versus two in November 2025 and two in November 2024.\n\nOn-premise visibility remains zero. Chicago lists zero mentions across four readable menus, and New York lists zero mentions across four readable menus. The drink has not entered the sampled menus in these cities despite the media signal.\n\nSocial attention is inactive, recording zero matching posts on Bluesky over the trailing seven days. Monitor menu incidence for any movement from zero to positive fractions, which would suggest growing local uptake.",
+          "word_count": 116
+        }
+      ]
+    }
+  ]
+}

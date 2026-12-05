@@ -1,0 +1,188 @@
+BEVERAGE TREND MONITOR — EVALUATOR SETUP AND PRIVATE CREDENTIAL HANDOFF
+Version: 2026-12-02 | Submission branch: main (PR #18 merged 2026-12-02)
+
+AUTHORITATIVE SETUP CONTRACT
+This document specifies the credentials, supplied data and launch process for
+using the delivered app. The repository copy is a blank, non-secret template.
+The separately delivered, owner-completed copy supplies actual credentials.
+Keep the completed copy outside the repository; do not commit or upload it to
+GitHub. Follow this process instead of older corpus-rebuild instructions.
+This is setup guidance, not evidence that a live capture has passed testing.
+
+1. OWNER: COMPLETE THESE FIELDS BEFORE PRIVATE DELIVERY
+Replace each angle-bracket placeholder below. These are the only credential
+fields to fill; the launch instructions prompt for them without displaying them.
+
+BLUESKY_IDENTIFIER: <ACCOUNT HANDLE OR IDENTIFIER FOR THE NEW APP PASSWORD>
+BLUESKY_APP_PASSWORD: <NEW BLUESKY APP PASSWORD>
+MEDIACLOUD_API_TOKEN: <NEW MEDIA CLOUD API TOKEN>
+LLM_API_KEY: <COURSE ENDPOINT KEY>
+
+Bluesky needs an app password and its matching account identifier, not a Google
+API key or the account's normal password. Use the full handle of the account that owns the newly generated app password.
+The course credential must be assigned as LLM_API_KEY even if supplied elsewhere
+under a name such as DOBOLYI_API_KEY.
+
+Endpoint settings (current application defaults; no credential values):
+LLM_BASE_URL=http://dobolyi.com
+LLM_PORT=9001
+LLM_MODEL=cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit
+The base URL does not include the port or /v1/chat/completions.
+Use the course endpoint as configured; do not send unrelated provider keys to it.
+
+2. REQUIRED DELIVERY AND PREREQUISITES
+- The final submitted repository version, including requirements.txt, api_server.py,
+  assets/, monitor/, the supplied data/monitor.db and all tracked supporting data
+  and vocabulary files. Keep their relative paths intact; retain the whole repo.
+- This completed private credential document, delivered separately.
+- The explicitly tracked approved checkpoint under data/snapshots/:
+  store_2026-12-01T21-55-48-077371Z.db
+  evidence_2026-12-01T21-55-48-077371Z.jsonl
+  manifest_2026-12-01T21-55-48-077371Z.json
+  store_2026-12-04T14-21-47-480570Z.db
+  evidence_2026-12-04T14-21-47-480570Z.jsonl
+  manifest_2026-12-04T14-21-47-480570Z.json
+  These are capture-time evidence; the UI reads data/monitor.db, not arbitrary
+  snapshot files copied into that directory. Future generated snapshots remain
+  ignored by default; these submission checkpoints must be explicitly tracked in the final package.
+- Python 3.11 or newer, a browser, and internet access to package installation,
+  public menu sites, Bluesky, Media Cloud and the course endpoint on port 9001.
+- A writable local repository copy. Make a separate copy for live testing so the
+  submitted store/artifacts are preserved. Do not seed, rebuild the corpus or
+  regenerate vocabulary as routine installation. Live captures change the store.
+
+Google Places credentials are NOT needed for normal captures using the supplied
+store. Corpus reconstruction is outside this setup and is not fully reproducible
+from retained scripts; see README's construction/methodology limitation.
+Saved results can be reviewed without live credentials. New channel collection
+and report generation need the credentials above and available provider services.
+
+3. INSTALL AND LAUNCH — WINDOWS POWERSHELL
+Open PowerShell in the repository root (the folder containing api_server.py).
+Create a local environment and install dependencies; activation is unnecessary:
+
+  py -3 -m venv .venv
+  .\.venv\Scripts\python.exe --version
+  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+Confirm the printed Python version is 3.11+. If not, install/select a supported
+Python before creating the environment. Then enter credentials interactively:
+
+  $env:BLUESKY_IDENTIFIER = Read-Host 'Bluesky identifier'
+  $env:BLUESKY_APP_PASSWORD = [System.Net.NetworkCredential]::new('', (Read-Host 'Bluesky app password' -AsSecureString)).Password
+  $env:MEDIACLOUD_API_TOKEN = [System.Net.NetworkCredential]::new('', (Read-Host 'Media Cloud token' -AsSecureString)).Password
+  $env:LLM_API_KEY = [System.Net.NetworkCredential]::new('', (Read-Host 'Course LLM key' -AsSecureString)).Password
+  $env:LLM_BASE_URL = 'http://dobolyi.com'
+  $env:LLM_PORT = '9001'
+  $env:LLM_MODEL = 'cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit'
+  .\.venv\Scripts\python.exe api_server.py
+
+Paste only the corresponding field value at each prompt, without surrounding
+quotes. The three secret prompts hide input. Leave this terminal running.
+
+4. INSTALL AND LAUNCH — macOS / LINUX / WSL
+Open a terminal in the repository root. These instructions explicitly use bash:
+
+  bash
+  python3 --version
+  python3 -m venv .venv
+  .venv/bin/python -m pip install -r requirements.txt
+
+Confirm Python is 3.11+ before creating the environment. Enter:
+
+  read -r -p 'Bluesky identifier: ' BLUESKY_IDENTIFIER
+  read -r -s -p 'Bluesky app password: ' BLUESKY_APP_PASSWORD; printf '\n'
+  read -r -s -p 'Media Cloud token: ' MEDIACLOUD_API_TOKEN; printf '\n'
+  read -r -s -p 'Course LLM key: ' LLM_API_KEY; printf '\n'
+  export BLUESKY_IDENTIFIER BLUESKY_APP_PASSWORD MEDIACLOUD_API_TOKEN LLM_API_KEY
+  export LLM_BASE_URL='http://dobolyi.com'
+  export LLM_PORT='9001'
+  export LLM_MODEL='cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit'
+  .venv/bin/python api_server.py
+
+Paste only values at the prompts. Secret input is hidden. Leave this terminal
+running. WSL follows these Linux instructions; it is not native Windows testing.
+
+5. OPEN AND USE THE APP
+Open http://127.0.0.1:7861 in a browser on the same computer. The service binds
+locally; this procedure does not deploy a publicly accessible website.
+The app reads environment variables at startup. It does not automatically read
+this document or a .env file. Its capture workers inherit the server environment.
+For changed credentials, stop the server with Ctrl+C, set them again and restart
+from the same terminal. New terminal sessions require setting credentials again.
+
+The supplied operational store preserves baseline, December 1 and December 4.
+December 1 (2026-12-01T21-55-48-077371Z) has five flags, one report and
+72/74 readable menus (Partial). December 4 (2026-12-04T14-21-47-480570Z)
+has seven flags, one report and 74/74 readable menus (Complete).
+There are 25 watched terms and 18 pending review candidates intentionally left
+for evaluator interaction. Review Queue decisions are not pre-approved: inspect
+the evidence and use Promote, Add to vocab or Dismiss as appropriate. All pending
+candidates must be resolved before another capture; a refusal while the queue
+is populated is expected. No need to modify the database directly or bypass guards.
+
+Frozen checkpoints preserve their capture-time state. December 1 retains its
+original pre-review queue; the operational queue now belongs to December 4.
+Keep both archives unchanged. Verify each store's SHA-256 against its manifest;
+the checksum describes that frozen database, not data/monitor.db.
+
+Check baseline -> December 1 -> December 4 selection in Trend Explorer
+and Operations. Historical report/flag/evidence views change with the selection;
+the global freshness indicator continues to show the newest saved capture.
+
+Normal captures automatically publish into the operational database and become
+history for later comparisons; they do not replace the calibration baseline.
+Keep data/monitor.db and its matching aliases/vocabulary persistent through code
+updates. Do not overwrite newer captures or review decisions with this submission
+copy. Back up the operational store before changes and reconcile divergent data.
+
+Review the supplied checkpoint first. For a live capture, use a copied store,
+resolve any outstanding Review Queue items deliberately, and choose a unique
+capture tag. Only the latest existing tag can be refreshed; baseline and older
+historical tags cannot be overwritten through capture. Case-only tag collisions
+are refused. A live capture can incur provider usage and updates local records.
+
+Watch the existing stage/status bar and Operations audit. A saved PARTIAL result
+can be legitimate when menus, channels, requested reports or freezing fail. It is
+not full coverage. Review the recorded reason and the report against evidence.
+The history selector is capture history, not immutable snapshot playback; Review
+Queue and Watched Set are current operational views. The audit follows the latest
+attempt. Never treat a green completion indicator as proof of report accuracy.
+
+6. TROUBLESHOOTING AND VERIFICATION LIMITS
+- Missing key / authentication error: check exact variable names and matching
+  Bluesky account; restart after changing credentials. Do not print secrets into
+  logs/screenshots. A configured variable is not proof that a key is valid.
+- Missing module: install requirements using the same environment's Python that
+  launches the server. Unsupported Python: use 3.11+.
+- Endpoint timeout: verify internet/port access and service availability; valid
+  credentials do not guarantee provider uptime, quota or public-menu availability.
+- Capture refused: read the stated reason (e.g., pending review, an active attempt,
+  invalid tag). Do not delete locks or overwrite the database to bypass guards.
+- Port already in use: stop the existing server before starting another one.
+- Preserve logs with secrets redacted and record commit, platform, tag/attempt ID,
+  expected/actual outcome and snapshot result for any failed acceptance check.
+
+Native Windows offline checks passed on Python 3.11 and 3.14: each passed
+90 tests plus 27 subtests with one POSIX-only skip. The corresponding macOS run
+passed 91 tests plus 27 subtests. Radar checks passed 30/30, engine scenarios
+40/40, and menu-path validation passed. A separate live UI run verified the
+submitted capture and snapshot. Exact tested commits and limits are recorded in
+docs/CLOSEOUT_CHECKS_2026-12-01.md; these are not exhaustive platform guarantees.
+For a smaller targeted offline regression suite, use the environment's Python with:
+
+  -m unittest scripts.synth.test_capture_filesystem scripts.synth.test_capture_portability scripts.synth.neg_capture_integrity -v
+
+For example, on Windows prefix that line with .\.venv\Scripts\python.exe;
+on macOS/Linux prefix it with .venv/bin/python. These are offline fixture checks,
+not a provider-authentication check or proof of successful live UI behavior.
+The scoped live acceptance plan is in docs/MVP_CAPTURE_REPAIR.md under
+“Planned submission acceptance checks”.
+
+7. OWNER DELIVERY CHECK
+Complete all four credential fields, confirm the account matches the new Bluesky
+password, and privately deliver the completed document alongside the final repo.
+Record actual live verification separately; do not label untested keys verified.
+Keep the blank repository template unchanged by credential entry. Revoke/rotate
+project-owned credentials after evaluation; coordinate course-key changes with
+its owner rather than attempting to rotate a shared course credential yourself.

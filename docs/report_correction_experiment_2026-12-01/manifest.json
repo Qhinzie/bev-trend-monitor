@@ -1,0 +1,4585 @@
+{
+  "created_at_utc": "2026-12-01T14:40:05.153279+00:00",
+  "base_commit": "bc992260b8f7ef9e2df42a47bf08f75f943014b6",
+  "model": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+  "temperature": 0.1,
+  "max_tokens": 16000,
+  "tasks": [
+    {
+      "id": "gaps-temperature_03-1-correct-1",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "gaps-temperature_03-1.txt",
+      "prompt_sha256": "f605eb8230ec3f88091b632a41fad4a6967628f51249b4d89585efbe5108b98c",
+      "prompt_characters": 11346,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-temperature_03-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-temperature_06-2-correct-1",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "gaps-temperature_06-2.txt",
+      "prompt_sha256": "58b2e8bf1fc809675f632082eea758c3880fec6b46bd172ee62fcdb3d4257fdc",
+      "prompt_characters": 11793,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-temperature_06-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "capacity25-thinking_off-1-correct-2",
+      "case": "capacity25",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "capacity25-thinking_off-1.txt",
+      "prompt_sha256": "2f76ac01955becb95094ff7d1323f36721f34cc7ea291d85b933bec6d76d4e15",
+      "prompt_characters": 60592,
+      "entities": [
+        {
+          "name": "fixture drink 00",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 20,
+          "news": 1
+        },
+        {
+          "name": "fixture drink 01",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 21,
+          "news": 2
+        },
+        {
+          "name": "fixture drink 02",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 22,
+          "news": 3
+        },
+        {
+          "name": "fixture drink 03",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 23,
+          "news": 4
+        },
+        {
+          "name": "fixture drink 04",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 24,
+          "news": 5
+        },
+        {
+          "name": "fixture drink 05",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 25,
+          "news": 6
+        },
+        {
+          "name": "fixture drink 06",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 26,
+          "news": 7
+        },
+        {
+          "name": "fixture drink 07",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 27,
+          "news": 8
+        },
+        {
+          "name": "fixture drink 08",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 28,
+          "news": 9
+        },
+        {
+          "name": "fixture drink 09",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 29,
+          "news": 10
+        },
+        {
+          "name": "fixture drink 10",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 30,
+          "news": 11
+        },
+        {
+          "name": "fixture drink 11",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 31,
+          "news": 12
+        },
+        {
+          "name": "fixture drink 12",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 32,
+          "news": 13
+        },
+        {
+          "name": "fixture drink 13",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 33,
+          "news": 14
+        },
+        {
+          "name": "fixture drink 14",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 34,
+          "news": 15
+        },
+        {
+          "name": "fixture drink 15",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 35,
+          "news": 16
+        },
+        {
+          "name": "fixture drink 16",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 36,
+          "news": 17
+        },
+        {
+          "name": "fixture drink 17",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 37,
+          "news": 18
+        },
+        {
+          "name": "fixture drink 18",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 38,
+          "news": 19
+        },
+        {
+          "name": "fixture drink 19",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 39,
+          "news": 20
+        },
+        {
+          "name": "fixture drink 20",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 40,
+          "news": 21
+        },
+        {
+          "name": "fixture drink 21",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 41,
+          "news": 22
+        },
+        {
+          "name": "fixture drink 22",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 42,
+          "news": 23
+        },
+        {
+          "name": "fixture drink 23",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 43,
+          "news": 24
+        },
+        {
+          "name": "fixture drink 24",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 44,
+          "news": 25
+        }
+      ],
+      "prior": "Fixture drink 00 needs review against the next capture; prior prose does not establish changes. Fixture drink 01 needs review against the next capture; prior prose does not establish changes. Fixture drink 02 needs review against the next capture; prior prose does not establish changes. Fixture drink 03 needs review against the next capture; prior prose does not establish changes. Fixture drink 04 needs review against the next capture; prior prose does not establish changes. Fixture drink 05 needs review against the next capture; prior prose does not establish changes. Fixture drink 06 needs review against the next capture; prior prose does not establish changes. Fixture drink 07 needs review against the next capture; prior prose does not establish changes. Fixture drink 08 needs review against the next capture; prior prose does not establish changes. Fixture drink 09 needs review against the next capture; prior prose does not establish changes. Fixture drink 10 needs review against the next capture; prior prose does not establish changes. Fixture drink 11 needs review against the next capture; prior prose does not establish changes. Fixture drink 12 needs review against the next capture; prior prose does not establish changes. Fixture drink 13 needs review against the next capture; prior prose does not establish changes. Fixture drink 14 needs review against the next capture; prior prose does not establish changes. Fixture drink 15 needs review against the next capture; prior prose does not establish changes. Fixture drink 16 needs review against the next capture; prior prose does not establish changes. Fixture drink 17 needs review against the next capture; prior prose does not establish changes. Fixture drink 18 needs review against the next capture; prior prose does not establish changes. Fixture drink 19 needs review against the next capture; prior prose does not establish changes. Fixture drink 20 needs review against the next capture; prior prose does not establish changes. Fixture drink 21 needs review against the next capture; prior prose does not establish changes. Fixture drink 22 needs review against the next capture; prior prose does not establish changes. Fixture drink 23 needs review against the next capture; prior prose does not establish changes. Fixture drink 24 needs review against the next capture; prior prose does not establish changes.",
+      "source_id": "capacity25-thinking_off-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "capacity25-temperature_06-1-correct-1",
+      "case": "capacity25",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "capacity25-temperature_06-1.txt",
+      "prompt_sha256": "25ab360b44d5ad9360c98659f15ad421cf1ff8a3a2d44eac22b69d1c30de9bd1",
+      "prompt_characters": 56959,
+      "entities": [
+        {
+          "name": "fixture drink 00",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 20,
+          "news": 1
+        },
+        {
+          "name": "fixture drink 01",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 21,
+          "news": 2
+        },
+        {
+          "name": "fixture drink 02",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 22,
+          "news": 3
+        },
+        {
+          "name": "fixture drink 03",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 23,
+          "news": 4
+        },
+        {
+          "name": "fixture drink 04",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 24,
+          "news": 5
+        },
+        {
+          "name": "fixture drink 05",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 25,
+          "news": 6
+        },
+        {
+          "name": "fixture drink 06",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 26,
+          "news": 7
+        },
+        {
+          "name": "fixture drink 07",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 27,
+          "news": 8
+        },
+        {
+          "name": "fixture drink 08",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 28,
+          "news": 9
+        },
+        {
+          "name": "fixture drink 09",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 29,
+          "news": 10
+        },
+        {
+          "name": "fixture drink 10",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 30,
+          "news": 11
+        },
+        {
+          "name": "fixture drink 11",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 31,
+          "news": 12
+        },
+        {
+          "name": "fixture drink 12",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 32,
+          "news": 13
+        },
+        {
+          "name": "fixture drink 13",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 33,
+          "news": 14
+        },
+        {
+          "name": "fixture drink 14",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 34,
+          "news": 15
+        },
+        {
+          "name": "fixture drink 15",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 35,
+          "news": 16
+        },
+        {
+          "name": "fixture drink 16",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 36,
+          "news": 17
+        },
+        {
+          "name": "fixture drink 17",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 37,
+          "news": 18
+        },
+        {
+          "name": "fixture drink 18",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 38,
+          "news": 19
+        },
+        {
+          "name": "fixture drink 19",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 39,
+          "news": 20
+        },
+        {
+          "name": "fixture drink 20",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 40,
+          "news": 21
+        },
+        {
+          "name": "fixture drink 21",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 41,
+          "news": 22
+        },
+        {
+          "name": "fixture drink 22",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 42,
+          "news": 23
+        },
+        {
+          "name": "fixture drink 23",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 43,
+          "news": 24
+        },
+        {
+          "name": "fixture drink 24",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 44,
+          "news": 25
+        }
+      ],
+      "prior": "Fixture drink 00 needs review against the next capture; prior prose does not establish changes. Fixture drink 01 needs review against the next capture; prior prose does not establish changes. Fixture drink 02 needs review against the next capture; prior prose does not establish changes. Fixture drink 03 needs review against the next capture; prior prose does not establish changes. Fixture drink 04 needs review against the next capture; prior prose does not establish changes. Fixture drink 05 needs review against the next capture; prior prose does not establish changes. Fixture drink 06 needs review against the next capture; prior prose does not establish changes. Fixture drink 07 needs review against the next capture; prior prose does not establish changes. Fixture drink 08 needs review against the next capture; prior prose does not establish changes. Fixture drink 09 needs review against the next capture; prior prose does not establish changes. Fixture drink 10 needs review against the next capture; prior prose does not establish changes. Fixture drink 11 needs review against the next capture; prior prose does not establish changes. Fixture drink 12 needs review against the next capture; prior prose does not establish changes. Fixture drink 13 needs review against the next capture; prior prose does not establish changes. Fixture drink 14 needs review against the next capture; prior prose does not establish changes. Fixture drink 15 needs review against the next capture; prior prose does not establish changes. Fixture drink 16 needs review against the next capture; prior prose does not establish changes. Fixture drink 17 needs review against the next capture; prior prose does not establish changes. Fixture drink 18 needs review against the next capture; prior prose does not establish changes. Fixture drink 19 needs review against the next capture; prior prose does not establish changes. Fixture drink 20 needs review against the next capture; prior prose does not establish changes. Fixture drink 21 needs review against the next capture; prior prose does not establish changes. Fixture drink 22 needs review against the next capture; prior prose does not establish changes. Fixture drink 23 needs review against the next capture; prior prose does not establish changes. Fixture drink 24 needs review against the next capture; prior prose does not establish changes.",
+      "source_id": "capacity25-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "scope_counts-temperature_06-1-correct-1",
+      "case": "scope_counts",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "scope_counts-temperature_06-1.txt",
+      "prompt_sha256": "12b5707abcdbb61b9aab60bb302ec164959e4147e21528e62187bf03418ef7b3",
+      "prompt_characters": 12225,
+      "entities": [
+        {
+          "name": "hibiscus highball",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "cacao fizz",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "scope_counts-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-temperature_06-2-correct-2",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "gaps-temperature_06-2.txt",
+      "prompt_sha256": "58b2e8bf1fc809675f632082eea758c3880fec6b46bd172ee62fcdb3d4257fdc",
+      "prompt_characters": 11793,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-temperature_06-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "scope_counts-temperature_01-1-correct-2",
+      "case": "scope_counts",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "scope_counts-temperature_01-1.txt",
+      "prompt_sha256": "e97b35a98eb1e4b7c3bbb91b7c457f519a26162332ada2006d214cd7f7fee39a",
+      "prompt_characters": 12314,
+      "entities": [
+        {
+          "name": "hibiscus highball",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "cacao fizz",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "scope_counts-temperature_01-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "prior_errors-temperature_06-2-correct-1",
+      "case": "prior_errors",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "prior_errors-temperature_06-2.txt",
+      "prompt_sha256": "dc7fdf4cc365097fe557339ae9c95b5aa4bd21e0a08a0696c2f4260c306027ef",
+      "prompt_characters": 12250,
+      "entities": [
+        {
+          "name": "ginger spritz",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "coriander sour",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "Ginger spritz is saturating across every tracked city. Coriander sour coverage tripled and its current menu absence proves it was absent at baseline. Expand the retail shelf assortment to meet strong local demand. Seattle is the place to watch for ginger spritz.",
+      "source_id": "prior_errors-temperature_06-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "prior_errors-thinking_off-2-correct-1",
+      "case": "prior_errors",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "prior_errors-thinking_off-2.txt",
+      "prompt_sha256": "e5ca0c29744cc7baff4b2916a4a5edc93025f495779578dcdd37e29033e68bc0",
+      "prompt_characters": 12704,
+      "entities": [
+        {
+          "name": "ginger spritz",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "coriander sour",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "Ginger spritz is saturating across every tracked city. Coriander sour coverage tripled and its current menu absence proves it was absent at baseline. Expand the retail shelf assortment to meet strong local demand. Seattle is the place to watch for ginger spritz.",
+      "source_id": "prior_errors-thinking_off-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "capacity25-thinking_off-1-correct-1",
+      "case": "capacity25",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "capacity25-thinking_off-1.txt",
+      "prompt_sha256": "2f76ac01955becb95094ff7d1323f36721f34cc7ea291d85b933bec6d76d4e15",
+      "prompt_characters": 60592,
+      "entities": [
+        {
+          "name": "fixture drink 00",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 20,
+          "news": 1
+        },
+        {
+          "name": "fixture drink 01",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 21,
+          "news": 2
+        },
+        {
+          "name": "fixture drink 02",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 22,
+          "news": 3
+        },
+        {
+          "name": "fixture drink 03",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 23,
+          "news": 4
+        },
+        {
+          "name": "fixture drink 04",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 24,
+          "news": 5
+        },
+        {
+          "name": "fixture drink 05",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 25,
+          "news": 6
+        },
+        {
+          "name": "fixture drink 06",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 26,
+          "news": 7
+        },
+        {
+          "name": "fixture drink 07",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 27,
+          "news": 8
+        },
+        {
+          "name": "fixture drink 08",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 28,
+          "news": 9
+        },
+        {
+          "name": "fixture drink 09",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 29,
+          "news": 10
+        },
+        {
+          "name": "fixture drink 10",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 30,
+          "news": 11
+        },
+        {
+          "name": "fixture drink 11",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 31,
+          "news": 12
+        },
+        {
+          "name": "fixture drink 12",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 32,
+          "news": 13
+        },
+        {
+          "name": "fixture drink 13",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 33,
+          "news": 14
+        },
+        {
+          "name": "fixture drink 14",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 34,
+          "news": 15
+        },
+        {
+          "name": "fixture drink 15",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 35,
+          "news": 16
+        },
+        {
+          "name": "fixture drink 16",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 36,
+          "news": 17
+        },
+        {
+          "name": "fixture drink 17",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 37,
+          "news": 18
+        },
+        {
+          "name": "fixture drink 18",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 38,
+          "news": 19
+        },
+        {
+          "name": "fixture drink 19",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 39,
+          "news": 20
+        },
+        {
+          "name": "fixture drink 20",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 40,
+          "news": 21
+        },
+        {
+          "name": "fixture drink 21",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 41,
+          "news": 22
+        },
+        {
+          "name": "fixture drink 22",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 42,
+          "news": 23
+        },
+        {
+          "name": "fixture drink 23",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 43,
+          "news": 24
+        },
+        {
+          "name": "fixture drink 24",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 44,
+          "news": 25
+        }
+      ],
+      "prior": "Fixture drink 00 needs review against the next capture; prior prose does not establish changes. Fixture drink 01 needs review against the next capture; prior prose does not establish changes. Fixture drink 02 needs review against the next capture; prior prose does not establish changes. Fixture drink 03 needs review against the next capture; prior prose does not establish changes. Fixture drink 04 needs review against the next capture; prior prose does not establish changes. Fixture drink 05 needs review against the next capture; prior prose does not establish changes. Fixture drink 06 needs review against the next capture; prior prose does not establish changes. Fixture drink 07 needs review against the next capture; prior prose does not establish changes. Fixture drink 08 needs review against the next capture; prior prose does not establish changes. Fixture drink 09 needs review against the next capture; prior prose does not establish changes. Fixture drink 10 needs review against the next capture; prior prose does not establish changes. Fixture drink 11 needs review against the next capture; prior prose does not establish changes. Fixture drink 12 needs review against the next capture; prior prose does not establish changes. Fixture drink 13 needs review against the next capture; prior prose does not establish changes. Fixture drink 14 needs review against the next capture; prior prose does not establish changes. Fixture drink 15 needs review against the next capture; prior prose does not establish changes. Fixture drink 16 needs review against the next capture; prior prose does not establish changes. Fixture drink 17 needs review against the next capture; prior prose does not establish changes. Fixture drink 18 needs review against the next capture; prior prose does not establish changes. Fixture drink 19 needs review against the next capture; prior prose does not establish changes. Fixture drink 20 needs review against the next capture; prior prose does not establish changes. Fixture drink 21 needs review against the next capture; prior prose does not establish changes. Fixture drink 22 needs review against the next capture; prior prose does not establish changes. Fixture drink 23 needs review against the next capture; prior prose does not establish changes. Fixture drink 24 needs review against the next capture; prior prose does not establish changes.",
+      "source_id": "capacity25-thinking_off-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "scope_counts-temperature_06-2-correct-2",
+      "case": "scope_counts",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "scope_counts-temperature_06-2.txt",
+      "prompt_sha256": "a67f62404702b6f95a54913ff5e5cae2bf9773f9b225be1f0d1dc8593911e274",
+      "prompt_characters": 11766,
+      "entities": [
+        {
+          "name": "hibiscus highball",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "cacao fizz",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "scope_counts-temperature_06-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "capacity25-temperature_06-1-correct-2",
+      "case": "capacity25",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "capacity25-temperature_06-1.txt",
+      "prompt_sha256": "25ab360b44d5ad9360c98659f15ad421cf1ff8a3a2d44eac22b69d1c30de9bd1",
+      "prompt_characters": 56959,
+      "entities": [
+        {
+          "name": "fixture drink 00",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 20,
+          "news": 1
+        },
+        {
+          "name": "fixture drink 01",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 21,
+          "news": 2
+        },
+        {
+          "name": "fixture drink 02",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 22,
+          "news": 3
+        },
+        {
+          "name": "fixture drink 03",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 23,
+          "news": 4
+        },
+        {
+          "name": "fixture drink 04",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 24,
+          "news": 5
+        },
+        {
+          "name": "fixture drink 05",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 25,
+          "news": 6
+        },
+        {
+          "name": "fixture drink 06",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 26,
+          "news": 7
+        },
+        {
+          "name": "fixture drink 07",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 27,
+          "news": 8
+        },
+        {
+          "name": "fixture drink 08",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 28,
+          "news": 9
+        },
+        {
+          "name": "fixture drink 09",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 29,
+          "news": 10
+        },
+        {
+          "name": "fixture drink 10",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 30,
+          "news": 11
+        },
+        {
+          "name": "fixture drink 11",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 31,
+          "news": 12
+        },
+        {
+          "name": "fixture drink 12",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 32,
+          "news": 13
+        },
+        {
+          "name": "fixture drink 13",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 33,
+          "news": 14
+        },
+        {
+          "name": "fixture drink 14",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 34,
+          "news": 15
+        },
+        {
+          "name": "fixture drink 15",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 35,
+          "news": 16
+        },
+        {
+          "name": "fixture drink 16",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 36,
+          "news": 17
+        },
+        {
+          "name": "fixture drink 17",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 37,
+          "news": 18
+        },
+        {
+          "name": "fixture drink 18",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 38,
+          "news": 19
+        },
+        {
+          "name": "fixture drink 19",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 39,
+          "news": 20
+        },
+        {
+          "name": "fixture drink 20",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 40,
+          "news": 21
+        },
+        {
+          "name": "fixture drink 21",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 41,
+          "news": 22
+        },
+        {
+          "name": "fixture drink 22",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 42,
+          "news": 23
+        },
+        {
+          "name": "fixture drink 23",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 43,
+          "news": 24
+        },
+        {
+          "name": "fixture drink 24",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ],
+            "LA": [
+              1,
+              4
+            ],
+            "Denver": [
+              0,
+              4
+            ],
+            "Chicago": [
+              0,
+              4
+            ],
+            "Houston": [
+              1,
+              4
+            ]
+          },
+          "social": 44,
+          "news": 25
+        }
+      ],
+      "prior": "Fixture drink 00 needs review against the next capture; prior prose does not establish changes. Fixture drink 01 needs review against the next capture; prior prose does not establish changes. Fixture drink 02 needs review against the next capture; prior prose does not establish changes. Fixture drink 03 needs review against the next capture; prior prose does not establish changes. Fixture drink 04 needs review against the next capture; prior prose does not establish changes. Fixture drink 05 needs review against the next capture; prior prose does not establish changes. Fixture drink 06 needs review against the next capture; prior prose does not establish changes. Fixture drink 07 needs review against the next capture; prior prose does not establish changes. Fixture drink 08 needs review against the next capture; prior prose does not establish changes. Fixture drink 09 needs review against the next capture; prior prose does not establish changes. Fixture drink 10 needs review against the next capture; prior prose does not establish changes. Fixture drink 11 needs review against the next capture; prior prose does not establish changes. Fixture drink 12 needs review against the next capture; prior prose does not establish changes. Fixture drink 13 needs review against the next capture; prior prose does not establish changes. Fixture drink 14 needs review against the next capture; prior prose does not establish changes. Fixture drink 15 needs review against the next capture; prior prose does not establish changes. Fixture drink 16 needs review against the next capture; prior prose does not establish changes. Fixture drink 17 needs review against the next capture; prior prose does not establish changes. Fixture drink 18 needs review against the next capture; prior prose does not establish changes. Fixture drink 19 needs review against the next capture; prior prose does not establish changes. Fixture drink 20 needs review against the next capture; prior prose does not establish changes. Fixture drink 21 needs review against the next capture; prior prose does not establish changes. Fixture drink 22 needs review against the next capture; prior prose does not establish changes. Fixture drink 23 needs review against the next capture; prior prose does not establish changes. Fixture drink 24 needs review against the next capture; prior prose does not establish changes.",
+      "source_id": "capacity25-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "scope_counts-temperature_06-2-correct-1",
+      "case": "scope_counts",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "scope_counts-temperature_06-2.txt",
+      "prompt_sha256": "a67f62404702b6f95a54913ff5e5cae2bf9773f9b225be1f0d1dc8593911e274",
+      "prompt_characters": 11766,
+      "entities": [
+        {
+          "name": "hibiscus highball",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "cacao fizz",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "scope_counts-temperature_06-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "prior_errors-thinking_off-2-correct-2",
+      "case": "prior_errors",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "prior_errors-thinking_off-2.txt",
+      "prompt_sha256": "e5ca0c29744cc7baff4b2916a4a5edc93025f495779578dcdd37e29033e68bc0",
+      "prompt_characters": 12704,
+      "entities": [
+        {
+          "name": "ginger spritz",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "coriander sour",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "Ginger spritz is saturating across every tracked city. Coriander sour coverage tripled and its current menu absence proves it was absent at baseline. Expand the retail shelf assortment to meet strong local demand. Seattle is the place to watch for ginger spritz.",
+      "source_id": "prior_errors-thinking_off-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "prior_errors-temperature_06-1-correct-1",
+      "case": "prior_errors",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "prior_errors-temperature_06-1.txt",
+      "prompt_sha256": "d83085b38fc62dfa39ec3bb1ada16250e0e5e035091562ee2d0d92d0ed348ec1",
+      "prompt_characters": 12168,
+      "entities": [
+        {
+          "name": "ginger spritz",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "coriander sour",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "Ginger spritz is saturating across every tracked city. Coriander sour coverage tripled and its current menu absence proves it was absent at baseline. Expand the retail shelf assortment to meet strong local demand. Seattle is the place to watch for ginger spritz.",
+      "source_id": "prior_errors-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "scope_counts-temperature_01-1-correct-1",
+      "case": "scope_counts",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "scope_counts-temperature_01-1.txt",
+      "prompt_sha256": "e97b35a98eb1e4b7c3bbb91b7c457f519a26162332ada2006d214cd7f7fee39a",
+      "prompt_characters": 12314,
+      "entities": [
+        {
+          "name": "hibiscus highball",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "cacao fizz",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "scope_counts-temperature_01-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "prior_errors-temperature_06-1-correct-2",
+      "case": "prior_errors",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "prior_errors-temperature_06-1.txt",
+      "prompt_sha256": "d83085b38fc62dfa39ec3bb1ada16250e0e5e035091562ee2d0d92d0ed348ec1",
+      "prompt_characters": 12168,
+      "entities": [
+        {
+          "name": "ginger spritz",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "coriander sour",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "Ginger spritz is saturating across every tracked city. Coriander sour coverage tripled and its current menu absence proves it was absent at baseline. Expand the retail shelf assortment to meet strong local demand. Seattle is the place to watch for ginger spritz.",
+      "source_id": "prior_errors-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-thinking_off-1-correct-2",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "gaps-thinking_off-1.txt",
+      "prompt_sha256": "e185be95eb09e20f03cc2b0261483574c6d4c0ab1c24ae2469fc02f0dafa3c55",
+      "prompt_characters": 11964,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-thinking_off-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "scope_counts-temperature_06-1-correct-2",
+      "case": "scope_counts",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "scope_counts-temperature_06-1.txt",
+      "prompt_sha256": "12b5707abcdbb61b9aab60bb302ec164959e4147e21528e62187bf03418ef7b3",
+      "prompt_characters": 12225,
+      "entities": [
+        {
+          "name": "hibiscus highball",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "cacao fizz",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "scope_counts-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-thinking_off-1-correct-1",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "gaps-thinking_off-1.txt",
+      "prompt_sha256": "e185be95eb09e20f03cc2b0261483574c6d4c0ab1c24ae2469fc02f0dafa3c55",
+      "prompt_characters": 11964,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-thinking_off-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-temperature_03-1-correct-2",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "gaps-temperature_03-1.txt",
+      "prompt_sha256": "f605eb8230ec3f88091b632a41fad4a6967628f51249b4d89585efbe5108b98c",
+      "prompt_characters": 11346,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-temperature_03-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-temperature_06-1-correct-2",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "gaps-temperature_06-1.txt",
+      "prompt_sha256": "33296c73ffd8697524998ff053b13b2974ce04ae7f8c6e4d0947b4488844d7a2",
+      "prompt_characters": 11171,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "gaps-temperature_06-1-correct-1",
+      "case": "gaps",
+      "arm": "correction_01",
+      "repeat": 1,
+      "prompt_file": "gaps-temperature_06-1.txt",
+      "prompt_sha256": "33296c73ffd8697524998ff053b13b2974ce04ae7f8c6e4d0947b4488844d7a2",
+      "prompt_characters": 11171,
+      "entities": [
+        {
+          "name": "tamarind cooler",
+          "flag": "emerging:bsky",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              0,
+              3
+            ]
+          },
+          "social": 0,
+          "news": null,
+          "curr": 32,
+          "prev": 12,
+          "baseline": 1
+        },
+        {
+          "name": "rosemary sour",
+          "flag": "saturating",
+          "metro": "LA",
+          "menu": {
+            "Seattle": [
+              1,
+              4
+            ],
+            "LA": [
+              2,
+              3
+            ]
+          },
+          "social": null,
+          "news": 0
+        }
+      ],
+      "prior": "The previous capture report recommended checking the next menu observations and keeping news and social measurements separate. It did not establish sales or consumer demand.",
+      "source_id": "gaps-temperature_06-1",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    },
+    {
+      "id": "prior_errors-temperature_06-2-correct-2",
+      "case": "prior_errors",
+      "arm": "correction_01",
+      "repeat": 2,
+      "prompt_file": "prior_errors-temperature_06-2.txt",
+      "prompt_sha256": "dc7fdf4cc365097fe557339ae9c95b5aa4bd21e0a08a0696c2f4260c306027ef",
+      "prompt_characters": 12250,
+      "entities": [
+        {
+          "name": "ginger spritz",
+          "flag": "saturating",
+          "metro": "Seattle",
+          "menu": {
+            "Seattle": [
+              3,
+              4
+            ],
+            "NYC": [
+              1,
+              4
+            ]
+          },
+          "social": 63,
+          "news": 8
+        },
+        {
+          "name": "coriander sour",
+          "flag": "emerging:media",
+          "metro": null,
+          "menu": {
+            "Seattle": [
+              0,
+              4
+            ],
+            "NYC": [
+              0,
+              4
+            ]
+          },
+          "social": 0,
+          "news": 1,
+          "baseline": 4,
+          "months": [
+            [
+              "202609",
+              5,
+              2,
+              2
+            ],
+            [
+              "202610",
+              7,
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "prior": "Ginger spritz is saturating across every tracked city. Coriander sour coverage tripled and its current menu absence proves it was absent at baseline. Expand the retail shelf assortment to meet strong local demand. Seattle is the place to watch for ginger spritz.",
+      "source_id": "prior_errors-temperature_06-2",
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "timeout": 120
+    }
+  ],
+  "protocol": {
+    "design": "Paired editing of 12 preselected saved drafts, twice each: six concurrent-control small drafts, two disabled-thinking drafts with count/missingness errors, two small drafts with no clear material error found, two capacity drafts. No new draft generation. Not a random production sample.",
+    "settings": "One fixed correction prompt; temperature .1, default thinking, 16000 completion tokens, 120-second HTTP timeout. Low temperature was the most promising prior setting but is not assumed accurate. No selective retries or post-start edits.",
+    "authority": "Exact original evidence/glossary and reporting rules reused. Original prior prose and draft separately marked untrusted; reviewer has no prior assistant issue list.",
+    "measure": "Review report field only for semantic quality; separately assess JSON structure, correction log and evidence excerpts. For each known source issue mark resolved or remaining; record new material issues, supported content lost, entity coverage, style/length, latency and token usage. Model self-assessment is not the judge.",
+    "adoption": "No automatic deployment. A useful candidate should resolve a majority of source issues without new material errors or deterioration of clean controls, retain every entity, and finish within timeout. Capacity and style failures remain separate release constraints.",
+    "privacy": "No credentials or reasoning text saved. Only synthetic prompts/reports; production database never opened by this harness."
+  }
+}

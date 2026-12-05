@@ -1,0 +1,61 @@
+test_history_and_event_volume (scripts.synth.test_submission_acceptance.SubmissionAcceptance.test_history_and_event_volume) ... EVENT_VOLUME {"seeded": 10000, "returned": 50, "seconds": 0.0018842080608010292, "bytes": 4323}
+ok
+test_real_interrupted_refresh (scripts.synth.test_submission_acceptance.SubmissionAcceptance.test_real_interrupted_refresh) ... [ingest capture] venues=4 tokens=['yuzu']
+ok
+test_report_failures_and_retry (scripts.synth.test_submission_acceptance.SubmissionAcceptance.test_report_failures_and_retry) ... ok
+test_simultaneous_different_tags (scripts.synth.test_submission_acceptance.SubmissionAcceptance.test_simultaneous_different_tags) ... RACE False [{"http": 200, "body": {"ok": false, "msg": "Another operation is saving changes. Please retry shortly."}, "launches": 0}, {"http": 200, "body": {"ok": true, "msg": "Capture queued", "run_id": "984e715eb4f84b1a96b1e1fdaa7c5c19", "tag": "race-a"}, "launches": 1}]
+ok
+test_simultaneous_same_tag (scripts.synth.test_submission_acceptance.SubmissionAcceptance.test_simultaneous_same_tag) ... RACE True [{"http": 200, "body": {"ok": false, "msg": "Another operation is saving changes. Please retry shortly."}, "launches": 0}, {"http": 200, "body": {"ok": true, "msg": "Capture queued", "run_id": "e32f6c003dd7470683e51b38df57f363", "tag": "race-a"}, "launches": 1}]
+ok
+test_snapshot_failure_after_refresh (scripts.synth.test_submission_acceptance.SubmissionAcceptance.test_snapshot_failure_after_refresh) ... ok
+test_case_collision_refused_before_publication_and_exact_refresh_allowed (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_case_collision_refused_before_publication_and_exact_refresh_allowed) ... ok
+test_configure_real_redirected_stream_as_utf8 (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_configure_real_redirected_stream_as_utf8) ... ok
+test_direct_snapshot_call_cannot_overwrite_case_variant (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_direct_snapshot_call_cannot_overwrite_case_variant) ... ok
+test_failed_log_sink_does_not_fail_capture (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_failed_log_sink_does_not_fail_capture) ... ok
+test_fingerprints_does_not_create_missing_file (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_fingerprints_does_not_create_missing_file) ... ok
+test_legacy_codec_unicode_capture_succeeds (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_legacy_codec_unicode_capture_succeeds) ... ok
+test_orphan_artifact_blocks_collision_without_renaming (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_orphan_artifact_blocks_collision_without_renaming) ... ok
+test_partial_completion_cannot_be_invalidated_by_legacy_codec (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_partial_completion_cannot_be_invalidated_by_legacy_codec) ... ok
+test_preparation_with_escaped_path_preserves_real_rows_and_closes (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_preparation_with_escaped_path_preserves_real_rows_and_closes) ... ok
+test_ui_worker_has_utf8_environment (scripts.synth.test_capture_filesystem.CaptureFilesystem.test_ui_worker_has_utf8_environment) ... ok
+test_both_capture_paths_share_safe_probe (scripts.synth.test_capture_portability.CapturePortability.test_both_capture_paths_share_safe_probe) ... ok
+test_invalid_pids_never_probe (scripts.synth.test_capture_portability.CapturePortability.test_invalid_pids_never_probe) ... ok
+test_native_lock_excludes_second_process_and_releases (scripts.synth.test_capture_portability.CapturePortability.test_native_lock_excludes_second_process_and_releases) ... ok
+test_native_polling_preserves_worker_and_recovers_after_exit (scripts.synth.test_capture_portability.CapturePortability.test_native_polling_preserves_worker_and_recovers_after_exit) ... ok
+test_posix_dead_and_permission_denied (scripts.synth.test_capture_portability.CapturePortability.test_posix_dead_and_permission_denied) ... ok
+test_windows_handle_closes_on_probe_error (scripts.synth.test_capture_portability.CapturePortability.test_windows_handle_closes_on_probe_error) ... ok
+test_windows_lock_contention_and_other_errors (scripts.synth.test_capture_portability.CapturePortability.test_windows_lock_contention_and_other_errors) ... ok
+test_windows_lock_uses_same_byte_and_releases_on_exception (scripts.synth.test_capture_portability.CapturePortability.test_windows_lock_uses_same_byte_and_releases_on_exception) ... ok
+test_windows_missing_or_inaccessible_pid (scripts.synth.test_capture_portability.CapturePortability.test_windows_missing_or_inaccessible_pid) ... ok
+test_windows_status_is_read_only_and_closes_handles (scripts.synth.test_capture_portability.CapturePortability.test_windows_status_is_read_only_and_closes_handles) ... ok
+test_api_refusal_is_logged_and_never_launches (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_api_refusal_is_logged_and_never_launches) ... ok
+test_cleanup_failure_warns_and_allows_next_capture (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_cleanup_failure_warns_and_allows_next_capture) ... ok
+test_cleanup_keeps_published_results_and_does_not_follow_symlinks (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_cleanup_keeps_published_results_and_does_not_follow_symlinks) ... ok
+test_corrupt_alias_file_refuses_before_capture (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_corrupt_alias_file_refuses_before_capture) ... ok
+test_dead_social_channel_saves_incomplete_not_zero (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_dead_social_channel_saves_incomplete_not_zero) ... ok
+test_direct_cli_and_api_promote_share_whole_token_review (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_direct_cli_and_api_promote_share_whole_token_review) ... ok
+test_empty_extraction_fails_without_a_checkpoint (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_empty_extraction_fails_without_a_checkpoint) ... ok
+test_failed_refresh_retains_entire_published_checkpoint (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_failed_refresh_retains_entire_published_checkpoint) ... ok
+test_http_status_retains_failed_attempt_and_unknown_id_is_not_success (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_http_status_retains_failed_attempt_and_unknown_id_is_not_success) ... ok
+test_logging_survives_closed_caller_connection (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_logging_survives_closed_caller_connection) ... ok
+test_missing_current_social_measurement_does_not_flag (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_missing_current_social_measurement_does_not_flag) ... ok
+test_partial_baseline_refuses_and_full_db_baseline_works_without_files (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_partial_baseline_refuses_and_full_db_baseline_works_without_files) ... ok
+test_partial_fetch_cannot_keep_a_previous_body (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_partial_fetch_cannot_keep_a_previous_body) ... ok
+test_persistence_keeps_unmeasured_capture_gap (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_persistence_keeps_unmeasured_capture_gap) ... ok
+test_publish_failure_rolls_back_entire_replacement (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_publish_failure_rolls_back_entire_replacement) ... ok
+test_recent_media_pair_not_hidden_by_old_pair (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_recent_media_pair_not_hidden_by_old_pair) ... ok
+test_recovery_event_failure_rolls_back_status (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_recovery_event_failure_rolls_back_status) ... ok
+test_refresh_removes_old_presence_and_report (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_refresh_removes_old_presence_and_report) ... ok
+test_report_api_can_log_failure_after_a_control_closed_its_store (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_report_api_can_log_failure_after_a_control_closed_its_store) ... ok
+test_reservation_prevents_second_launch_and_review (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_reservation_prevents_second_launch_and_review) ... ok
+test_snapshot_failure_is_incomplete_with_saved_results (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_snapshot_failure_is_incomplete_with_saved_results) ... ok
+test_stopped_process_becomes_failed (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_stopped_process_becomes_failed) ... ok
+test_stopped_refresh_cleanup_preserves_checkpoint_and_retry (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_stopped_refresh_cleanup_preserves_checkpoint_and_retry) ... ok
+test_success_runs_full_pipeline_and_freezes_terminal_state (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_success_runs_full_pipeline_and_freezes_terminal_state) ... ok
+test_unknown_baseline_cannot_become_verified_novel (scripts.synth.neg_capture_integrity.CaptureIntegrity.test_unknown_baseline_cannot_become_verified_novel) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 2.288s
+
+OK
+fixture promoted

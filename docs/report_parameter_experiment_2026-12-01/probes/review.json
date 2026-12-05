@@ -1,0 +1,14 @@
+{
+  "probe-default": {
+    "material_errors": [],
+    "minor_notes": [
+      "Support probe only, not a report-quality trial. Both city menu fractions are correct."
+    ]
+  },
+  "probe-off": {
+    "material_errors": [],
+    "minor_notes": [
+      "Support probe only, not a report-quality trial. Both city menu fractions are correct."
+    ]
+  }
+}

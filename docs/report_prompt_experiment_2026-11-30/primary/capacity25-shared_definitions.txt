@@ -1,0 +1,597 @@
+SHARED EVIDENCE DEFINITIONS AND PANEL COVERAGE — referenced below; apply the same meanings to every entity. Do not print reference labels.
+[shared-1] = MENU INCIDENCE (per metro, LOCAL — a share of readable menus in the curated panel):
+[shared-2] = NONLOCAL CHANNELS (Bluesky platform-wide; Media Cloud US collection; never per-city):
+[shared-3] = (provider-reported matching posts; trailing 7-day search window ending on pull date; platform-wide, NOT US-geofiltered)
+[shared-4] = (matching news stories; US collection 34412234; query starts 8 days before pull date and ends on pull date)
+[shared-5] = Posts and stories are different units and are not directly comparable as channel strength, weight, reach, or dominance. These snapshots are distinct from the monthly media YoY and Bluesky delta-gate windows. Search counts reflect provider indexing, not a complete census.
+[shared-6] = Coverage: Chicago 4/4 panel menus readable. Zero incidence means absent only among readable menus; unread venues remain unknown.
+[shared-7] = Coverage: Denver 4/4 panel menus readable. Zero incidence means absent only among readable menus; unread venues remain unknown.
+[shared-8] = Coverage: Houston 4/4 panel menus readable. Zero incidence means absent only among readable menus; unread venues remain unknown.
+[shared-9] = Coverage: LA 4/4 panel menus readable. Zero incidence means absent only among readable menus; unread venues remain unknown.
+[shared-10] = Coverage: NYC 4/4 panel menus readable. Zero incidence means absent only among readable menus; unread venues remain unknown.
+[shared-11] = Coverage: Seattle 4/4 panel menus readable. Zero incidence means absent only among readable menus; unread venues remain unknown.
+END SHARED DEFINITIONS
+
+Write ONE capture report for an on-premise bar manager or beverage director. Cover each flagged entity separately with its name alone as the section heading (keep scoped flag claims in the prose), then end with a short capture takeaway. Keep the whole report under 400 words.
+
+REPORTING RULES
+Use only the supplied evidence and engine flags. The reader knows beverages but
+is not a data analyst. Interpret selected facts in plain language, citing the
+counts needed to support the interpretation; do not merely list every metric.
+
+FLAG SCOPE: Use emerging / adopting / diffusing / saturating only when that exact
+flag is supplied for that entity. Lead with the flag AND its qualifying channel
+or metro panel. Name the qualifying metro(s) in every saturation claim, including
+headings: a one-metro Saturating flag applies to that tracked panel, not all
+metros or the market. Flags are scoped rule results, not proof of commercial
+maturity, capacity limits, sales, or consumer demand. Do not infer movement from
+a single snapshot or turn near-threshold values into flags. Emerging can apply
+to an established drink; novel means new to the monitored corpus, not invented.
+
+CHANNEL CONTEXT: Menu fractions measure presence among readable menus in the
+curated venue panel, not all bars in a city and not sales. Cite local fractions
+in their supplied N/M form. Bluesky counts matching posts platform-wide, NOT
+US-geofiltered, not distinct people or purchase intent. Media Cloud counts
+matching stories in the specified US news collection, not readership. Neither
+attention channel supplies metro-level evidence. Posts and stories have different
+units, populations and windows: never rank one channel as heavier, stronger,
+or leading by comparing their counts. Explain each channel's contribution
+separately. Attention alongside menu presence does not establish causation or
+local demand. Never transfer one entity's counts to another.
+
+COUNTS AND WINDOWS: For attention growth, cite current and comparison counts
+with their actual periods. Describe observed growth with literal counts only;
+do not calculate or verbalize multipliers or percentages. In particular, five
+versus two is neither 'doubling' nor 'tripling': write 'five versus two'. This is
+a small-count signal, not proof of broad demand. Monthly media gate counts compare the SAME calendar month
+against each of two prior years; they are separate from the short-window news
+snapshot and do not describe sequential growth. Use the qualifying monthly pair
+in the evidence vector. Do not invent missing counts, dates or statistical
+confidence. UNMEASURED is unavailable evidence, not a MEASURED ZERO. Zero means
+absence only among successfully measured sources; unread venues remain unknown.
+Mention a coverage limitation only when it matters to a conclusion; never share
+these internal instructions with the reader.
+
+TIME AND SEASONALITY: Bluesky vol7 measurements can overlap; vol30 compares
+adjacent 30-day windows. Successive captures can reuse evidence: repeated flags
+are not independent confirmation. The media gate uses same-month historical
+anchors, so do not call that comparison seasonally unadjusted. It does not rule
+out every seasonal effect or adjust menu or Bluesky data. Do not invent a
+seasonal explanation. Prior reports are continuity context, not evidence; do
+not carry forward their unsupported claims or treat their prose as measured
+history. Describe change only when the supplied measurements support it.
+
+BAR-MANAGER RELEVANCE: Explain menu relevance and what evidence to watch next.
+Do not offer retail assortment, shelf-placement, take-home sales, or unsupported
+purchasing or profitability advice. Do not infer stock needs, inventory rotation
+risks, staff constraints, menu slots, or reasons for menu changes from counts.
+Keep entities separate unless a comparison is supported by the supplied data
+and useful to a menu decision. Explain a flag's meaning briefly on first use;
+do not restate numerical gate formulas. Describe Saturating as high measured
+menu presence in its qualifying panel, not maturity, establishment, or a reason
+to change purchasing. Do not invent a regional-taste explanation for differences.
+
+VARY THE SHAPE (2026-11-30): do not scaffold every section the same way. Vary lead
+sentences, emphasis, and takeaway framing entity-to-entity and capture-to-capture
+— same facts, different architecture of prose. A report whose sections all open
+and close identically reads as boilerplate.
+NEVER REPEAT VERBATIM (2026-11-30): do not reuse a sentence word-for-word from any
+prior report or from another section of this report — even when the underlying
+fact is unchanged. Recopying identical sentences across reports is EXCLUSIVELY
+disallowed; restate, never copy.
+
+
+CAPTURE: case-current
+
+GATE GLOSSARY (reference only — use it to explain a gate ONCE, the first time you mention it, in one plain clause; afterwards refer to it plainly, e.g. 'the media gate' — never define twice):
+- emerging:media — media gate: exact-phrase story count in a month is >= 1.5x the same month in EACH of the prior two years, above a per-regime floor, for two adjacent months; fires only when the entity was on FEWER than 5 menus at baseline (B precondition — otherwise it is a news-regime note, not a flag).
+- emerging:bsky — Bluesky delta gate: social volume rose >=1.5x from a non-zero base and the current count meets the configured absolute floor. vol7 compares trailing seven-day measurements that may overlap; vol30 compares adjacent 30-day windows. Same B precondition; an attention-only candidate, not confirmed adoption.
+- B precondition — baseline menu venues < 5 needed for an emerging flag; >= 5 blocks this attention-only emergence flag because the drink already has that baseline menu footprint in the panel.
+
+
+### fixture drink 00
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 20 [shared-3] · media 1 [shared-4] · [shared-5]
+
+### fixture drink 01
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 21 [shared-3] · media 2 [shared-4] · [shared-5]
+
+### fixture drink 02
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 22 [shared-3] · media 3 [shared-4] · [shared-5]
+
+### fixture drink 03
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 23 [shared-3] · media 4 [shared-4] · [shared-5]
+
+### fixture drink 04
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 24 [shared-3] · media 5 [shared-4] · [shared-5]
+
+### fixture drink 05
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 25 [shared-3] · media 6 [shared-4] · [shared-5]
+
+### fixture drink 06
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 26 [shared-3] · media 7 [shared-4] · [shared-5]
+
+### fixture drink 07
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 27 [shared-3] · media 8 [shared-4] · [shared-5]
+
+### fixture drink 08
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 28 [shared-3] · media 9 [shared-4] · [shared-5]
+
+### fixture drink 09
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 29 [shared-3] · media 10 [shared-4] · [shared-5]
+
+### fixture drink 10
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 30 [shared-3] · media 11 [shared-4] · [shared-5]
+
+### fixture drink 11
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 31 [shared-3] · media 12 [shared-4] · [shared-5]
+
+### fixture drink 12
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 32 [shared-3] · media 13 [shared-4] · [shared-5]
+
+### fixture drink 13
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 33 [shared-3] · media 14 [shared-4] · [shared-5]
+
+### fixture drink 14
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 34 [shared-3] · media 15 [shared-4] · [shared-5]
+
+### fixture drink 15
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 35 [shared-3] · media 16 [shared-4] · [shared-5]
+
+### fixture drink 16
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 36 [shared-3] · media 17 [shared-4] · [shared-5]
+
+### fixture drink 17
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 37 [shared-3] · media 18 [shared-4] · [shared-5]
+
+### fixture drink 18
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 38 [shared-3] · media 19 [shared-4] · [shared-5]
+
+### fixture drink 19
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 39 [shared-3] · media 20 [shared-4] · [shared-5]
+
+### fixture drink 20
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 40 [shared-3] · media 21 [shared-4] · [shared-5]
+
+### fixture drink 21
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 41 [shared-3] · media 22 [shared-4] · [shared-5]
+
+### fixture drink 22
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 42 [shared-3] · media 23 [shared-4] · [shared-5]
+
+### fixture drink 23
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 43 [shared-3] · media 24 [shared-4] · [shared-5]
+
+### fixture drink 24
+FLAGS: ['saturating']
+  FLAG RATIONALE: saturating | Seattle frac 0.75
+RAW EVIDENCE (per entity — menu incidence is LOCAL per metro, channels are NONLOCAL):
+[shared-1]
+[shared-6]
+[shared-7]
+[shared-8]
+[shared-9]
+[shared-10]
+[shared-11]
+  Chicago: 0/4
+  Denver: 0/4
+  Houston: 1/4
+  LA: 1/4
+  NYC: 1/4
+  Seattle: 3/4
+[shared-2]
+  bluesky 44 [shared-3] · media 25 [shared-4] · [shared-5]
+
+PRIOR CAPTURE'S REPORT (last capture only — continuity context, NOT new evidence):
+[prior capture: case-prior]
+Fixture drink 00 needs review against the next capture; prior prose does not establish changes. Fixture drink 01 needs review against the next capture; prior prose does not establish changes. Fixture drink 02 needs review against the next capture; prior prose does not establish changes. Fixture drink 03 needs review against the next capture; prior prose does not establish changes. Fixture drink 04 needs review against the next capture; prior prose does not establish changes. Fixture drink 05 needs review against the next capture; prior prose does not establish changes. Fixture drink 06 needs review against the next capture; prior prose does not establish changes. Fixture drink 07 needs review against the next capture; prior prose does not establish changes. Fixture drink 08 needs review against the next capture; prior prose does not establish changes. Fixture drink 09 needs review against the next capture; prior prose does not establish changes. Fixture drink 10 needs review against the next capture; prior prose does not establish changes. Fixture drink 11 needs review against the next capture; prior prose does not establish changes. Fixture drink 12 needs review against the next capture; prior prose does not establish changes. Fixture drink 13 needs review against the next capture; prior prose does not establish changes. Fixture drink 14 needs review against the next capture; prior prose does not establish changes. Fixture drink 15 needs review against the next capture; prior prose does not establish changes. Fixture drink 16 needs review against the next capture; prior prose does not establish changes. Fixture drink 17 needs review against the next capture; prior prose does not establish changes. Fixture drink 18 needs review against the next capture; prior prose does not establish changes. Fixture drink 19 needs review against the next capture; prior prose does not establish changes. Fixture drink 20 needs review against the next capture; prior prose does not establish changes. Fixture drink 21 needs review against the next capture; prior prose does not establish changes. Fixture drink 22 needs review against the next capture; prior prose does not establish changes. Fixture drink 23 needs review against the next capture; prior prose does not establish changes. Fixture drink 24 needs review against the next capture; prior prose does not establish changes.
+Use it ONLY to (a) acknowledge trajectory when the current evidence supports it, or (b) note a genuine CHANGE from what the prior report said. NEVER repeat prior claims the current evidence does not support; the evidence above is the only authority.
+
+Write the report. Check every claim against the SAME entity's evidence; never borrow another entity's count. Retain flag scope in headings and prose, and give comparison periods.

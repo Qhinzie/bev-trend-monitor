@@ -1,0 +1,183 @@
+STATUS UPDATE (2026-12-03). Integration and cleanup PRs #23/#24 are merged into main through e3b3319. The recorded heads and proposed merge order below are historical; do not repeat them as outstanding work. Final capture, final artifact inventory, fresh-checkout and ZIP deployment validation, and release tagging remain pending. See ARTIFACT_STATUS.md.
+
+INTEGRATION COMPLETION NOTE (2026-12-02). The approved integration merges were completed and their tree preservation was verified, with main at a6f413b. This does not mark the full sequence below complete: cleanup acceptance, fresh-checkout and ZIP deployment validation, Friday's planned capture, and final release tagging remain subject to their respective checks. See issue #21 for the merge log.
+
+CURRENT-STATE ADDENDUM — December 2, 2026 (issue #21 step 2 refresh)
+Prepared by the QA lead. Supersedes the December 1 addendum and the historical review below wherever they disagree. Nothing in this addendum authorizes a merge, retarget, PR closure or deletion. Each of those still needs explicit approval.
+
+Recorded heads (remote, fetched 2026-12-02 about 11:55 MST)
+main 0fc552e
+PR2 orchestration-error-system f1ef0f3 (base main, open)
+PR3 report-context-access 9c17b79 (base main, draft)
+PR5 astra_pass afeb06a (base main, open)
+PR7 fix/capture-closed-db 8095f4a (base astra_pass, open)
+PR9 diag/review-lists-1129 4d3092c (base astra_pass, open)
+PR11 diag/capture-diag-1129-c 8e7af4b (base astra_pass, open)
+PR13 diag/capture-diag-1129-d-e 92e5e81 (base astra_pass, open)
+PR18 fix/mvp-capture-integrity 6384164 (base fix/single-trend-report, draft)
+PR19 docs/flowchart-rev7 3f3dad6 (base main, open, now APP_FLOWCHART rev 8)
+PR20 diag/capture-diag-1201-a 94aabf1 (base fix/mvp-capture-integrity, open, reviewed by the research lead)
+Bridge branches with no PR, both contained in PR18 fix/d13-windowed-bluesky 6e4fdd0, fix/single-trend-report a0a73b7
+Unmerged branch with no PR docs/testing-plan-v3.1 9247551 (one commit after merged PR4, "Align capture health gate with truthful Partial outcomes", changes docs/TESTING_PLAN.md only)
+A full-history recovery bundle of all refs was created and verified on the QA lead's machine (bev-trend-monitor-backup-2026-12-02.bundle).
+
+What changed since the December 1 addendum
+1. PR18 moved from d6f4df4 to 6384164. It is 33 commits ahead of astra_pass and still contains PR2, PR5 and both bridge branches in full.
+2. The approved capture 2026-12-01T21-55-48-077371Z (launched through the UI, started 14:55 MST, frozen 15:19 MST, committed by the back-end lead in 5c07ca6) is adopted on PR18.
+3. data/monitor.db on PR18 is now blob aba87db (42,856,448 bytes). The earlier statement that the shipped DB is unchanged at 80044e2 (24,248,320 bytes) no longer applies.
+4. The frozen checkpoint is now tracked even though data/* is ignored. data/snapshots/store_, evidence_ and manifest_ files for 2026-12-01T21-55-48-077371Z are committed on PR18 (store sha256 94b92fc3…0cca per its manifest). They must stay byte-identical.
+5. PR18 now also carries docs/EVALUATOR_SETUP.txt, docs/CLOSEOUT_CHECKS_2026-12-01.md, SOURCES.md and docs/diagnostics/diag-1129-a.md.
+6. PR19 is now rev 8 (Dec 1 checkpoint), not rev 7.
+7. PR20 (the QA lead's diag-1201-a UI capture test, five files in docs/diagnostics) was retargeted by the back-end lead to fix/mvp-capture-integrity. It must merge into PR18's branch before PR18 goes to main, or its record will not reach the submission.
+8. docs/testing-plan-v3.1 gained 9247551 after PR4 merged. It is not in any open PR and would be lost without one.
+9. Issue #21 records the back-end lead's decision that backtest/supply_captures_raw/ (806 files) is not needed by the running application and should be removed from the final submission tree during step 5 cleanup, with README, spec and AGENTS references updated and historical decision records given dated clarifications rather than rewrites.
+
+Integration rehearsal (2026-12-02, isolated scratch clone, no remote changes)
+Order tested and result
+  a. PR20 into fix/mvp-capture-integrity — clean
+  b. From main, merge PR5 (afeb06a) — clean
+  c. Merge PR18 including PR20 — clean
+  d. Merge PR19 (3f3dad6) — clean
+  e. Merge PR11 (8e7af4b) — clean
+  f. Merge PR13 (92e5e81) — clean
+  g. Merge docs/testing-plan-v3.1 (9247551) — clean
+The integrated tree is identical to PR18 plus PR20 for all of data/, monitor/, capture_run.py, api_server.py, app.py and assets/. It differs only by four added documents
+  docs/APP_FLOWCHART.md (rev 8)
+  docs/TESTING_PLAN.md (including 9247551)
+  docs/diagnostics/diag-1129-c.md
+  docs/diagnostics/diag-1129-d-e.md
+This is a text and tree check only. It is not a runtime regression result (issue #21 step 6 still applies).
+
+Updated dispositions
+PR2 — contained in PR5 and PR18. Close as contained after integration is verified on main. No separate merge.
+PR3 — superseded (D78 ported in 1c38431). Close after integration with an explanation. Do not merge.
+PR5 — merge into main first, by merge commit.
+PR7 — superseded by PR18's event routing. Close after integration with an explanation. Do not merge.
+PR9 — close without merging per the back-end lead's approved disposition. diag-1129-a.md is already preserved on PR18.
+PR11, PR13 — retarget to main and merge after PR18 as historical records.
+PR18 — merge PR20 into it first. Then retarget to main, refresh the description, leave draft status once accepted, and merge by merge commit.
+PR19 — merge into main after PR18 (rev 8 replaces rev 7 there).
+PR20 — merge into fix/mvp-capture-integrity before PR18 is retargeted.
+docs/testing-plan-v3.1 — open a PR into main for 9247551, or confirm it should be dropped.
+
+Proposed order (each step needs approval)
+1. Confirm with the team that no newer capture or queue review exists outside GitHub (asked 2026-12-02).
+2. Merge PR20 into fix/mvp-capture-integrity.
+3. Open the PR for 9247551.
+4. Merge PR5 into main.
+5. Retarget PR18 to main, review, and merge.
+6. Merge PR19, then retarget and merge PR11 and PR13, then merge the 9247551 PR.
+7. Continue with issue #21 steps 4 to 7 (keep-list and checksums, conservative cleanup including the raw-page removal, fresh-checkout validation, release tag). Close PR2, PR3, PR7 and PR9 and consider branch deletion only after the release is tagged.
+
+Open decisions
+- Final PR18 head, if anything is pushed after 6384164 the rehearsal above must be repeated.
+- Whether 9247551 goes in through a new PR or is dropped.
+- Which branch becomes the release authority after merging (main is assumed here).
+- Owner for the separately delivered credential document.
+
+CURRENT-STATE ADDENDUM — December 1, 2026 documentation alignment
+Implementation reviewed: 3773dad6daae02267a7eef37990fa4600b9ba1d7 on fix/mvp-capture-integrity (draft PR18, base fix/single-trend-report). Main remained 0fc552ed8689fecc0fa22ffddb3cb10e6cfeb6b3. No merge or retargeting was performed. The review below is historical: its simulation used d6f4df4, before the vocabulary and single-pass prompt updates. Re-run integration verification at the chosen final heads; do not treat the older clean simulation as verification of this head.
+
+Submission uses supplied artifacts; no corpus/database rebuild or vocabulary regeneration is required. Construction reproducibility is a disclosed limitation (README and spec §14). Preserve the correct current lime/coconut/basil JSON entries; the older regeneration worksheet does not contain them. Retain the approved PR9 disposition and preserved diagnostic document. This documentation alignment does not authorize merges or publication.
+
+HISTORICAL REVIEW FOLLOWS
+
+PRESERVATION-FIRST MERGE REVIEW — 2026-12-01
+Updated after correction-test commit d6f4df4; user-approved push confirmed by parent.
+Repository: https://https://github.com/the research lead/bev-trend-monitor
+
+Recommendation
+Consolidate the current repair implementation into main, preserving main's documentation and the genuinely separate diagnostic records. Do not merge every open PR indiscriminately. PR3 and PR7 contain superseded implementations; PR9 will be closed without merging its vocabulary changes; preserve its diagnostic document separately. No remote branches, PR states, project code, or project databases were changed during this assessment.
+
+Verified state
+GitHub default branch is main at 0fc552ed8689fecc0fa22ffddb3cb10e6cfeb6b3. The repair head inspected is bc992260b8f7ef9e2df42a47bf08f75f943014b6. Live GitHub PR queries and git ls-remote agreed with inspected refs. The parent completed local correction-test commit d6f4df4fa225282eb62c71692c9671d33bc4269c. An initial push was rejected by automatic approval review. the back-end lead explicitly approved the exact payload, and the parent observed a successful push of bc99226..d6f4df4 to fix/mvp-capture-integrity. PR18 therefore now includes d6f4df4 based on that push confirmation. A follow-up live remote check could not resolve github.com, so remote movement since the earlier successful inventory could not be independently excluded. The original Downloads checkout is clean at a0a73b7 on fix/single-trend-report.
+
+The implementation ancestry is:
+orchestration-error-system (PR2) -> astra_pass (PR5) -> fix/d13-windowed-bluesky -> fix/single-trend-report -> fix/mvp-capture-integrity (PR18).
+PR18 is a draft and currently targets fix/single-trend-report, NOT main. The two bridge branches have no open PR. Merging PR18 as currently targeted does not deliver the finished system to main. AGENTS.md's old authoritative-branch paragraph is stale.
+
+Open PR inventory and disposition
+PR2 — Orchestration engine: D70→D83 — seam, hardening, guards, case-insensitive radar, D65-aware seed
+https://PR #2
+head f1ef0f3b696f5c064581cee8242bac4aec7ea4b6; base main.
+Entire head is an ancestor of PR5 and PR18. Preserve through PR5; verify ancestry in resulting main, then close as contained if GitHub has not already marked it merged. Separate merge is unnecessary.
+
+PR3 — Report context: last-capture continuity for the report LLM (D78)
+https://PR #3
+head 9c17b7941611bbc518ae8511ef5b26980d86bedc; base main; draft.
+Not an ancestor, but D78 was surgically ported in 1c38431 with subsequent edge-case fixes and tests. Original commit explains why raw port would revert later honesty/null/lag fixes. Current code and test suite retain continuity. Dry-run into current repair conflicts in DECISIONS, ingest, report, store, and vocab_baseline. Archive/close as superseded after regression confirmation; do not merge old implementations to reconcile commit ancestry.
+
+PR5 — astra_pass: FastAPI build + Astra-1/2 closeout — evidence honesty, capture identity, temporal diffusion
+https://PR #5
+head afeb06ae910209b4443428730fc03112c9d6c2d0; base main.
+Ancestor of PR18, 16 commits behind it. Merge this before retargeted PR18, preferably using a merge commit to retain ancestry and simplify containment checks.
+
+PR7 — Fix capture crash: events log writes to a closed store
+https://PR #7
+head 8095f4ab6560302429341d457d857f4bc90d509b; base astra_pass.
+Superseded by PR18's context-local event destination and short-lived connection logging. Current integrity tests cover closed caller connections and report failure logging. Dry-run conflicts in monitor/events.py. Retaining the current implementation is essential to preserve staging/main-store audit routing. Archive/close as superseded after tests; no old-file replacement.
+
+PR9 — Diagnostic captures 11/29: review-queue tombstones + capture 1 record (disposition decided)
+https://PR #9
+head 4d3092cbefb043eeee84813f93ac4a610d6b9632; base astra_pass.
+Disposition approved by the back-end lead: keep the current vocabulary regime and close PR9 without merging it after preserving docs/diagnostics/diag-1129-a.md unchanged as a dated historical record. That document is included with this plan update. The original comparison found vocabulary conflicts. Of 100 newly added category/term entries relative to the common ancestor (95 tombstones, 5 vocabulary entries), 68 remain in the same category, 21 now occur elsewhere, and 11 exact normalized terms are absent from tombstones, vocabulary, and tracked canonical names. This is a term/category comparison, not proof that aliases or substring handling do not cover an absent term.
+The 11 absent terms: coconut; each; france glass; italy glass; lime juice; oregon glass; spain; thai basil; vanilla panna; veneto; washington glass.
+Examples of reclassification: lambrusco fizz moved from low_abv_aperitif to cocktail_formats; shiso leaf tea moved to tombstones; sherry moved from wine to low_abv_aperitif. Do not blindly union classifications or overwrite the latest vocabulary: that would reverse later review decisions. 67 retained tombstones have changed record metadata, so preserve the original diagnostic record and old commit for provenance even where term behavior is retained. the back-end lead has accepted the current classifications and omissions instead of restoring PR9 wholesale. His explicit exception is lime, coconut, and basil: all three are now in mixers_ingredients, with exact-term lime/basil tombstones removed. The other missing PR9 terms are not restored by this decision.
+
+PR11 — diag-1129-c: capture results and generated report
+https://PR #11
+head 8e7af4b6c41277c105b400c407fb837bf28c008a; base astra_pass.
+Adds docs/diagnostics/diag-1129-c.md, currently absent from PR18. Retarget to main after code integration; merge as historical evidence. Dry-run clean.
+
+PR13 — diag-1129-d/e: capture results + report-prompt re-test (3ef137e)
+https://PR #13
+head 92e5e81b442b66c7edc261cb27228fe1cad55de2; base astra_pass.
+Adds docs/diagnostics/diag-1129-d-e.md, currently absent from PR18. Retarget to main after code integration; merge as historical evidence. Dry-run clean.
+
+PR18 — Make capture checkpoints atomic and live status reliable
+https://PR #18
+head d6f4df4fa225282eb62c71692c9671d33bc4269c (parent-confirmed push); base fix/single-trend-report; draft.
+Latest published runtime repairs plus reporting evaluation artifacts. Commit d6f4df4 adds correction-test evidence and is now pushed with explicit user approval. Verify the chosen head before execution, then retarget to main, refresh the description to include bridge UI/D13 changes and subsequent repairs/evaluation, review, then merge. Retargeting includes bridge commits without inventing additional PRs. Until that happens, neither main nor the stale AGENTS pointer represents the latest reviewed implementation.
+
+PR19 — APP_FLOWCHART rev 7: MVP capture build
+https://PR #19
+head 5582c2ae835f181c67456a79413b2424cd0a4ae6; base main.
+Not contained in PR18. Preserve rev7 after runtime integration. Dry-run clean. Main also has docs/TESTING_PLAN.md missing entirely from the repair tree; normal merge retains it. Do not force-point main at the repair branch, which would discard main-only documentation from the submitted tree.
+
+Dry-run evidence
+Used isolated git object-level merge-tree simulations; no project checkout or branch was merged. Sequence main + PR5 + PR18 + PR19 + PR11 + PR13 merged cleanly at the listed exact heads. The resulting tree differs from PR18 only in these four added documents:
+  docs/APP_FLOWCHART.md (rev7)
+  docs/TESTING_PLAN.md
+  docs/diagnostics/diag-1129-c.md
+  docs/diagnostics/diag-1129-d-e.md
+All other tracked content, including runtime/UI code, aliases, and the shipped DB, is byte-identical to PR18 in that simulation. PR9 vocabulary is excluded by the approved decision; its diagnostic-a document is preserved separately in this update. These are text/tree checks, not runtime regression results.
+
+Local-candidate recheck: fetched d6f4df4fa225282eb62c71692c9671d33bc4269c from the local working repository into the isolated review clone. Verified its delta from bc99226 is exactly 24 files limited to README, docs/ artifacts, and scripts/synth/ experiment harness/tests. Repeated the same five-step simulation with d6f4df4 in place of remote PR18. Every merge remains clean. The resulting tree differs from d6f4df4 only in the same four preserved documents; runtime, UI, tracked DB, aliases, and all new correction-test evidence are preserved byte-for-byte. No remote mutation or push was attempted in this recheck.
+
+Recommended execution order
+1. Freeze work briefly; record all open PR/base heads and local unpublished work. Preserve refs in a git bundle or backup refs. Separately copy/checksum live DBs, SQLite sidecars if present, snapshots and runtime artifacts while writers are stopped or via a consistent SQLite backup. A git bundle does not capture ignored/untracked data or unstaged work.
+2. Verify the published candidate d6f4df4 and all other branch heads still match this plan. Its test/docs-only delta against bc99226 and the full merge simulation have been verified. Re-run the simulation if any head changes. Create an isolated integration candidate from current main, preserving commit ancestry. Do not integrate in an active capture directory.
+3. Merge PR5 using a merge commit; retain PR2's ancestry. Retarget PR18 to main, review the expanded diff including the UI/D13 bridge, remove draft status when accepted, and merge via merge commit. No force-push, rebase, blanket ours/theirs, or whole-file replacement.
+4. Merge PR19; retarget and merge PR11 and PR13. Retain the current vocabulary plus the approved lime/coconut/basil ingredient update and preserve diagnostic-a (both included with this plan). Close PR9 without merging once those files reach the integrated branch; no other PR9 vocabulary restoration is required.
+5. Run regression and submission gates below. Verify exact final-tree differences and artifact checksums. Only then mark main as the release authority and update stale documentation pointers. Keep old branches until submission acceptance; close PR2/3/7 with explicit contained/superseded explanations rather than deleting evidence.
+
+Data and artifact risk
+Contrary to the old AGENTS sentence that says data is ignored, .gitignore explicitly exempts data/monitor.db and data/aliases.json. Both are tracked. The shipped DB is 24,248,320 bytes, git blob 80044e27b932334744ce30d5e154d0e21a7766be. It is unchanged between PR5 and PR18 and in the simulated integration. No DB contents were queried. Its documented purpose is a prebuilt baseline, not proof that the team's live diagnostic captures are in GitHub. data snapshots and other data/* files remain ignored; runtime/ is ignored. Raw baseline_snapshot HTML is also not committed. Final submission therefore needs a separately verified artifact inventory. Merging PRs cannot recover ignored local captures.
+A large corpus-construction deletion in the main-to-current diff is documented by commit 7035737 under D87; it is not a newly introduced merge conflict. Retain history, and do not automatically restore deliberately removed construction files merely to make file counts match. Historical diagnostic reports must remain clearly dated because they contain superseded results and known erroneous model prose.
+
+Regression gates after final integration
+Use isolated stores, never the live submission DB: deterministic engine suite; menu path validation; capture integrity (atomic publish/rollback, same-tag refresh, partial failures, lock/recovery, event routing); report memory/grounding and experiment harness tests; D13 provider-window validation; existing UI surface suites (single report, current queue, operations selector, public copy). Test one end-to-end capture through UI and one partial/failure path plus retry/refresh against a copied store. Confirm capture history, amber Partial status, latest-attempt audit log, report display, and freeze manifest align. Recheck no unintended runtime or DB blob changes beyond the approved lime/coconut/basil vocabulary changes. Run secret/artifact checks without exposing captured key-like strings.
+
+Outstanding decisions
+- Approve consolidation/retargeting and the exact final PR18 head. Publication of d6f4df4 is approved and complete; no merges or retargeting have been performed.
+- PR9 disposition is decided: preserve its diagnostic document, keep current classifications plus lime/coconut/basil as ingredients, and close without merging. PR closure has not been performed.
+- Identify which live DB and snapshot set is the intended submission artifact and its owner/location; remote PRs alone cannot establish that.
+- Decide when main becomes authoritative after tests. Current latest implementation is PR18, but its branch is not the default or a substitute for the eventual combined release tree.
+
+Confidence
+High for exact-head ancestry, missing tracked documents, tracked DB status, and clean/conflicting merge simulations. Moderate for supersession based on code/history and existing test coverage; no new runtime regression suite executed in this merge-planning subtask. No assurance that ignored artifacts on other teammates' machines are preserved. Any moved branch head invalidates exact-head results until rechecked.
+
+APPROVED PR9 DISPOSITION — 2026-12-01
+the back-end lead directed: dismiss PR9 while retaining diagnostic documents. Preserve diag-1129-a.md verbatim as historical evidence, including its dated limitations. Add lime, coconut, and basil to mixers_ingredients, remove exact-term lime/basil tombstones, and retain the rest of the current vocabulary. Do not restore the other missing PR9 tombstones or reverse the 21 later classifications. PR9 is to be closed without merge after preservation; this update does not itself close or merge any PR.
+
+The exact-tree simulation above predates this final data/document update. New changes are limited to the three ingredient additions, two exact-term tombstone removals, the preserved diagnostic document, and this merge plan. Recheck the final published head before executing integration. No runtime/UI code or database change is part of this update.

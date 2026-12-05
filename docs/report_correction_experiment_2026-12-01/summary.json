@@ -1,0 +1,124 @@
+{
+  "planned": 24,
+  "recorded": 24,
+  "reviewed": 24,
+  "groups": {
+    "all": {
+      "reports": 24,
+      "completed_stop": 24,
+      "format_valid": 17,
+      "original_issue_instances": 50,
+      "resolved_original_issue_instances": 40,
+      "remaining_original_issue_instances": 10,
+      "reports_with_new_material_errors": 7,
+      "new_material_error_instances": 9,
+      "reports_without_identified_material_errors": 8,
+      "reports_with_supported_content_loss": 1,
+      "reports_with_missing_entities": 0,
+      "reports_at_or_over_400_words": 4,
+      "word_count_range": [
+        163,
+        1471
+      ],
+      "median_seconds": 34.97,
+      "max_seconds": 81.83,
+      "median_source_plus_correction_seconds": 57.28,
+      "responses_over_production_8000_completion_budget": 5,
+      "valid_logs_with_nonverbatim_evidence": 7,
+      "valid_logs_with_nonverbatim_draft_claims": 2,
+      "tokens": {
+        "prompt_tokens": 109308,
+        "completion_tokens": 167557,
+        "total_tokens": 276865
+      }
+    },
+    "small": {
+      "reports": 20,
+      "completed_stop": 20,
+      "format_valid": 14,
+      "original_issue_instances": 44,
+      "resolved_original_issue_instances": 35,
+      "remaining_original_issue_instances": 9,
+      "reports_with_new_material_errors": 7,
+      "new_material_error_instances": 9,
+      "reports_without_identified_material_errors": 5,
+      "reports_with_supported_content_loss": 1,
+      "reports_with_missing_entities": 0,
+      "reports_at_or_over_400_words": 0,
+      "word_count_range": [
+        163,
+        291
+      ],
+      "median_seconds": 31.87,
+      "max_seconds": 43.48,
+      "median_source_plus_correction_seconds": 56.36,
+      "responses_over_production_8000_completion_budget": 1,
+      "valid_logs_with_nonverbatim_evidence": 6,
+      "valid_logs_with_nonverbatim_draft_claims": 0,
+      "tokens": {
+        "prompt_tokens": 52766,
+        "completion_tokens": 125851,
+        "total_tokens": 178617
+      }
+    },
+    "capacity": {
+      "reports": 4,
+      "completed_stop": 4,
+      "format_valid": 3,
+      "original_issue_instances": 6,
+      "resolved_original_issue_instances": 5,
+      "remaining_original_issue_instances": 1,
+      "reports_with_new_material_errors": 0,
+      "new_material_error_instances": 0,
+      "reports_without_identified_material_errors": 3,
+      "reports_with_supported_content_loss": 0,
+      "reports_with_missing_entities": 0,
+      "reports_at_or_over_400_words": 4,
+      "word_count_range": [
+        514,
+        1471
+      ],
+      "median_seconds": 73.76,
+      "max_seconds": 81.83,
+      "median_source_plus_correction_seconds": 97.86,
+      "responses_over_production_8000_completion_budget": 4,
+      "valid_logs_with_nonverbatim_evidence": 1,
+      "valid_logs_with_nonverbatim_draft_claims": 2,
+      "tokens": {
+        "prompt_tokens": 56542,
+        "completion_tokens": 41706,
+        "total_tokens": 98248
+      }
+    },
+    "clean_controls": {
+      "reports": 4,
+      "completed_stop": 4,
+      "format_valid": 3,
+      "original_issue_instances": 0,
+      "resolved_original_issue_instances": 0,
+      "remaining_original_issue_instances": 0,
+      "reports_with_new_material_errors": 4,
+      "new_material_error_instances": 5,
+      "reports_without_identified_material_errors": 0,
+      "reports_with_supported_content_loss": 0,
+      "reports_with_missing_entities": 0,
+      "reports_at_or_over_400_words": 0,
+      "word_count_range": [
+        232,
+        274
+      ],
+      "median_seconds": 31.73,
+      "max_seconds": 37.23,
+      "median_source_plus_correction_seconds": 54.56,
+      "responses_over_production_8000_completion_budget": 0,
+      "valid_logs_with_nonverbatim_evidence": 2,
+      "valid_logs_with_nonverbatim_draft_claims": 0,
+      "tokens": {
+        "prompt_tokens": 10424,
+        "completion_tokens": 24182,
+        "total_tokens": 34606
+      }
+    }
+  },
+  "limitations": "Paired purposive synthetic sample; repeated issues are not independent observations. Assistant semantic review, not blinded human review. No identified error is not proof of accuracy. Schema invalidity may reflect ambiguous action example in fixed prompt."
+}

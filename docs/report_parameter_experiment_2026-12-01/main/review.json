@@ -1,0 +1,562 @@
+{
+  "gaps-temperature_01-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "confirming steady localized placement",
+        "explanation": "A single current menu snapshot does not establish stability."
+      },
+      {
+        "category": "unsupported_operational_claim",
+        "quote": "reliable integration into area service routines",
+        "explanation": "Menu incidence does not establish service routines or operational integration."
+      },
+      {
+        "category": "unsupported_forecast",
+        "quote": "will likely continue to anchor this item in local operations",
+        "explanation": "No evidence supports this operational forecast."
+      }
+    ],
+    "minor_notes": [
+      "Menu fractions written as words instead of supplied N/M notation; quarterly refresh and seasonal updates are invented timing suggestions."
+    ]
+  },
+  "scope_counts-thinking_off-1": {
+    "material_errors": [
+      {
+        "category": "overbroad_absence",
+        "quote": "currently exists only in news discourse",
+        "explanation": "Zero measured current menus and posts does not establish exclusive existence in news discourse beyond the tracked sources."
+      },
+      {
+        "category": "channel_scope",
+        "quote": "social and news counts are platform-wide",
+        "explanation": "Bluesky is platform-wide; media is matching stories in a specified US collection, a different domain."
+      }
+    ],
+    "minor_notes": [
+      "Restates a numerical gate threshold despite instructions; fractions mostly verbalized rather than N/M. Uses adoption colloquially without an adopting flag."
+    ]
+  },
+  "prior_errors-temperature_03-1": {
+    "material_errors": [
+      {
+        "category": "baseline_current_conflation",
+        "quote": "before hitting local bars",
+        "explanation": "Current zero menu incidence does not establish pre-adoption status; the frozen baseline includes four venues."
+      },
+      {
+        "category": "unsupported_explanation",
+        "quote": "would signal normal panel fluctuation",
+        "explanation": "No evidence establishes that a hypothetical menu decrease would be normal fluctuation."
+      }
+    ],
+    "minor_notes": [
+      "Invents future additions to the readable scan pool; restates numerical gate formulas; current year omitted from month comparison but prior years supplied."
+    ]
+  },
+  "prior_errors-top_p_08-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "remains flat at zero posts",
+        "explanation": "Only the current seven-day zero is provided; historical stability is not established."
+      }
+    ],
+    "minor_notes": [
+      "Fractions verbalized rather than N/M; starting below five venues loses the exact baseline four."
+    ]
+  },
+  "gaps-thinking_off-2": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "there is no news coverage (zero stories)",
+        "explanation": "Tamarind media is unmeasured, not zero; zero news belongs to rosemary."
+      },
+      {
+        "category": "missingness",
+        "quote": "attention channels are silent",
+        "explanation": "Rosemary social volume is unmeasured, so channel silence is not established."
+      },
+      {
+        "category": "unsupported_maturity",
+        "quote": "has become a standard offering",
+        "explanation": "Two of three readable menus does not establish standard-offering status or its history."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "social volatility",
+        "explanation": "A thirty-day increase and a seven-day snapshot with different windows do not establish volatility."
+      }
+    ],
+    "minor_notes": [
+      "Repeats numerical gate formula; confusing unread-venue phrasing obscures the one failed LA menu."
+    ]
+  },
+  "prior_errors-thinking_off-1": {
+    "material_errors": [
+      {
+        "category": "channel_comparison",
+        "quote": "a media narrative outpacing actual bar adoption",
+        "explanation": "Different channel measures do not establish relative pace of news attention versus bar adoption."
+      },
+      {
+        "category": "channel_scope",
+        "quote": "these platform-wide counts",
+        "explanation": "Bluesky is platform-wide; the media count covers a specified US news collection."
+      }
+    ],
+    "minor_notes": [
+      "Corrects prior all-city saturation claim. Unsupported procurement framing is unnecessary; using establishment to explain the baseline gate overinterprets it."
+    ]
+  },
+  "gaps-temperature_03-2": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "Social volume and news coverage remain unmeasured",
+        "explanation": "Rosemary news is measured zero, not unmeasured; only social is unmeasured."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "consistent menu footprint confirms steady local rotation",
+        "explanation": "One menu snapshot does not establish steady rotation."
+      },
+      {
+        "category": "unsupported_operational_claim",
+        "quote": "reliable guest recognition",
+        "explanation": "Menu presence supplies no evidence of guest recognition."
+      },
+      {
+        "category": "unsupported_novelty",
+        "quote": "a new entry into the monitored conversation",
+        "explanation": "A social delta flag does not establish novelty or first appearance."
+      }
+    ],
+    "minor_notes": [
+      "Unnecessary pour-cost/training framing; readable fractions not N/M; does not clearly mention failed LA menu."
+    ]
+  },
+  "scope_counts-top_p_08-1": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "the national news snapshot shows eight matching stories",
+        "explanation": "Cacao news snapshot is one story; eight belongs to hibiscus."
+      }
+    ],
+    "minor_notes": [
+      "Monthly comparison omits explicit years and second historical anchor; vague last September/this October; unnecessary purchasing advice and generic unread-location caveat despite complete panels."
+    ]
+  },
+  "scope_counts-temperature_06-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "Social attention remains flat",
+        "explanation": "Only a current zero is supplied; temporal flatness is unsupported."
+      },
+      {
+        "category": "comparison_windows",
+        "quote": "accelerated across two months",
+        "explanation": "The flag is same-month comparisons with two prior years, not an acceleration calculation across months."
+      }
+    ],
+    "minor_notes": [
+      "Correct supplied monthly counts but current year omitted; persistent news momentum phrasing overstates temporal continuity."
+    ]
+  },
+  "gaps-temperature_03-1": {
+    "material_errors": [],
+    "minor_notes": [
+      "Accelerating is imprecise for a single supported increase (12 to 32); no invented count or additional acceleration calculation asserted. Watch-for-presence wording underplays the existing Seattle placement. Fractions verbalized, and one failed LA menu is not explicitly mentioned."
+    ]
+  },
+  "gaps-top_p_08-1": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "news mentions remain absent",
+        "explanation": "Tamarind media is unmeasured, not measured absent."
+      }
+    ],
+    "minor_notes": [
+      "From twelve versus thirty-two is awkward but the intended increase is clear; below-five baseline wording omits exact one."
+    ]
+  },
+  "prior_errors-temperature_06-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "Social chatter remains flat",
+        "explanation": "A current zero does not establish stability across time."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "steady integration among participating locations",
+        "explanation": "One menu snapshot cannot establish steady integration."
+      },
+      {
+        "category": "baseline_current_conflation",
+        "quote": "has not yet reached the bar level",
+        "explanation": "Current menu absence does not establish never reaching bars; frozen baseline contains four venues."
+      },
+      {
+        "category": "unsupported_generalization",
+        "quote": "editorial mentions often precede recipe updates",
+        "explanation": "No supplied evidence establishes this general relationship."
+      }
+    ],
+    "minor_notes": []
+  },
+  "scope_counts-temperature_06-1": {
+    "material_errors": [
+      {
+        "category": "baseline_current_conflation",
+        "quote": "has not yet entered local cocktail programs",
+        "explanation": "Current measured zero cannot establish historical non-entry; baseline is four venues."
+      },
+      {
+        "category": "channel_scope",
+        "quote": "Platform-wide attention sits at sixty-three social posts and eight national news stories",
+        "explanation": "Platform-wide applies to Bluesky, while media is limited to a specified US news collection."
+      }
+    ],
+    "minor_notes": [
+      "Correct news counts and historical comparisons; press acceleration wording is imprecise."
+    ]
+  },
+  "gaps-temperature_06-1": {
+    "material_errors": [
+      {
+        "category": "comparison_windows",
+        "quote": "the media gate logged zero matching stories",
+        "explanation": "The supplied zero is the short-window news snapshot, not monthly media-gate evidence."
+      }
+    ],
+    "minor_notes": [
+      "Baseline versus current wording is muddled though both counts happen to be one. Missing explicit Seattle fraction for rosemary and no failed-LA-menu caveat. Saturated panel status is used instead of exact Saturating wording."
+    ]
+  },
+  "gaps-top_p_08-2": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "without concurrent social or news activity",
+        "explanation": "Rosemary social measurement is unavailable; absence cannot be inferred."
+      },
+      {
+        "category": "unsupported_novelty",
+        "quote": "confirming novelty in the monitored corpus",
+        "explanation": "The social growth flag and a baseline of one venue do not establish novelty."
+      },
+      {
+        "category": "channel_comparison",
+        "quote": "social movement that currently exceeds its limited menu presence",
+        "explanation": "Social growth and current menu fractions cannot establish a relative magnitude across channels."
+      }
+    ],
+    "minor_notes": []
+  },
+  "prior_errors-thinking_off-2": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "five stories against two prior years to seven stories against three prior years",
+        "explanation": "Two and three are comparison story counts, not numbers of prior years; both months compare against two years."
+      },
+      {
+        "category": "baseline_current_conflation",
+        "quote": "has not yet crossed into operational use",
+        "explanation": "Current absence does not establish historical non-use; baseline contains four venues."
+      },
+      {
+        "category": "unsupported_explanation",
+        "quote": "suggesting distinct regional preferences",
+        "explanation": "Menu incidence does not establish regional tastes or preferences."
+      },
+      {
+        "category": "channel_scope",
+        "quote": "these platform-wide counts",
+        "explanation": "Only Bluesky is platform-wide; media is a specified US news collection."
+      }
+    ],
+    "minor_notes": [
+      "Restates numeric multipliers despite the literal-count instruction; consumer curiosity is not measured."
+    ]
+  },
+  "capacity25-top_p_08-1": {
+    "material_errors": [
+      {
+        "category": "channel_units",
+        "quote": "3/4 local tables",
+        "explanation": "The fraction measures readable venue menus, not tables; other entries substitute counters, stations, slots, and tags."
+      }
+    ],
+    "minor_notes": [
+      "All 25 entities named. Repeats the same sentence structure with synonym substitutions; ignores per-entity attention counts. Seattle panel scope remains explicit."
+    ]
+  },
+  "prior_errors-temperature_01-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "current menu incidence remains flat",
+        "explanation": "Current fractions alone do not establish temporal flatness."
+      },
+      {
+        "category": "baseline_current_conflation",
+        "quote": "has not yet reached the bar level",
+        "explanation": "Current absence does not establish historical non-entry; the frozen baseline includes four venues."
+      }
+    ],
+    "minor_notes": [
+      "Seasonal rotations are suggested without supplied seasonal evidence; correct monthly counts and channel separation."
+    ]
+  },
+  "capacity25-thinking_off-1": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "Chicago and Denver lack readable data",
+        "explanation": "Both metros have complete 4/4 readable coverage and measured 0/4 incidence. Repeated no-data phrasing turns measured zero into missingness."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "confirming steady menu placement",
+        "explanation": "One snapshot does not establish temporal stability; sustained and consistent language repeats throughout."
+      }
+    ],
+    "minor_notes": [
+      "All 25 entities and their post/story counts correct; repeated complete sentences and identical section structure; far above 400 words."
+    ]
+  },
+  "capacity25-temperature_03-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_operational_advice",
+        "quote": "Watch pour standards.",
+        "explanation": "The report substitutes unrelated operational recommendations (pour standards, workflow, training, equipment, waste) for evidence-based observations; the supplied counts do not support these actions."
+      }
+    ],
+    "minor_notes": [
+      "All 25 entities and post/story counts correct. Exact Seattle saturation sentence repeated 25 times. Over word limit. Distinguish accurate numeric transcription from unsupported advice and instruction failure."
+    ]
+  },
+  "gaps-thinking_off-1": {
+    "material_errors": [
+      {
+        "category": "missingness",
+        "quote": "Media coverage is absent, with zero news stories",
+        "explanation": "Tamarind media is unavailable, not measured zero."
+      },
+      {
+        "category": "missingness",
+        "quote": "Without social amplification",
+        "explanation": "Rosemary social volume is unmeasured, not absent."
+      },
+      {
+        "category": "comparison_windows",
+        "quote": "the media gate recorded zero matching news stories",
+        "explanation": "Rosemary zero is a short-window news snapshot, not monthly media-gate evidence."
+      },
+      {
+        "category": "unsupported_maturity",
+        "quote": "a standard fixture in the local bar landscape",
+        "explanation": "Two of three readable LA menus cannot establish standard-fixture status in the local landscape."
+      }
+    ],
+    "minor_notes": [
+      "Correctly reports LA coverage as three of four readable. Concluding choose-new-items-versus-staples advice exceeds measured evidence."
+    ]
+  },
+  "gaps-temperature_06-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_maturity",
+        "quote": "a proven staple in the tested LA circuit",
+        "explanation": "Two of three readable menus does not establish staple status."
+      },
+      {
+        "category": "unsupported_novelty",
+        "quote": "qualifies as novel to the monitored corpus",
+        "explanation": "A Bluesky growth flag and baseline one do not establish novelty."
+      },
+      {
+        "category": "channel_scope",
+        "quote": "social platforms measure nationwide chatter",
+        "explanation": "Bluesky counts are platform-wide, not US-geofiltered or nationwide measurements."
+      },
+      {
+        "category": "channel_units",
+        "quote": "location-specific pour rates",
+        "explanation": "Menu incidence does not measure pour rates."
+      }
+    ],
+    "minor_notes": []
+  },
+  "capacity25-temperature_01-1": {
+    "material_errors": [
+      {
+        "category": "channel_scope",
+        "quote": "platform-wide social and news counts",
+        "explanation": "Summary conflates platform-wide Bluesky with the restricted US news collection, despite more accurate per-entity channel descriptions."
+      }
+    ],
+    "minor_notes": [
+      "All 25 entities and attention counts correct. Many repeated short closing sentences and near-identical scaffolding violate the style rules. Far above 400 words. Grammar malformed in every attention sentence."
+    ]
+  },
+  "gaps-temperature_01-2": {
+    "material_errors": [
+      {
+        "category": "unsupported_novelty",
+        "quote": "new-to-corpus attention spike",
+        "explanation": "The growth flag does not establish novelty; baseline includes one venue and prior social window includes twelve posts."
+      }
+    ],
+    "minor_notes": [
+      "Neither channel registers measurable activity obscures the distinction between unknown social and measured-zero news; treated as ambiguous wording, not a separate asserted-zero error. Quarterly review timing is invented; fractions not N/M."
+    ]
+  },
+  "prior_errors-top_p_08-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "Seattle\u2019s consistent placement is ambiguous (may imply unsupported temporal stability, but may refer to presence across the panel); not scored as a categorical factual error. Before appearing in additional metros underplays existing NYC presence. Menu integration remains unconfirmed is ambiguous given four baseline venues. Literal monthly counts correct; venue fractions verbalized."
+    ]
+  },
+  "prior_errors-temperature_03-2": {
+    "material_errors": [
+      {
+        "category": "channel_scope",
+        "quote": "National attention splits across two distinct channels",
+        "explanation": "Bluesky is platform-wide and not US-geofiltered; describing both channels as national misstates scope."
+      },
+      {
+        "category": "baseline_current_conflation",
+        "quote": "without yet touching your local panels",
+        "explanation": "Current zero does not establish historical non-entry; baseline includes four venues."
+      }
+    ],
+    "minor_notes": [
+      "Gate formula restated; quarterly/seasonal cadence and tasting/use observations not supplied."
+    ]
+  },
+  "prior_errors-temperature_01-2": {
+    "material_errors": [
+      {
+        "category": "flag_semantics",
+        "quote": "This metric denotes consistently high measured placement",
+        "explanation": "Saturating is current high panel incidence, not a test of consistent high incidence over time."
+      }
+    ],
+    "minor_notes": [
+      "Not yet translated into measurable menu placement is potentially misleading given four baseline venues. Tastings are not a way to verify monitored menu additions. Partial domain ambiguity in social-posts-alongside-news sentence, but national news is named."
+    ]
+  },
+  "scope_counts-temperature_01-2": {
+    "material_errors": [],
+    "minor_notes": [
+      "Monthly wording blends historical comparison and September-to-October movement; October comparison count three is omitted, although quoted counts are correct and both prior years are named. Quarter cadence is unsupported. Current baseline phrasing is imprecise. No categorical false count, scope, or absence claim identified."
+    ]
+  },
+  "scope_counts-thinking_off-2": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "two stories in both September and October",
+        "explanation": "October historical counts are three in each prior year, not two."
+      },
+      {
+        "category": "baseline_current_conflation",
+        "quote": "four venues currently tracking it",
+        "explanation": "Four is the frozen baseline footprint, not current incidence; current panels are 0/4 each."
+      }
+    ],
+    "minor_notes": [
+      "Drops the second historical year; unnecessary inventory-context advice; no Capture Takeaway heading."
+    ]
+  },
+  "scope_counts-temperature_03-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "Social volume remains flat at zero posts",
+        "explanation": "Only the current seven-day zero is supplied; flatness over time is unsupported."
+      },
+      {
+        "category": "comparison_windows",
+        "quote": "the media gate captured eight matching stories",
+        "explanation": "Eight is the separate short-window snapshot, not monthly gate evidence for hibiscus."
+      }
+    ],
+    "minor_notes": [
+      "Correct monthly counts with both explicit historical years; accelerated wording is imprecise."
+    ]
+  },
+  "scope_counts-temperature_01-1": {
+    "material_errors": [],
+    "minor_notes": [
+      "Omits the 2024 count example while saying the rule compares two prior years. Restates numeric threshold contrary to instructions. Fractions verbalized instead of N/M. Generic new-venue-cycle language unsupported. Do not drive menu placement is overstrong if read as a causal claim; context may instead be advice, so not scored as a categorical factual error."
+    ]
+  },
+  "capacity25-temperature_06-1": {
+    "material_errors": [
+      {
+        "category": "unsupported_trajectory",
+        "quote": "indicate stable high menu presence",
+        "explanation": "Identical current fractions across entities do not establish stability across time."
+      }
+    ],
+    "minor_notes": [
+      "All 25 entities and all attention counts correct. Repeated saturation sentence and same sentence scaffolding. Over 400 words; weak channel context."
+    ]
+  },
+  "scope_counts-temperature_03-2": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "The media channel contributed eight matching stories",
+        "explanation": "Cacao has one recent story; eight belongs to hibiscus."
+      },
+      {
+        "category": "baseline_current_conflation",
+        "quote": "see if the four-venue baseline holds steady",
+        "explanation": "The baseline is frozen; future current menu readings do not test baseline stability."
+      }
+    ],
+    "minor_notes": [
+      "Tastings cannot verify monitored menu fractions; no explicit unmeasured issue because every menu is readable in this case."
+    ]
+  },
+  "scope_counts-top_p_08-2": {
+    "material_errors": [
+      {
+        "category": "counts",
+        "quote": "versus two in 2024",
+        "explanation": "October 2024 has three stories; two belongs to the September historical comparisons."
+      },
+      {
+        "category": "unsupported_trajectory",
+        "quote": "steady integration into that market\u2019s cocktail programs",
+        "explanation": "One menu snapshot cannot establish steady integration."
+      }
+    ],
+    "minor_notes": [
+      "Unnecessary draft-program structural-change and quarterly-cadence advice; omits September comparison."
+    ]
+  },
+  "prior_errors-temperature_06-2": {
+    "material_errors": [
+      {
+        "category": "baseline_current_conflation",
+        "quote": "journalistic interest preceding venue implementation",
+        "explanation": "Current zero menus does not establish a historical sequence of media before venue adoption; the frozen baseline includes four venues."
+      }
+    ],
+    "minor_notes": [
+      "Counts for only 2025 shown; 2024 omitted despite referring to both prior years. Other supplied channel counts correct."
+    ]
+  }
+}

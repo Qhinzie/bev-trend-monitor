@@ -1,0 +1,19 @@
+{
+  "history_tags": true,
+  "latest": true,
+  "queue_18": true,
+  "watched_25": true,
+  "flags_baseline": true,
+  "status_baseline": true,
+  "flags_2026-12-01T21-55-48-077371Z": true,
+  "report_2026-12-01T21-55-48-077371Z": true,
+  "status_2026-12-01T21-55-48-077371Z": true,
+  "flags_2026-12-04T14-21-47-480570Z": true,
+  "report_2026-12-04T14-21-47-480570Z": true,
+  "status_2026-12-04T14-21-47-480570Z": true,
+  "audit": true,
+  "integrity": true,
+  "two_capture_attempts": true,
+  "hash_2026-12-01T21-55-48-077371Z": true,
+  "hash_2026-12-04T14-21-47-480570Z": true
+}

@@ -1,0 +1,1 @@
+Use only these facts: Alder fizz appears on 3 of 4 Seattle menus and 1 of 4 NYC menus. In one sentence report both fractions and cities. Do not infer sales.

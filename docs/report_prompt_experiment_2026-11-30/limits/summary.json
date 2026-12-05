@@ -1,0 +1,137 @@
+{
+  "requests_planned": 4,
+  "requests_recorded": 4,
+  "reviewed": 4,
+  "context_limit_advertised": 65536,
+  "generation_success_is_not_factual_pass": true,
+  "groups": {
+    "current|capacity|server-default": {
+      "requests": 1,
+      "nonempty": 1,
+      "finished_stop": 1,
+      "reviewed": 1,
+      "reports_with_material_errors": 1,
+      "material_error_categories": {
+        "unsupported_trajectory": 1
+      },
+      "missing_entity_reports": 0,
+      "over_400_words": 1,
+      "example_leakage_reports": 0,
+      "prior_sentence_repetition_reports": 0,
+      "internal_sentence_repetition_reports": 0,
+      "latency_median_seconds": 45.47,
+      "prompt_tokens": {
+        "min": 12395,
+        "max": 12395,
+        "mean": 12395
+      },
+      "completion_tokens": {
+        "min": 6308,
+        "max": 6308,
+        "mean": 6308
+      },
+      "reasoning_tokens": {
+        "min": 5376,
+        "max": 5376,
+        "mean": 5376
+      }
+    },
+    "combined|capacity|16000": {
+      "requests": 1,
+      "nonempty": 1,
+      "finished_stop": 1,
+      "reviewed": 1,
+      "reports_with_material_errors": 1,
+      "material_error_categories": {
+        "channel_units": 1
+      },
+      "missing_entity_reports": 0,
+      "over_400_words": 1,
+      "example_leakage_reports": 0,
+      "prior_sentence_repetition_reports": 0,
+      "internal_sentence_repetition_reports": 0,
+      "latency_median_seconds": 46.25,
+      "prompt_tokens": {
+        "min": 7260,
+        "max": 7260,
+        "mean": 7260
+      },
+      "completion_tokens": {
+        "min": 7162,
+        "max": 7162,
+        "mean": 7162
+      },
+      "reasoning_tokens": {
+        "min": 6135,
+        "max": 6135,
+        "mean": 6135
+      },
+      "minimum_reserved_context_headroom_percent": 64.5
+    },
+    "combined|capacity|server-default": {
+      "requests": 1,
+      "nonempty": 1,
+      "finished_stop": 1,
+      "reviewed": 1,
+      "reports_with_material_errors": 1,
+      "material_error_categories": {
+        "counts": 1,
+        "channel_units": 1
+      },
+      "missing_entity_reports": 0,
+      "over_400_words": 1,
+      "example_leakage_reports": 0,
+      "prior_sentence_repetition_reports": 0,
+      "internal_sentence_repetition_reports": 1,
+      "latency_median_seconds": 76.35,
+      "prompt_tokens": {
+        "min": 7260,
+        "max": 7260,
+        "mean": 7260
+      },
+      "completion_tokens": {
+        "min": 12121,
+        "max": 12121,
+        "mean": 12121
+      },
+      "reasoning_tokens": {
+        "min": 10941,
+        "max": 10941,
+        "mean": 10941
+      }
+    },
+    "current|capacity|16000": {
+      "requests": 1,
+      "nonempty": 1,
+      "finished_stop": 1,
+      "reviewed": 1,
+      "reports_with_material_errors": 1,
+      "material_error_categories": {
+        "counts": 1,
+        "channel_geography": 1
+      },
+      "missing_entity_reports": 0,
+      "over_400_words": 1,
+      "example_leakage_reports": 0,
+      "prior_sentence_repetition_reports": 0,
+      "internal_sentence_repetition_reports": 1,
+      "latency_median_seconds": 65.19,
+      "prompt_tokens": {
+        "min": 12395,
+        "max": 12395,
+        "mean": 12395
+      },
+      "completion_tokens": {
+        "min": 9074,
+        "max": 9074,
+        "mean": 9074
+      },
+      "reasoning_tokens": {
+        "min": 7612,
+        "max": 7612,
+        "mean": 7612
+      },
+      "minimum_reserved_context_headroom_percent": 56.7
+    }
+  }
+}

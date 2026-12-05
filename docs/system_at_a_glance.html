@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- DEPRECATED 2026-11-21: superseded by docs/APP_FLOWCHART.md (D71-D79
+     ratification). Retained for history; not current. -->
+<style>
+  :root {
+    --bg: transparent;
+    --card: var(--card, #1a1d24);
+    --border: var(--border, #333a45);
+    --fg: var(--foreground, #e8eaf0);
+    --muted: var(--muted-foreground, #9aa3b2);
+    --accent: var(--accent, #5b8cff);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font, -apple-system, "Segoe UI", Roboto, sans-serif);
+    background: var(--bg);
+    color: var(--fg);
+    padding: 28px 24px 40px;
+    line-height: 1.45;
+  }
+  h1 { font-size: 22px; font-weight: 650; letter-spacing: -0.2px; }
+  h2 { font-size: 13px; font-weight: 650; text-transform: uppercase; letter-spacing: 0.8px; margin: 26px 0 10px; color: var(--muted); }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 6px; max-width: 860px; }
+  .row { display: flex; gap: 14px; align-items: stretch; flex-wrap: wrap; }
+  .lane { display: flex; flex-direction: column; gap: 10px; min-width: 150px; flex: 1; }
+  .box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    position: relative;
+  }
+  .box b { font-size: 13px; font-weight: 650; display: block; margin-bottom: 2px; }
+  .box .k { color: var(--muted); font-size: 11px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 650; padding: 1px 7px; border-radius: 20px; margin-bottom: 5px; letter-spacing: 0.4px; }
+  .t-blue   { background: rgba(91,140,255,.14); color: #8fb0ff; }
+  .t-gray   { background: rgba(154,163,178,.14); color: #b6bdca; }
+  .t-amber  { background: rgba(255,186,64,.13); color: #ffc46b; }
+  .t-green  { background: rgba(80,210,140,.13); color: #6ddba4; }
+  .t-magenta{ background: rgba(220,120,255,.13); color: #d89bff; }
+  .arrow { text-align: center; color: var(--muted); font-size: 15px; padding: 2px 0; }
+  .core {
+    background: color-mix(in srgb, var(--card) 100%, white 2%);
+    border: 1.5px solid var(--accent);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .core b { font-size: 14px; }
+  .core .tbl { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .core .tbl span { font-size: 10.5px; background: rgba(91,140,255,.10); border: 1px solid rgba(91,140,255,.28); border-radius: 5px; padding: 2px 7px; color: #a8c2ff; font-family: ui-monospace, monospace; }
+  .note { font-size: 11.5px; color: var(--muted); border-left: 2px solid var(--border); padding-left: 10px; margin-top: 6px; max-width: 700px; }
+  .cap { font-size: 11px; color: var(--muted); margin-top: 8px; max-width: 860px; }
+</style>
+</head>
+<body>
+<aside style="padding:16px;border:2px solid #a45b00;background:#fff4d6;color:#352400;margin-bottom:20px"><strong>DEPRECATED — historical November 2026 design.</strong> The counts, schedule and architecture below are not the current application. Use <a href="APP_FLOWCHART.md">APP_FLOWCHART.md</a> and <a href="updated_spec11.12.md">the current spec</a>. See <a href="ARTIFACT_STATUS.md">the submission artifact guide</a> for retained evidence and limitations.</aside>
+
+<h1>Beverage Alcohol Trend Diffusion Monitor — system at a glance</h1>
+<div class="sub">Six metros (NYC · Chicago · Denver · Houston · LA · Seattle) · 111 venues · 24 tracked drinks/ingredients · weekly capture, Wednesdays. Tracks whether drinks <i>diffuse</i> — from cocktail-bar menus to news and social volume — and raises a flag when one starts moving.</div>
+
+<h2>1 · External sources (inputs to the system)</h2>
+<div class="row">
+  <div class="lane">
+    <div class="box"><span class="tag t-blue">BUILD-TIME</span><b>License registries</b><span class="k">NY SLA · TABC · WSLCB… — stratified venue sample frame (bars, restaurants, taverns)</span></div>
+    <div class="box"><span class="tag t-blue">BUILD-TIME</span><b>Google Places</b><span class="k">Live selection gate only — real venue identity, never cached</span></div>
+    <div class="box"><span class="tag t-blue">BUILD-TIME</span><b>Wayback CDX</b><span class="k">Keyless menu history for backtesting &amp; content audit</span></div>
+  </div>
+  <div class="lane">
+    <div class="box"><span class="tag t-amber">WEEKLY</span><b>Venue websites</b><span class="k">Menu pages per venue — HTML &amp; PDF, multi-page sets (up to 7 URLs)</span></div>
+    <div class="box"><span class="tag t-amber">WEEKLY</span><b>Bluesky</b><span class="k">Social volume per tracked drink (7- and 30-day windows)</span></div>
+    <div class="box"><span class="tag t-amber">WEEKLY</span><b>Media Cloud</b><span class="k">News story counts per drink (exact phrase, US national)</span></div>
+  </div>
+</div>
+
+<div class="arrow">▼</div>
+
+<h2>2 · The store (the system's single brain)</h2>
+<div class="row">
+  <div class="core" style="flex:1">
+    <b>SQLite store — <span style="font-family:ui-monospace">monitor.db</span> (gitignored; everything reads from / writes to here)</b>
+    <div class="tbl">
+      <span>venues</span><span>entities</span><span>sightings</span><span>evidence</span><span>flags</span>
+      <span>menu_bodies</span><span>channel_baselines</span><span>media_baselines</span><span>novel_tokens</span><span>events</span>
+    </div>
+    <div class="note">One row per venue (111 active) · 24 tracked entities with aliases · weekly evidence vectors per entity×metro · persisted raw menu text for audit/gold-set · every anomaly also logged in <b>events</b>.</div>
+  </div>
+</div>
+
+<div class="arrow">▼</div>
+
+<h2>3 · Engines (what processes the data)</h2>
+<div class="row">
+  <div class="lane">
+    <div class="box"><span class="tag t-amber">MENU</span><b>Menu scanner</b><span class="k">Fetches each venue's URL set → word-boundary matches against 24 entities → sightings + stored bodies</span></div>
+    <div class="box"><span class="tag t-amber">CHANNELS</span><b>Channel puller</b><span class="k">Bluesky (vol7/vol30) + Media Cloud counts per entity → channel baselines</span></div>
+    <div class="box"><span class="tag t-amber">EVIDENCE</span><b>Evidence builder</b><span class="k">Sightings + channel counts → per-entity×metro weekly incidence vector</span></div>
+  </div>
+  <div class="lane">
+    <div class="box"><span class="tag t-green">RADAR</span><b>Novel-token radar</b><span class="k">Scans menu bodies for <i>unwatched</i> drink tokens → candidates for human review</span></div>
+    <div class="box"><span class="tag t-green">REVIEW</span><b>Review → promote gate</b><span class="k">Human confirms a candidate → elevation contract: backfilled media history + baseline frequency</span></div>
+    <div class="box"><span class="tag t-green">BACKTEST</span><b>Backtest harness</b><span class="k">Replays 2024–25 history against gates — closed as computation (report in repo)</span></div>
+  </div>
+  <div class="lane">
+    <div class="box"><span class="tag t-magenta">FLAGS</span><b>Menu flags</b><span class="k">Emerging · Adopting · Diffusing · Saturating from incidence vs prior window</span></div>
+    <div class="box"><span class="tag t-magenta">FLAGS</span><b>Media gate</b><span class="k">Two-anchor YoY + per-regime floor; only fires below B menu-presence precondition</span></div>
+    <div class="box"><span class="tag t-magenta">FLAGS</span><b>Bluesky gate</b><span class="k">Bucketed non-overlapping window delta (7d/30d), zero-prior guard, B precondition</span></div>
+  </div>
+</div>
+
+<div class="note" style="max-width:860px"><b>Design contract:</b> no single channel flags alone (D37). A channel gate produces a <i>candidate</i>; a flag requires corroboration — menu + media/bluesky — and saturated entities (already on many menus) are event-logged as news-regime, never flagged.</div>
+
+<div class="arrow">▼</div>
+
+<h2>4 · Outputs for the end user</h2>
+<div class="row">
+  <div class="lane">
+    <div class="box"><span class="tag t-gray">UI</span><b>Gradio app</b><span class="k">Flag dashboard · radar candidates · evidence tables · per-drink drill-down</span></div>
+    <div class="box"><span class="tag t-gray">REPORT</span><b>Weekly trend report</b><span class="k">LLM-generated over deterministic evidence: what moved, on which channel, at which venues</span></div>
+  </div>
+  <div class="lane">
+    <div class="box"><span class="tag t-gray">EVIDENCE</span><b>Evidence &amp; flag tables</b><span class="k">Searchable per-entity×metro×week incidence — the ground truth behind every headline</span></div>
+    <div class="box"><span class="tag t-gray">GOLD SET</span><b>Precision/recall scorecard</b><span class="k">Labels vs flags on verified week-1+ data — how often flags were right</span></div>
+  </div>
+</div>
+
+<div class="arrow">▼</div>
+
+<h2>5 · Cadence &amp; quality gates</h2>
+<div class="row">
+  <div class="lane">
+    <div class="box"><span class="tag t-amber">WEEKLY</span><b>run_weekly.sh</b><span class="k">Wednesdays 04:00 — menus + channels → evidence → flags → report (held, manual trigger pending first verified pull)</span></div>
+    <div class="box"><span class="tag t-gray">GATES</span><b>Regression + secrets</b><span class="k"><span style="font-family:ui-monospace">menu_path_validation.py</span> all-pass · <span style="font-family:ui-monospace">secret_sweep.py</span> clean before every push · store never committed</span></div>
+  </div>
+  <div class="lane">
+    <div class="box"><span class="tag t-green">DECISIONS</span><b>Decision log</b><span class="k">docs/DECISIONS.md — D01…D52: every rule pre-registered before data saw it; each falsification recorded as a dated entry</span></div>
+    <div class="box"><span class="tag t-green">BOUNDARIES</span><b>What the system does NOT claim</b><span class="k">No forward-run proof — the backtest proves the engine; forward captures prove operation. Coverage gaps are logged, never silent.</span></div>
+  </div>
+</div>
+
+<div class="cap">Layman's shape: <b>licensed venue sample → weekly menu + news + social scan → evidence store → gated flags with corroboration → human-reviewed report + UI.</b> New drinks enter only through the radar→review→promote gate, each carrying a full media backfill so the B precondition can judge saturation.</div>
+
+</body>
+</html>

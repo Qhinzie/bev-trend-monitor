@@ -1,0 +1,56 @@
+{
+  "created_at_utc": "2026-12-01T06:44:54.814155+00:00",
+  "base_commit": "099f3f74ec7229f69a0d1f72087da67ac0a4e27b",
+  "model": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+  "temperature": 0.6,
+  "max_tokens": 16000,
+  "tasks": [
+    {
+      "id": "probe-default",
+      "case": "probe",
+      "arm": "default",
+      "repeat": 1,
+      "prompt_file": "probe.txt",
+      "prompt_sha256": "230b966c9b3a15569c93d4cc0b0d7d401e586fb5cd69214a4b216154fe1064df",
+      "prompt_characters": 156,
+      "entities": [
+        {
+          "name": "Alder fizz"
+        }
+      ],
+      "prior": "",
+      "max_tokens": 4000,
+      "temperature": 0.6,
+      "timeout": 120
+    },
+    {
+      "id": "probe-off",
+      "case": "probe",
+      "arm": "off",
+      "repeat": 1,
+      "prompt_file": "probe.txt",
+      "prompt_sha256": "230b966c9b3a15569c93d4cc0b0d7d401e586fb5cd69214a4b216154fe1064df",
+      "prompt_characters": 156,
+      "entities": [
+        {
+          "name": "Alder fizz"
+        }
+      ],
+      "prior": "",
+      "max_tokens": 4000,
+      "temperature": 0.6,
+      "timeout": 120,
+      "enable_thinking": false
+    }
+  ],
+  "protocol": {
+    "design": "Two support probes",
+    "sample_size": 2,
+    "cap": "Main trial requests 16000 completion tokens in every arm to reduce known reasoning truncation confounding. This is not the production 8000-token cap. Normal production HTTP timeout remains 120 seconds.",
+    "support": "Thinking parameter support requires accepted request and reported zero reasoning tokens versus nonzero default probe. If inconclusive, label unverified and do not assert the mode changed. top_p acceptance alone does not prove the server honored it; no server effective-parameter introspection available.",
+    "ordering": "Main tasks shuffled with seed 6420. Sequential calls. No selective retries or changes after registration.",
+    "review": "Review all claims against fixtures, separately from transport/word count. Two repeats per small case; one capacity run per arm. Not a production error-rate or statistical-significance estimate.",
+    "adoption": "A candidate needs fewer small-case reports with material errors than concurrent .6 control, no new error category, and complete accurate capacity output. Report word/style failures separately. Do not automatically change production defaults; retain human review.",
+    "skipped_thinking": false
+  }
+}
