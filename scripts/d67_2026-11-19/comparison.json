@@ -1,0 +1,696 @@
+{
+ "arm_a_radar_yield": 1533,
+ "arm_b_known_vocab": 144,
+ "arm_b_novel_vocab": 279,
+ "overlap_radar_novel": 0,
+ "b_only_novel_count": 279,
+ "skipped_batches_venues": [
+  42,
+  44
+ ],
+ "b_only_novel": [
+  "heineken",
+  "pacifico",
+  "coors light",
+  "stella artois",
+  "guinness",
+  "modelo especial",
+  "guinness stout",
+  "corona extra",
+  "bud light",
+  "cocchi americano",
+  "jameson",
+  "shiso",
+  "adzuki bean",
+  "anti - hero hazy",
+  "radiator angel's envy barrel pick bourbon",
+  "picante",
+  "michelob ultra",
+  "st. germain",
+  "hypnotic",
+  "corpse reviver",
+  "lucien albrecht brut ros\u00e9",
+  "high life",
+  "jack daniel\u2019s",
+  "guayaki mate",
+  "catholic guilt",
+  "passion fruit mimosa",
+  "sean acid kings",
+  "georgia peach",
+  "blueberry guinness",
+  "g",
+  "cantina di sorbara lambrusco emma",
+  "crown royal vanilla",
+  "haku",
+  "tito's white peach red bull",
+  "strawberry daiquiri",
+  "lagunitas hop water",
+  "blow job shotz",
+  "melon shotz",
+  "vanilla dr. pepper",
+  "throwback",
+  "common space pilsner",
+  "tecate",
+  "nomine-renard blanc de blancs",
+  "house bloody mary",
+  "arizona hard tea",
+  "vanilla mule",
+  "fist city",
+  "gummy bear shotz",
+  "tiamo prosecco brut",
+  "bohemia",
+  "russell's reserve",
+  "roku",
+  "sato shiki single grain whisky",
+  "incredible hulk",
+  "hurricane",
+  "corona light",
+  "salted coconut",
+  "hana bay 151",
+  "angel's envy",
+  "chamomile-infused gin",
+  "run wild ipa",
+  "corona 0.0 lage",
+  "town joe\u2019s bloody mary",
+  "liquid marijuana",
+  "korbel",
+  "jellyfish sour",
+  "barley tea",
+  "tropical sour",
+  "cherry lime",
+  "micheladas",
+  "japanese high ball",
+  "turn the page",
+  "four roses single barrel",
+  "pepinazo f",
+  "all the pretty horses",
+  "lagerado lager",
+  "modelo negra",
+  "shark attack",
+  "the kiss",
+  "szechuan sprit",
+  "diablo michelada mix",
+  "makers mark select volume 3",
+  "blue moon",
+  "there does not exist hazy ipa",
+  "white claw",
+  "ranchwater",
+  "hopricot",
+  "bouvet brut ros\u00e9",
+  "root beer bitters",
+  "craft cocktail",
+  "peychaud\u2019s bitters",
+  "dusty bourbon",
+  "los conejos malditos orange",
+  "coconut fat washed",
+  "red bull",
+  "pink m f bomb",
+  "oaxacan express",
+  "prosecco splits",
+  "top fuel energy",
+  "stem real dry",
+  "mich ultra",
+  "tennessee mule",
+  "suicide",
+  "lemon bitter",
+  "the perfect storm",
+  "kamikaze shotz",
+  "victoria xx lager",
+  "moet & chandon",
+  "thc",
+  "triad",
+  "mangonada",
+  "birch bitters",
+  "toki",
+  "tanqueray",
+  "dublin",
+  "sea sun chardonnay",
+  "the astoria",
+  "pineapple-lime",
+  "russell's 10yr",
+  "harry nilsson",
+  "fruits of the earth",
+  "mohua sauvignon blanc",
+  "dom perignon",
+  "barrel aged cocktails",
+  "nielson pinot noir",
+  "tidal wave",
+  "white rascal white ale",
+  "oishii koyo strawberry",
+  "milk stout nitro",
+  "modelo",
+  "beachwood amalgamator west coast ipa",
+  "strawberry octane",
+  "bee's knees",
+  "bahama mama",
+  "long drink gin seltzer",
+  "heinekin 0.0",
+  "hey scurvy lady",
+  "pineapple infused rum",
+  "green tea shotz",
+  "pi\u00f1ata daiquiri",
+  "hibiscus grenadine",
+  "sippin' pretty fruit sour",
+  "westland single malt",
+  "stoli",
+  "woodinville rye",
+  "snow melt hard seltzer",
+  "clarified orange",
+  "laurent perrachon blanc de blancs",
+  "pin a colada",
+  "freak",
+  "jolly rancher shotz",
+  "larceny wheated",
+  "mure smashed",
+  "santa margherita",
+  "bad bunny",
+  "booker's bourbon",
+  "cub's sazzy",
+  "empirical ci",
+  "la chouffe belgian blond",
+  "guinness 0.0",
+  "blue ballz",
+  "avery ipa",
+  "argyle brut",
+  "vintage whisky",
+  "nanny goat",
+  "oishii city pop starlet",
+  "imperial",
+  "detroit",
+  "london mule",
+  "angel's wings",
+  "montenegro",
+  "local legend",
+  "sunset pink poison",
+  "the woo gir",
+  "tangerine cream",
+  "hard lemonade",
+  "chipotle mary",
+  "lone star",
+  "bob marley",
+  "legitness",
+  "90 shilling amber",
+  "toronto rye",
+  "excelsior cider",
+  "baby",
+  "sazerac",
+  "passion shark bite",
+  "sierra nevada pale ale",
+  "sucker punch",
+  "stick hippie juice",
+  "long island iced tea",
+  "ghost machine",
+  "brooklyn\u2019s mule",
+  "strawberry syrup, fresh lime, agave, sparkling water",
+  "social buckets",
+  "herradura",
+  "life gives you lemons",
+  "fresh pils of la",
+  "goose island /blood orange",
+  "starburst",
+  "sling in disguise",
+  "markus molitor brut sekt riesling",
+  "june bug",
+  "sammy sliime",
+  "oola bourbon",
+  "sudachi",
+  "luxe brut ros\u00e9",
+  "black walnut bitters",
+  "federalist red blend",
+  "shades of agave",
+  "gloria ferrer brut ros\u00e9",
+  "los verinos",
+  "frozen drinks",
+  "the merry drinker",
+  "vesper",
+  "coors / coors lt",
+  "chuhai",
+  "nocino walnut liqueur",
+  "daura gf lager",
+  "apricot blonde",
+  "dirty sodas",
+  "bud / bud lt",
+  "lemon leaf",
+  "m & m",
+  "guinness reduction",
+  "redfish red",
+  "raspberry mint syrup",
+  "stone hazy ipa",
+  "kraken black spiced rum",
+  "mango tango",
+  "terlato pinot grigio",
+  "alien secretion shotz",
+  "measured cocktails",
+  "upside dawn golden",
+  "jim beam rye",
+  "cream saver",
+  "sour apple",
+  "heaven hills bib",
+  "campari",
+  "ch\u00e2teau minuty m ros\u00e9",
+  "hanky panky",
+  "el segundo clasica mexican lager",
+  "gruet blanc de blancs",
+  "miller lite",
+  "fresh hop hazy ipa",
+  "voodoo",
+  "charred cantaloupe syrup",
+  "pbr",
+  "black pepper tincture",
+  "survivor",
+  "txiki tart",
+  "cherry whey eau-de-vie",
+  "w t f",
+  "don julio 1942",
+  "money tree",
+  "stallwarts of a certain age",
+  "tsunami",
+  "coors lt",
+  "pina & mango syrup, demerara, and mixes",
+  "la chouffe",
+  "absolut mandarin",
+  "lallier brut reflexion r.021",
+  "juicy fruit",
+  "gold rush",
+  "kendall-jackson",
+  "cat 5",
+  "strawberry/peach punch",
+  "fish bowls",
+  "man at the crossroads",
+  "impact zone",
+  "liquid cocaine shotz",
+  "mexican mule",
+  "white gummy bear",
+  "cidre bouch\u00e9",
+  "berrylicious",
+  "miller high life",
+  "42 pasi\u00f3n",
+  "bodhizafa ipa",
+  "blackberry hard cider",
+  "pickle beer michelada"
+ ],
+ "b_only_top": [
+  [
+   "heineken",
+   4
+  ],
+  [
+   "pacifico",
+   3
+  ],
+  [
+   "coors light",
+   3
+  ],
+  [
+   "stella artois",
+   2
+  ],
+  [
+   "guinness",
+   2
+  ],
+  [
+   "modelo especial",
+   2
+  ],
+  [
+   "guinness stout",
+   2
+  ],
+  [
+   "corona extra",
+   2
+  ],
+  [
+   "bud light",
+   2
+  ],
+  [
+   "cocchi americano",
+   2
+  ],
+  [
+   "jameson",
+   2
+  ],
+  [
+   "shiso",
+   1
+  ],
+  [
+   "adzuki bean",
+   1
+  ],
+  [
+   "anti - hero hazy",
+   1
+  ],
+  [
+   "radiator angel's envy barrel pick bourbon",
+   1
+  ],
+  [
+   "picante",
+   1
+  ],
+  [
+   "michelob ultra",
+   1
+  ],
+  [
+   "st. germain",
+   1
+  ],
+  [
+   "hypnotic",
+   1
+  ],
+  [
+   "corpse reviver",
+   1
+  ],
+  [
+   "lucien albrecht brut ros\u00e9",
+   1
+  ],
+  [
+   "high life",
+   1
+  ],
+  [
+   "jack daniel\u2019s",
+   1
+  ],
+  [
+   "guayaki mate",
+   1
+  ],
+  [
+   "catholic guilt",
+   1
+  ],
+  [
+   "passion fruit mimosa",
+   1
+  ],
+  [
+   "sean acid kings",
+   1
+  ],
+  [
+   "georgia peach",
+   1
+  ],
+  [
+   "blueberry guinness",
+   1
+  ],
+  [
+   "g",
+   1
+  ],
+  [
+   "cantina di sorbara lambrusco emma",
+   1
+  ],
+  [
+   "crown royal vanilla",
+   1
+  ],
+  [
+   "haku",
+   1
+  ],
+  [
+   "tito's white peach red bull",
+   1
+  ],
+  [
+   "strawberry daiquiri",
+   1
+  ],
+  [
+   "lagunitas hop water",
+   1
+  ],
+  [
+   "blow job shotz",
+   1
+  ],
+  [
+   "melon shotz",
+   1
+  ],
+  [
+   "vanilla dr. pepper",
+   1
+  ],
+  [
+   "throwback",
+   1
+  ]
+ ],
+ "known_top": [
+  [
+   "champagne",
+   7
+  ],
+  [
+   "beer",
+   6
+  ],
+  [
+   "cocktails",
+   6
+  ],
+  [
+   "ipa",
+   6
+  ],
+  [
+   "wine",
+   6
+  ],
+  [
+   "rum",
+   5
+  ],
+  [
+   "prosecco",
+   5
+  ],
+  [
+   "chardonnay",
+   5
+  ],
+  [
+   "pinot grigio",
+   4
+  ],
+  [
+   "whiskey",
+   4
+  ],
+  [
+   "lager",
+   4
+  ],
+  [
+   "pilsner",
+   4
+  ],
+  [
+   "gin",
+   4
+  ],
+  [
+   "bourbon",
+   4
+  ],
+  [
+   "sake",
+   3
+  ],
+  [
+   "sparkling wines",
+   3
+  ],
+  [
+   "white wine",
+   3
+  ],
+  [
+   "stout",
+   3
+  ],
+  [
+   "sauvignon blanc",
+   3
+  ],
+  [
+   "pinot noir",
+   3
+  ],
+  [
+   "daiquiri",
+   2
+  ],
+  [
+   "white wines",
+   2
+  ],
+  [
+   "beers",
+   2
+  ],
+  [
+   "coffee",
+   2
+  ],
+  [
+   "cocktail",
+   2
+  ],
+  [
+   "cabernet sauvignon",
+   2
+  ],
+  [
+   "sparkling",
+   2
+  ],
+  [
+   "mocktails",
+   2
+  ],
+  [
+   "draught beer",
+   2
+  ],
+  [
+   "whites",
+   2
+  ],
+  [
+   "cider",
+   2
+  ],
+  [
+   "hazy ipa",
+   2
+  ],
+  [
+   "pale ale",
+   2
+  ],
+  [
+   "mimosa carafe",
+   2
+  ],
+  [
+   "rye",
+   2
+  ],
+  [
+   "soda",
+   1
+  ],
+  [
+   "shochu",
+   1
+  ],
+  [
+   "citrus",
+   1
+  ],
+  [
+   "shots",
+   1
+  ],
+  [
+   "brut",
+   1
+  ],
+  [
+   "asti spumante",
+   1
+  ],
+  [
+   "orvieto",
+   1
+  ],
+  [
+   "local draught beers",
+   1
+  ],
+  [
+   "wines",
+   1
+  ],
+  [
+   "cappuccino",
+   1
+  ],
+  [
+   "latte",
+   1
+  ],
+  [
+   "espresso",
+   1
+  ],
+  [
+   "apple juice",
+   1
+  ],
+  [
+   "orange juice",
+   1
+  ],
+  [
+   "cranberry juice",
+   1
+  ],
+  [
+   "hard seltzer",
+   1
+  ],
+  [
+   "ale",
+   1
+  ],
+  [
+   "red blends",
+   1
+  ],
+  [
+   "rose",
+   1
+  ],
+  [
+   "brandy",
+   1
+  ],
+  [
+   "liqueur",
+   1
+  ],
+  [
+   "cremant rose",
+   1
+  ],
+  [
+   "ros\u00e9 wines",
+   1
+  ],
+  [
+   "moscato d'asti",
+   1
+  ],
+  [
+   "gemischter satz",
+   1
+  ]
+ ]
+}

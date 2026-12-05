@@ -1,0 +1,1102 @@
+{
+ "5": {
+  "name": "Lonnie's",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.lonniesnyc.com/menu",
+    "status": "OK",
+    "text_len": 145431
+   }
+  ],
+  "tokens": [],
+  "body_chars": 145431
+ },
+ "6": {
+  "name": "ADDL BAR IN POOL HALL",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "http://www.matchupspoolhall.com/menus.html",
+    "status": "OK",
+    "text_len": 42317
+   },
+   {
+    "url": "http://www.matchupspoolhall.com/qr-beer.html",
+    "status": "OK",
+    "text_len": 39957
+   }
+  ],
+  "tokens": [],
+  "body_chars": 82275
+ },
+ "19": {
+  "name": "BKNY THAI CORPORATION",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://bknythai.com/menu/",
+    "status": "OK",
+    "text_len": 69302
+   }
+  ],
+  "tokens": [],
+  "body_chars": 69302
+ },
+ "25": {
+  "name": "111TH STREET OTB",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "http://www.otbbk.com/brunch-menu",
+    "status": "OK",
+    "text_len": 78224
+   },
+   {
+    "url": "http://www.otbbk.com/dinnermenu",
+    "status": "OK",
+    "text_len": 80472
+   },
+   {
+    "url": "http://www.otbbk.com/drinksmenu",
+    "status": "OK",
+    "text_len": 78234
+   }
+  ],
+  "tokens": [],
+  "body_chars": 236932
+ },
+ "26": {
+  "name": "111TH STREET OTB",
+  "action": "RECOVER",
+  "status": "NO_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "27": {
+  "name": "19TH HOLE",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://19thholemokena.com/menu/",
+    "status": "OK",
+    "text_len": 212562
+   }
+  ],
+  "tokens": [],
+  "body_chars": 212562
+ },
+ "28": {
+  "name": "1340 BEER WINE SPIRITS",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://store.wilburstotalbeverage.com/",
+    "status": "OK",
+    "text_len": 315435
+   },
+   {
+    "url": "https://store.wilburstotalbeverage.com/shop/?container-id=5ce3f796480ec3270468a3cc&#038;title=Shop%20Spirits",
+    "status": "OK",
+    "text_len": 592503
+   },
+   {
+    "url": "https://store.wilburstotalbeverage.com/shop/?container-id=5ce3fe41480ec357ee9b9d7a&#038;title=Shop%20Wine",
+    "status": "OK",
+    "text_len": 546943
+   },
+   {
+    "url": "https://store.wilburstotalbeverage.com/shop/?container-id=5ce40122480ec328016b6d20&#038;title=Shop%20Beer",
+    "status": "OK",
+    "text_len": 612605
+   },
+   {
+    "url": "https://store.wilburstotalbeverage.com/shop?ch-query=stiegl",
+    "status": "OK",
+    "text_len": 380521
+   },
+   {
+    "url": "https://wilburstotalbeverage.com/",
+    "status": "OK",
+    "text_len": 51411
+   }
+  ],
+  "tokens": [
+   "espresso martini",
+   "margarita",
+   "martini",
+   "port",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 2499423
+ },
+ "30": {
+  "name": "1140 W. Madison, LLC dba Mad Social",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://bocaditoschicago.com/drinks",
+    "status": "OK",
+    "text_len": 12789
+   },
+   {
+    "url": "https://bocaditoschicago.com/menu",
+    "status": "OK",
+    "text_len": 21990
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/668c0fe632542b6fb27e85c3/6a2a32d1f59d9d0605fc1072_2026%20COCKTAILS%20(1).pdf",
+    "status": "OK",
+    "text_len": 3656
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/668c0fe632542b6fb27e85c3/6a2a354400ec355833469f94_Official%20Bocaditos%20Menu%20(2).pdf",
+    "status": "OK",
+    "text_len": 3903
+   }
+  ],
+  "tokens": [
+   "margarita",
+   "mezcal",
+   "mojito",
+   "old fashioned",
+   "sangria",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 42341
+ },
+ "34": {
+  "name": "3702 N. Halsted Corp.",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://cellblockchi.com/#mobile-menu",
+    "status": "OK",
+    "text_len": 42127
+   }
+  ],
+  "tokens": [],
+  "body_chars": 42127
+ },
+ "35": {
+  "name": "3733 N. Halsted Corp / dba The North End",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://northendchicago.com/craft-beer-menu",
+    "status": "OK",
+    "text_len": 64428
+   }
+  ],
+  "tokens": [],
+  "body_chars": 64428
+ },
+ "36": {
+  "name": "2624 NORTH LINCOLN CORP",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://pourdecisionschicago.com/chicago-lincoln-park-pour-decisions-drink-menu",
+    "status": "OK",
+    "text_len": 97109
+   },
+   {
+    "url": "https://pourdecisionschicago.com/chicago-lincoln-park-pour-decisions-food-menu",
+    "status": "OK",
+    "text_len": 98625
+   },
+   {
+    "url": "https://tmt.spotapps.co/ordering-menu/?spot_id=",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [
+   "espresso martini",
+   "martini",
+   "mezcal",
+   "old fashioned",
+   "tequila",
+   "tonic",
+   "vodka"
+  ],
+  "body_chars": 195735
+ },
+ "37": {
+  "name": "3733 N. Halsted Corp.",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://northendchicago.com/craft-beer-menu",
+    "status": "OK",
+    "text_len": 64428
+   }
+  ],
+  "tokens": [],
+  "body_chars": 64428
+ },
+ "38": {
+  "name": "3733 N. Halsted Inc./The North End",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://northendchicago.com/craft-beer-menu",
+    "status": "OK",
+    "text_len": 64428
+   }
+  ],
+  "tokens": [],
+  "body_chars": 64428
+ },
+ "41": {
+  "name": "HEIGHTS BIER GARTEN/WORCESTER'S ANNEX",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://www.heightsbiergarten.com/s/Annex-Menu-Summer-Seasonals-2025-Iron-Bartender.pdf",
+    "status": "OK",
+    "text_len": 10101
+   },
+   {
+    "url": "https://www.heightsbiergarten.com/s/HBG-Full-Menu-11x17-MASTER-72824.pdf",
+    "status": "OK",
+    "text_len": 10372
+   }
+  ],
+  "tokens": [
+   "absinthe",
+   "ginger beer",
+   "martini",
+   "mezcal",
+   "spritz",
+   "tequila",
+   "tonic",
+   "vodka"
+  ],
+  "body_chars": 20474
+ },
+ "43": {
+  "name": "Hot Dog Shop",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.hotdogshop.net/menu",
+    "status": "OK",
+    "text_len": 800000
+   },
+   {
+    "url": "https://cloud-1de12d.becdn.net/customfile/244f9dd04ef5cb9c43c6ee6ae5fb051ebb1a73920047a85d9541b18c2165adb6/Hot-Dog-Shop-Menu.pdf",
+    "status": "OK",
+    "text_len": 2
+   },
+   {
+    "url": "https://www.hotdogshop.net/icon/21542930/glyph/barbecue.svg#nc_icon",
+    "status": "OK",
+    "text_len": 564
+   },
+   {
+    "url": "https://www.hotdogshop.net/icon/21542930/glyph/mobile-toolbar.svg#nc_icon",
+    "status": "OK",
+    "text_len": 378
+   },
+   {
+    "url": "https://www.hotdogshop.net/icon/21542930/glyph/wine-list.svg#nc_icon",
+    "status": "OK",
+    "text_len": 448
+   }
+  ],
+  "tokens": [],
+  "body_chars": 801396
+ },
+ "45": {
+  "name": "AL'S SPORTS BAR",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://alsbar.com",
+    "status": "OK",
+    "text_len": 799926
+   },
+   {
+    "url": "https://alsbar.com/",
+    "status": "OK",
+    "text_len": 799926
+   },
+   {
+    "url": "https://alsbar.com/?p=61474",
+    "status": "OK",
+    "text_len": 799322
+   },
+   {
+    "url": "https://alsbar.com/calendar/",
+    "status": "OK",
+    "text_len": 799986
+   },
+   {
+    "url": "https://alsbar.com/contact/",
+    "status": "OK",
+    "text_len": 799322
+   },
+   {
+    "url": "https://alsbar.com/contact/highlight-18-v3_background_image",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [],
+  "body_chars": 3998486
+ },
+ "47": {
+  "name": "IRISH PUB-KENNEALLY'S",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://www.irishpubkenneallys.com/#mobile-fullscreen-menu",
+    "status": "OK",
+    "text_len": 208509
+   },
+   {
+    "url": "https://www.irishpubkenneallys.com/drinks",
+    "status": "OK",
+    "text_len": 161384
+   },
+   {
+    "url": "https://www.irishpubkenneallys.com/drinks/",
+    "status": "OK",
+    "text_len": 161384
+   },
+   {
+    "url": "https://www.irishpubkenneallys.com/menu",
+    "status": "OK",
+    "text_len": 155174
+   },
+   {
+    "url": "https://www.irishpubkenneallys.com/menu/",
+    "status": "OK",
+    "text_len": 155174
+   }
+  ],
+  "tokens": [
+   "ginger beer",
+   "moscow mule",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 841629
+ },
+ "48": {
+  "name": "13 CELSIUS",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://13celsius.com/menu/",
+    "status": "OK",
+    "text_len": 28099
+   }
+  ],
+  "tokens": [],
+  "body_chars": 28099
+ },
+ "50": {
+  "name": "DAMIAN'S ICE HOUSE",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.westalabamaicehouse.net/barinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14435
+   },
+   {
+    "url": "https://www.westalabamaicehouse.net/barwithfoodtruckinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14483
+   },
+   {
+    "url": "https://www.westalabamaicehouse.net/barwithpingpongtableinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14469
+   },
+   {
+    "url": "https://www.westalabamaicehouse.net/barwithpooltableinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14391
+   },
+   {
+    "url": "https://www.westalabamaicehouse.net/craftbeersinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14412
+   },
+   {
+    "url": "https://www.westalabamaicehouse.net/dogfriendlybarinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14471
+   }
+  ],
+  "tokens": [],
+  "body_chars": 86666
+ },
+ "51": {
+  "name": "BISTRO PROVENCE",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.bistromistralhouston.com/menus",
+    "status": "OK",
+    "text_len": 70434
+   },
+   {
+    "url": "https://www.bistromistralhouston.com/menus/bellaire",
+    "status": "OK",
+    "text_len": 225544
+   },
+   {
+    "url": "https://www.bistromistralhouston.com/menus/lunch-special",
+    "status": "OK",
+    "text_len": 64337
+   },
+   {
+    "url": "https://www.bistromistralhouston.com/menus/memorial",
+    "status": "OK",
+    "text_len": 223232
+   },
+   {
+    "url": "https://www.bistromistralhouston.com/wine",
+    "status": "OK",
+    "text_len": 244184
+   },
+   {
+    "url": "https://bistromistralhouston.com/menus",
+    "status": "OK",
+    "text_len": 70434
+   }
+  ],
+  "tokens": [],
+  "body_chars": 898170
+ },
+ "52": {
+  "name": "BREWINGZ",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://brewingz.com/menu/#BarBites",
+    "status": "OK",
+    "text_len": 332907
+   },
+   {
+    "url": "https://brewingz.com/menu/#BeveragesMenu",
+    "status": "OK",
+    "text_len": 332907
+   },
+   {
+    "url": "https://brewingz.com/menu/#BurgersMenu",
+    "status": "OK",
+    "text_len": 332907
+   },
+   {
+    "url": "https://brewingz.com/menu/#KidsMenu",
+    "status": "OK",
+    "text_len": 332907
+   },
+   {
+    "url": "https://brewingz.com/menu/#sandwichesMenu",
+    "status": "OK",
+    "text_len": 332907
+   },
+   {
+    "url": "https://brewingz.com/kids-menu/",
+    "status": "OK",
+    "text_len": 251261
+   }
+  ],
+  "tokens": [],
+  "body_chars": 1915801
+ },
+ "58": {
+  "name": "ELLIOTT'S OYSTER HOUSE",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://elliottsoysterhouse.com/waterfront-beverage/",
+    "status": "OK",
+    "text_len": 36333
+   },
+   {
+    "url": "https://elliottsoysterhouse.com/waterfront-wine/",
+    "status": "OK",
+    "text_len": 36165
+   }
+  ],
+  "tokens": [
+   "vodka"
+  ],
+  "body_chars": 72499
+ },
+ "59": {
+  "name": "BAD ALBERTS TAP AND GRILL",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://badalberts.com/seattle-ballard-bad-albert-s-tap-and-grill-drink-menu",
+    "status": "OK",
+    "text_len": 91268
+   },
+   {
+    "url": "https://badalberts.com/seattle-ballard-bad-albert-s-tap-and-grill-food-menu",
+    "status": "OK",
+    "text_len": 104557
+   },
+   {
+    "url": "https://tmt.spotapps.co/ordering-menu/?spot_id=",
+    "status": "ERROR",
+    "text_len": 0
+   },
+   {
+    "url": "https://tmt.spotapps.co/private-parties?spot_id=78480&callback_url=http://badalberts.com/seattle-ballard-bad-albert-s-tap-and-grill-food-menu",
+    "status": "OK",
+    "text_len": 181796
+   },
+   {
+    "url": "https://tmt.spotapps.co/private-parties?spot_id=78480&callback_url=http://badalberts.com/seattle-ballard-bad-albert-s-tap-and-grill-food-menu#",
+    "status": "OK",
+    "text_len": 181796
+   }
+  ],
+  "tokens": [
+   "ginger beer",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 559420
+ },
+ "60": {
+  "name": "ENDOLYNE JOE'S",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://img1.wsimg.com/blobby/go/a66cfdd2-345a-4001-99fe-7b0f2963face/Barcelona%202026.pdf",
+    "status": "OK",
+    "text_len": 18269
+   },
+   {
+    "url": "https://img1.wsimg.com/blobby/go/a66cfdd2-345a-4001-99fe-7b0f2963face/HH%20Barcelona%207.29.pdf",
+    "status": "OK",
+    "text_len": 295
+   },
+   {
+    "url": "https://img1.wsimg.com/blobby/go/a66cfdd2-345a-4001-99fe-7b0f2963face/Kids%20Menu%20Veracruz%20Web.pdf",
+    "status": "OK",
+    "text_len": 1409
+   },
+   {
+    "url": "https://endolynejoes.com/menu",
+    "status": "OK",
+    "text_len": 77107
+   }
+  ],
+  "tokens": [
+   "amaro",
+   "old fashioned",
+   "paloma",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 97083
+ },
+ "63": {
+  "name": "BLUWATER LESCHI",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://bluwaterbistro.com/menus/",
+    "status": "OK",
+    "text_len": 118369
+   }
+  ],
+  "tokens": [],
+  "body_chars": 118369
+ },
+ "64": {
+  "name": "CANLIS RESTAURANT",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://canlis.com/menu/",
+    "status": "OK",
+    "text_len": 24687
+   },
+   {
+    "url": "https://canlis.com/wine/",
+    "status": "OK",
+    "text_len": 22820
+   }
+  ],
+  "tokens": [],
+  "body_chars": 47508
+ },
+ "68": {
+  "name": "AGNES RESTAURANT & CHEESERY",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.agnesla.com/happyhourmenu",
+    "status": "ERROR",
+    "text_len": 0
+   },
+   {
+    "url": "https://www.agnesla.com/lunch-menu",
+    "status": "OK",
+    "text_len": 163693
+   },
+   {
+    "url": "https://www.agnesla.com/menu",
+    "status": "OK",
+    "text_len": 221416
+   },
+   {
+    "url": "https://www.agnesla.com/brunch-menu",
+    "status": "OK",
+    "text_len": 166073
+   },
+   {
+    "url": "https://www.agnesla.com/dinner-menu",
+    "status": "OK",
+    "text_len": 165225
+   },
+   {
+    "url": "https://www.agnesla.com/midday-menu",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [],
+  "body_chars": 716410
+ },
+ "70": {
+  "name": "APPLEBEES NEIGHBORHOOD BAR & GRILL",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.applebees.com/en/menu",
+    "status": "OK",
+    "text_len": 296240
+   }
+  ],
+  "tokens": [],
+  "body_chars": 296240
+ },
+ "73": {
+  "name": "BIG SHOTZ BAR & GRILL",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://bsbg.rocks/drinks",
+    "status": "OK",
+    "text_len": 167735
+   },
+   {
+    "url": "https://bsbg.rocks/menus",
+    "status": "OK",
+    "text_len": 86042
+   },
+   {
+    "url": "https://www.yelp.com/biz/big-shotz-bar-and-grill-lancaster",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [
+   "cooler",
+   "margarita",
+   "martini",
+   "paloma",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 253778
+ },
+ "75": {
+  "name": "ALIBI ROOM THE",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://www.alibiroomla.com/los-angeles-alibi-room-drink-menu",
+    "status": "OK",
+    "text_len": 137396
+   },
+   {
+    "url": "https://www.alibiroomla.com/los-angeles-alibi-room-food-menu",
+    "status": "OK",
+    "text_len": 67383
+   },
+   {
+    "url": "https://alibiroomla.com/los-angeles-alibi-room-food-menu",
+    "status": "OK",
+    "text_len": 67383
+   },
+   {
+    "url": "https://tmt.spotapps.co/ordering-menu/?spot_id=",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [
+   "amaro",
+   "espresso martini",
+   "ginger beer",
+   "margarita",
+   "martini",
+   "mezcal",
+   "negroni",
+   "old fashioned",
+   "paloma",
+   "port",
+   "tequila",
+   "tonic",
+   "vodka"
+  ],
+  "body_chars": 272164
+ },
+ "78": {
+  "name": "BRIG THE",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://www.thebrig.com/venice-venice-the-brig-drink-menu",
+    "status": "OK",
+    "text_len": 113991
+   },
+   {
+    "url": "https://www.thebrig.com/venice-venice-the-brig-food-menu",
+    "status": "OK",
+    "text_len": 56768
+   },
+   {
+    "url": "https://thebrig.com/venice-venice-the-brig-food-menu",
+    "status": "OK",
+    "text_len": 56768
+   },
+   {
+    "url": "https://tmt.spotapps.co/ordering-menu/?spot_id=",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [
+   "amaro",
+   "margarita",
+   "mezcal",
+   "mojito",
+   "negroni",
+   "old fashioned",
+   "paloma",
+   "port",
+   "tequila",
+   "tonic",
+   "vodka"
+  ],
+  "body_chars": 227529
+ },
+ "79": {
+  "name": "HARVELLES",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://santamonica.harvelles.com/pages/food#menu-mobile",
+    "status": "OK",
+    "text_len": 9554
+   },
+   {
+    "url": "https://santamonica.harvelles.com/pages/drink-menu",
+    "status": "OK",
+    "text_len": 10906
+   }
+  ],
+  "tokens": [
+   "ginger beer",
+   "manhattan",
+   "margarita",
+   "martini",
+   "mezcal",
+   "moscow mule",
+   "old fashioned",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 20461
+ },
+ "80": {
+  "name": "KEEGANS PUB",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://img1.wsimg.com/blobby/go/ba4a61c3-4d14-4319-9a6a-4bd4e2378174/Menu%20-%202026-02-08%20V3-d40cf97.pdf",
+    "status": "OK",
+    "text_len": 10436
+   },
+   {
+    "url": "https://img1.wsimg.com/blobby/go/ba4a61c3-4d14-4319-9a6a-4bd4e2378174/Pages%20from%20Menu%20-%202026-02-08%20V3-e90d55a.pdf",
+    "status": "OK",
+    "text_len": 1
+   },
+   {
+    "url": "https://keeganssportsloungeandgrill.com/menu-1",
+    "status": "OK",
+    "text_len": 81232
+   }
+  ],
+  "tokens": [],
+  "body_chars": 91671
+ },
+ "84": {
+  "name": "6740 THE",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.the6740.com/#drinks-section",
+    "status": "OK",
+    "text_len": 154215
+   }
+  ],
+  "tokens": [],
+  "body_chars": 154215
+ },
+ "88": {
+  "name": "ADVENTURE TIME",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.adventuretimebar.com/mobile-menu",
+    "status": "OK",
+    "text_len": 169701
+   },
+   {
+    "url": "https://www.tiktok.com/@adventuretimebar",
+    "status": "OK",
+    "text_len": 377615
+   }
+  ],
+  "tokens": [],
+  "body_chars": 547317
+ },
+ "91": {
+  "name": "ATHMAR REST & LOUNGE",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://denverdivebar.com/",
+    "status": "OK",
+    "text_len": 46255
+   },
+   {
+    "url": "https://denverdivebar.com/contact-us/",
+    "status": "OK",
+    "text_len": 41449
+   },
+   {
+    "url": "https://denverdivebar.com/parties/",
+    "status": "OK",
+    "text_len": 35524
+   }
+  ],
+  "tokens": [],
+  "body_chars": 123230
+ },
+ "94": {
+  "name": "BANNOCK STREET GARAGE",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://bannockstreetgarage.com/denver-the-golden-triangle-bannock-street-garage-drink-menu",
+    "status": "OK",
+    "text_len": 70936
+   },
+   {
+    "url": "https://bannockstreetgarage.com/denver-the-golden-triangle-bannock-street-garage-food-menu",
+    "status": "OK",
+    "text_len": 69152
+   },
+   {
+    "url": "https://tmt.spotapps.co/job-listings?spot_id=161271&callback_url=http://bannockstreetgarage.com/denver-the-golden-triangle-bannock-street-garage-food-menu",
+    "status": "OK",
+    "text_len": 150028
+   },
+   {
+    "url": "https://tmt.spotapps.co/job-listings?spot_id=161271&callback_url=http://bannockstreetgarage.com/denver-the-golden-triangle-bannock-street-garage-food-menu#",
+    "status": "OK",
+    "text_len": 150028
+   },
+   {
+    "url": "https://tmt.spotapps.co/ordering-menu/?spot_id=",
+    "status": "ERROR",
+    "text_len": 0
+   }
+  ],
+  "tokens": [],
+  "body_chars": 440147
+ },
+ "97": {
+  "name": "BARCELONA WINE BAR",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://barcelona-wine-bar-restaurant.myshopify.com/",
+    "status": "OK",
+    "text_len": 248701
+   },
+   {
+    "url": "https://barcelonarsc.digitalgiftcardmanager.com/landingpage",
+    "status": "OK",
+    "text_len": 47685
+   },
+   {
+    "url": "https://barcelonawinebar.com/",
+    "status": "OK",
+    "text_len": 45431
+   },
+   {
+    "url": "https://barcelonawinebar.com/blove-employee-assistance-fund/",
+    "status": "OK",
+    "text_len": 42408
+   },
+   {
+    "url": "https://barcelonawinebar.com/careers/",
+    "status": "OK",
+    "text_len": 40915
+   }
+  ],
+  "tokens": [],
+  "body_chars": 425144
+ },
+ "103": {
+  "name": "ASH & AGAVE",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://www.ashagave.com/menus",
+    "status": "OK",
+    "text_len": 373810
+   },
+   {
+    "url": "https://www.blueislandoysterbar.com",
+    "status": "OK",
+    "text_len": 412120
+   }
+  ],
+  "tokens": [
+   "margarita"
+  ],
+  "body_chars": 785931
+ },
+ "105": {
+  "name": "CORRIDOR 44",
+  "action": "RECOVER",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "https://www.corridor44.com/drink-menu/",
+    "status": "OK",
+    "text_len": 292210
+   },
+   {
+    "url": "https://www.corridor44.com/menu/",
+    "status": "OK",
+    "text_len": 246354
+   }
+  ],
+  "tokens": [
+   "absinthe",
+   "amaro",
+   "cooler",
+   "espresso martini",
+   "manhattan",
+   "martini",
+   "negroni",
+   "old fashioned",
+   "port",
+   "sangria",
+   "spritz",
+   "tequila",
+   "vodka"
+  ],
+  "body_chars": 538565
+ },
+ "109": {
+  "name": "TASTE OF THAILAND",
+  "action": "RECOVER",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.tasteofthailand.net/menu/all-day-menu",
+    "status": "OK",
+    "text_len": 79321
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/daily-lunch-combo-friday",
+    "status": "OK",
+    "text_len": 23684
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/daily-lunch-combo-thursday",
+    "status": "OK",
+    "text_len": 23748
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/daily-lunch-combo-tuesday",
+    "status": "OK",
+    "text_len": 23734
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/daily-lunch-combo-wednesday",
+    "status": "OK",
+    "text_len": 23768
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/dinner",
+    "status": "OK",
+    "text_len": 304202
+   }
+  ],
+  "tokens": [],
+  "body_chars": 478462
+ }
+}

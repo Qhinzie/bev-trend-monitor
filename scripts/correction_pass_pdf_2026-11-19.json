@@ -1,0 +1,113 @@
+{
+ "5": {
+  "name": "Lonnie's",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "6": {
+  "name": "ADDL BAR IN POOL HALL",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "25": {
+  "name": "111TH STREET OTB",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "43": {
+  "name": "Hot Dog Shop",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "48": {
+  "name": "13 CELSIUS",
+  "status": "TOKENS",
+  "pages": [
+   {
+    "url": "http://13celsius.com/wordpress/wp-content/uploads/2026/06/Grandlist-6.12.26.pdf",
+    "status": "OK",
+    "text_len": 37255
+   },
+   {
+    "url": "http://13celsius.com/wordpress/wp-content/uploads/2026/09/Grandlist-9.18.26.pdf",
+    "status": "OK",
+    "text_len": 36815
+   },
+   {
+    "url": "http://13celsius.com/wordpress/wp-content/uploads/2026/11/Grandlist-11.13.26-1.pdf",
+    "status": "OK",
+    "text_len": 37372
+   }
+  ],
+  "tokens": [
+   "negroni",
+   "port",
+   "spritz"
+  ],
+  "body_chars": 111444
+ },
+ "51": {
+  "name": "BISTRO PROVENCE",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "52": {
+  "name": "BREWINGZ",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://brewingz.com/wp-content/uploads/2025/04/FREQUENTLY-ASKED-QUESTIONS.pdf",
+    "status": "OK",
+    "text_len": 4279
+   },
+   {
+    "url": "https://brewingz.com/wp-content/uploads/2025/04/brewingz-rewards-Ts-and-Cs-Updated-4.23.25.pdf",
+    "status": "OK",
+    "text_len": 30620
+   }
+  ],
+  "tokens": [],
+  "body_chars": 34900
+ },
+ "70": {
+  "name": "APPLEBEES NEIGHBORHOOD BAR & GRILL",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "80": {
+  "name": "KEEGANS PUB",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://img1.wsimg.com/blobby/go/ba4a61c3-4d14-4319-9a6a-4bd4e2378174/Menu%20-%202026-02-08%20V3-d40cf97.pdf",
+    "status": "OK",
+    "text_len": 10436
+   },
+   {
+    "url": "https://img1.wsimg.com/blobby/go/ba4a61c3-4d14-4319-9a6a-4bd4e2378174/Pages%20from%20Menu%20-%202026-02-08%20V3-e90d55a.pdf",
+    "status": "OK",
+    "text_len": 1
+   }
+  ],
+  "tokens": [],
+  "body_chars": 10438
+ },
+ "88": {
+  "name": "ADVENTURE TIME",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ },
+ "26": {
+  "name": "111TH STREET OTB",
+  "status": "NO_PDF_LINK",
+  "pages": [],
+  "tokens": []
+ }
+}

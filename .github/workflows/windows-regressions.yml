@@ -1,0 +1,36 @@
+name: Windows capture regressions
+on:
+  push:
+    branches: [fix/mvp-capture-integrity]
+    paths:
+      - '.github/workflows/windows-regressions.yml'
+      - 'app.py'
+      - 'monitor/**'
+      - 'scripts/synth/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.14']
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '${{ matrix.python }}'
+      - run: python -m pip install -r requirements.txt
+      - name: Offline capture regressions
+        run: python -m pytest -q scripts/synth/neg_integrity.py scripts/synth/neg_report_memory.py scripts/synth/neg_d13.py scripts/synth/neg_capture_integrity.py scripts/synth/test_submission_acceptance.py scripts/synth/test_capture_portability.py scripts/synth/test_capture_filesystem.py
+      - name: Radar noise
+        run: python scripts/synth/neg_radar_noise.py
+      - name: Engine scenarios
+        run: python scripts/synth/run.py
+      - name: Menu-path validation
+        run: python scripts/menu_path_validation.py

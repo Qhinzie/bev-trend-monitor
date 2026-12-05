@@ -1,0 +1,399 @@
+{
+  "generated": "2026-11-18",
+  "n_scenarios": 36,
+  "n_pass": 36,
+  "rows": [
+    {
+      "id": "M1",
+      "name": "de-novo emergence (zero prior)",
+      "expected": [
+        "emerging"
+      ],
+      "observed": [
+        "emerging"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M2",
+      "name": "emergence from quiet baseline",
+      "expected": [
+        "emerging"
+      ],
+      "observed": [
+        "emerging"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M2b",
+      "name": "sustained volume self-tightens the 3x floor",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M3",
+      "name": "suppression below floor",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M4",
+      "name": "B precondition gates menu-Emerging (saturated entity)",
+      "expected": [],
+      "observed": [],
+      "news_regime": true,
+      "news_regime_expected": true,
+      "pass": true
+    },
+    {
+      "id": "M5",
+      "name": "adopting with media corroboration",
+      "expected": [
+        "adopting"
+      ],
+      "observed": [
+        "adopting"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M6",
+      "name": "adopting with bluesky corroboration",
+      "expected": [
+        "adopting"
+      ],
+      "observed": [
+        "adopting"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M7",
+      "name": "one metro no channel -> no flag",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M8",
+      "name": "diffusing 2 metros + channel",
+      "expected": [
+        "diffusing"
+      ],
+      "observed": [
+        "diffusing"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M9",
+      "name": "diffusing 2 metros no channel",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M10",
+      "name": "saturating at 50% boundary",
+      "expected": [
+        "saturating"
+      ],
+      "observed": [
+        "saturating"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M11",
+      "name": "saturating at 44% (under)",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M12",
+      "name": "dormant entity re-emergence",
+      "expected": [
+        "emerging"
+      ],
+      "observed": [
+        "emerging"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M13",
+      "name": "novel entity adopting with channel",
+      "expected": [
+        "adopting"
+      ],
+      "observed": [
+        "adopting"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "M4b",
+      "name": "B precondition gates menu-Adopting (saturated entity)",
+      "expected": [],
+      "observed": [],
+      "news_regime": true,
+      "news_regime_expected": true,
+      "pass": true
+    },
+    {
+      "id": "G1",
+      "name": "true two-anchor emergence, adjacent months",
+      "expected": [
+        "emerging:media"
+      ],
+      "observed": [
+        "emerging:media"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "G2",
+      "name": "seasonal ramp (aperol-trap class)",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "G3",
+      "name": "mean-reversion (martini/tonic class), B open",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "G4",
+      "name": "mean-reversion, B closed (quiet series)",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "G5",
+      "name": "zero-prior anchor guard",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "G6",
+      "name": "non-adjacent qualifying months",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "G7",
+      "name": "B precondition closed (media)",
+      "expected": [],
+      "observed": [],
+      "news_regime": true,
+      "news_regime_expected": true,
+      "pass": true
+    },
+    {
+      "id": "G8",
+      "name": "B precondition open (media)",
+      "expected": [
+        "emerging:media"
+      ],
+      "observed": [
+        "emerging:media"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "B1",
+      "name": "vol7 delta fires",
+      "expected": [
+        "emerging:bsky"
+      ],
+      "observed": [
+        "emerging:bsky"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "B2",
+      "name": "vol7 at 1.49x",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "B3",
+      "name": "vol7 zero-prior guard",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "B4",
+      "name": "vol30 delta fires (vol7 flat)",
+      "expected": [
+        "emerging:bsky"
+      ],
+      "observed": [
+        "emerging:bsky"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "B5",
+      "name": "vol30 flat",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "B6",
+      "name": "B precondition closed (bluesky)",
+      "expected": [],
+      "observed": [],
+      "news_regime": true,
+      "news_regime_expected": true,
+      "pass": true
+    },
+    {
+      "id": "B7",
+      "name": "cold start single bucket",
+      "expected": [],
+      "observed": [],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "C1",
+      "name": "media spike, zero menu presence",
+      "expected": [
+        "emerging:media"
+      ],
+      "observed": [
+        "emerging:media"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "C2",
+      "name": "menu + media corroboration -> adopting",
+      "expected": [
+        "adopting"
+      ],
+      "observed": [
+        "adopting"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "C3",
+      "name": "menu + bluesky corroboration -> adopting",
+      "expected": [
+        "adopting"
+      ],
+      "observed": [
+        "adopting"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "C4",
+      "name": "two metros + one channel -> diffusing",
+      "expected": [
+        "diffusing"
+      ],
+      "observed": [
+        "diffusing"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    },
+    {
+      "id": "C5",
+      "name": "saturated + media spike -> never flagged",
+      "expected": [],
+      "observed": [],
+      "news_regime": true,
+      "news_regime_expected": true,
+      "pass": true
+    },
+    {
+      "id": "C6",
+      "name": "all three channels corroborate",
+      "expected": [
+        "adopting"
+      ],
+      "observed": [
+        "adopting"
+      ],
+      "news_regime": false,
+      "news_regime_expected": false,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+ "27": {
+  "name": "19TH HOLE",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://19thholemokena.com/menu/",
+    "status": "OK",
+    "text_len": 212546
+   }
+  ],
+  "tokens": [],
+  "body_chars": 212546
+ },
+ "34": {
+  "name": "3702 N. Halsted Corp.",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://cellblockchi.com/#mobile-menu",
+    "status": "OK",
+    "text_len": 42127
+   }
+  ],
+  "tokens": [],
+  "body_chars": 42127
+ },
+ "45": {
+  "name": "AL'S SPORTS BAR",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://alsbar.com/contact/",
+    "status": "OK",
+    "text_len": 799322
+   }
+  ],
+  "tokens": [],
+  "body_chars": 799322
+ },
+ "50": {
+  "name": "DAMIAN'S ICE HOUSE",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.westalabamaicehouse.net/barinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14435
+   },
+   {
+    "url": "https://www.westalabamaicehouse.net/craftbeersinhoustontx77098.htm",
+    "status": "OK",
+    "text_len": 14412
+   }
+  ],
+  "tokens": [],
+  "body_chars": 28848
+ },
+ "63": {
+  "name": "BLUWATER LESCHI",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://bluwaterbistro.com/menus/",
+    "status": "OK",
+    "text_len": 118369
+   }
+  ],
+  "tokens": [],
+  "body_chars": 118369
+ },
+ "64": {
+  "name": "CANLIS RESTAURANT",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://canlis.com/menu/",
+    "status": "OK",
+    "text_len": 24687
+   },
+   {
+    "url": "https://canlis.com/wine/",
+    "status": "OK",
+    "text_len": 22820
+   }
+  ],
+  "tokens": [],
+  "body_chars": 47508
+ },
+ "68": {
+  "name": "AGNES RESTAURANT & CHEESERY",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.agnesla.com/menu",
+    "status": "OK",
+    "text_len": 221416
+   },
+   {
+    "url": "https://www.agnesla.com/midday-menu",
+    "status": "ERROR"
+   },
+   {
+    "url": "https://www.agnesla.com/lunch-menu",
+    "status": "OK",
+    "text_len": 163693
+   },
+   {
+    "url": "https://www.agnesla.com/brunch-menu",
+    "status": "OK",
+    "text_len": 166073
+   }
+  ],
+  "tokens": [],
+  "body_chars": 551184
+ },
+ "84": {
+  "name": "6740 THE",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.the6740.com/#drinks-section",
+    "status": "OK",
+    "text_len": 154215
+   }
+  ],
+  "tokens": [],
+  "body_chars": 154215
+ },
+ "97": {
+  "name": "BARCELONA WINE BAR",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://barcelonawinebar.com/",
+    "status": "OK",
+    "text_len": 45431
+   },
+   {
+    "url": "https://barcelonawinebar.com/xmlrpc.php",
+    "status": "ERROR"
+   },
+   {
+    "url": "https://barcelonawinebar.com/reservations/",
+    "status": "OK",
+    "text_len": 55972
+   },
+   {
+    "url": "https://barcelonawinebar.com/locations/",
+    "status": "OK",
+    "text_len": 76430
+   },
+   {
+    "url": "https://barcelonawinebar.com/careers/",
+    "status": "OK",
+    "text_len": 40915
+   },
+   {
+    "url": "https://barcelonawinebar.com/shop/",
+    "status": "OK",
+    "text_len": 248701
+   }
+  ],
+  "tokens": [],
+  "body_chars": 467453
+ },
+ "109": {
+  "name": "TASTE OF THAILAND",
+  "status": "NO_TOKENS",
+  "pages": [
+   {
+    "url": "https://www.tasteofthailand.net/menus",
+    "status": "OK",
+    "text_len": 29002
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/all-day-menu",
+    "status": "OK",
+    "text_len": 79321
+   },
+   {
+    "url": "https://www.tasteofthailand.net/menu/special-menu",
+    "status": "OK",
+    "text_len": 79121
+   }
+  ],
+  "tokens": [],
+  "body_chars": 187446
+ }
+}
