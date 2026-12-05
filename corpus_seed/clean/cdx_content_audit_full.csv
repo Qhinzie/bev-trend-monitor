@@ -1,0 +1,111 @@
+metro,name,stratum,host,coverage,score,class,captures,note
+NYC,(ADD BAR -BACK AREA),bar/cocktail-forward,instagram.com,good,,social,,login/embed — content-blind
+NYC,(ADD BAR -SIDE AREA),bar/cocktail-forward,instagram.com,good,,social,,login/embed — content-blind
+NYC,(Northwest - Additional Bar),bar/cocktail-forward,nbetween.bar,partial,,content_blind,content_blind,content_blind
+NYC,The William Vale; Leuca; Little Fino; Turf Club; Vale Park; Vale Pool; Westlight,bar/cocktail-forward,thewilliamvale.com,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu
+NYC,HARD ROCK STADIUM TENANT INC,bar/cocktail-forward,,nosite,,no_capture_in_window,,no 2024-25 captures
+NYC,Lonnie's,bar/cocktail-forward,lonniesnyc.com,partial,,no_capture_in_window,,no 2024-25 captures
+NYC,ADDL BAR IN POOL HALL,bar/cocktail-forward,matchupspoolhall.com,good,,no_menu,no_menu,no_menu
+NYC,GRAND SLAM FAMILY CLUB CORPORATION,bar/cocktail-forward,grandslamcoonrapids.com,good,,no_menu,no_menu|no_menu,no_menu|no_menu
+NYC,161 BAR & GRILL,restaurant-with-full-bar,161bargrill.com,thin,,no_capture_in_window,,no 2024-25 captures
+NYC,Applebee's Neighborhood Grill & Bar,restaurant-with-full-bar,applebees.com,good,,image,image|image|image,image|image|image
+NYC,ADRIENNE'S,restaurant-with-full-bar,adriennes-nyc.com,partial,,no_capture_in_window,,no 2024-25 captures
+NYC,PADDY'S ON THE BAY,restaurant-with-full-bar,paddysonthebay.com,good,,no_capture_in_window,,no 2024-25 captures
+NYC,ALBA PIZZA,restaurant-with-full-bar,order.alba.pizza,good,,no_capture_in_window,,no 2024-25 captures
+NYC,AQUA,restaurant-with-full-bar,aquaspasinc.com,good,,usable,no_menu|menu_html|content_blind,no_menu|menu_html|content_blind
+NYC,PASQUALES RIGOLETTO,restaurant-with-full-bar,pasqualesrigoletto.com,good,,image,image,image
+NYC,PICO,restaurant-with-full-bar,picorbny.com,good,,content_blind,content_blind,content_blind
+NYC,PLAYOFFS SPORTS LOUNGE,restaurant-with-full-bar,playoffsnyc.com,partial,,usable,menu_html|content_blind,menu_html|content_blind
+NYC,Voco Astoria,upscale/lounge/hotel,,nosite,,no_capture_in_window,,no 2024-25 captures
+NYC,ARCHER SPORTS BAR,neighborhood/tavern,instagram.com,good,,social,,login/embed — content-blind
+NYC,BAY HOUSE LTD,neighborhood/tavern,bayhousebreezypoint.com,good,,no_menu,no_menu,no_menu
+NYC,BKNY THAI CORPORATION,neighborhood/tavern,bknythai.com,good,,image,image,image
+NYC,BOOGIE DOWN GRIND CAFE,neighborhood/tavern,boogiedowngrind.com,good,,no_menu,no_menu|no_menu|content_blind,no_menu|no_menu|content_blind
+Chicago,10 PIN  BOWLING LOUNGE,bar/cocktail-forward,10pinchicago.com,good,,no_capture_in_window,,no 2024-25 captures
+Chicago,101 Club,bar/cocktail-forward,labellachicago.com,good,,no_menu,no_menu,no_menu
+Chicago,1637 West North Bar and Lounge,bar/cocktail-forward,lowhorsebar.com,partial,,usable,no_menu|menu_html,no_menu|menu_html
+Chicago,1056 LOUNGE,bar/cocktail-forward,martinichicago.com,thin,,no_capture_in_window,,no 2024-25 captures
+Chicago,111TH STREET OTB,bar/cocktail-forward,otbbk.com,good,,no_menu,no_menu,no_menu
+Chicago,19TH HOLE,bar/cocktail-forward,19thholemokena.com,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu
+Chicago,1340 BEER WINE SPIRITS,bar/cocktail-forward,wilburstotalbeverage.com,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu
+Chicago,1492 TAPAS,bar/cocktail-forward,cafevino.com,good,,no_menu,no_menu|no_menu,no_menu|no_menu
+Chicago,"1140 W. Madison, LLC dba Mad Social",restaurant-with-full-bar,bocaditoschicago.com,good,,no_menu,no_menu|content_blind|no_menu,no_menu|content_blind|no_menu
+Chicago,"1447 W. TAYLOR, INC. dba Vintage Lounge",restaurant-with-full-bar,vintageontaylor.com,good,,fetch_error,fetch_error|fetch_error,fetch_error|fetch_error
+Chicago,3207 N. SHEFFIELD AVE. LLC dba Figo Wine Bar,restaurant-with-full-bar,figowinebar.com,good,,fetch_error,fetch_error,fetch_error
+Chicago,"3505 Clark, Inc.",restaurant-with-full-bar,qrco.de,good,,content_blind,content_blind|content_blind|content_blind,content_blind|content_blind|content_blind
+Chicago,3702 N. Halsted Corp.,restaurant-with-full-bar,cellblockchi.com,good,,content_blind,content_blind|content_blind|no_menu,content_blind|content_blind|no_menu
+Chicago,3733 N. Halsted Corp / dba The North End,restaurant-with-full-bar,northendchicago.com,good,,no_capture_in_window,,no 2024-25 captures
+Chicago,2624 NORTH LINCOLN CORP,restaurant-with-full-bar,pourdecisionschicago.com,good,,usable,menu_html|menu_html|menu_html,menu_html|menu_html|menu_html
+Chicago,3733 N. Halsted Corp.,restaurant-with-full-bar,northendchicago.com,good,,no_capture_in_window,,no 2024-25 captures
+Chicago,3733 N. Halsted Inc./The North End,restaurant-with-full-bar,northendchicago.com,good,,no_capture_in_window,,no 2024-25 captures
+Houston,AMF DIAMOND LANES,bar/cocktail-forward,amf.com,good,,usable,no_menu|menu_html|menu_html,no_menu|menu_html|menu_html
+Houston,HEARSAY,bar/cocktail-forward,hearsaygastrolounge.com,good,,usable,fetch_error|no_menu|menu_html,fetch_error|no_menu|menu_html
+Houston,HEIGHTS BIER GARTEN/WORCESTER'S ANNEX,bar/cocktail-forward,heightsbiergarten.com,partial,,no_menu,no_menu,no_menu
+Houston,HOUSTON WATCH COMPANY,bar/cocktail-forward,houstonwatchcompany.com,good,,no_capture_in_window,,no 2024-25 captures
+Houston,Hot Dog Shop,bar/cocktail-forward,hotdogshop.net,good,,usable,menu_html,menu_html
+Houston,ANVIL,bar/cocktail-forward,anvilhouston.com,good,,usable,menu_pdf|menu_pdf|no_menu,menu_pdf|menu_pdf|no_menu
+Houston,AL'S SPORTS BAR,bar/cocktail-forward,alsbar.com,good,,usable,menu_html,menu_html
+Houston,ALMA MEXICAN FAJITAS & RITAS,bar/cocktail-forward,static1.squarespace.com,good,,usable,menu_pdf|menu_pdf,menu_pdf|menu_pdf
+Houston,IRISH PUB-KENNEALLY'S,bar/cocktail-forward,irishpubkenneallys.com,good,,no_menu,no_menu|no_menu,no_menu|no_menu
+Houston,13 CELSIUS,restaurant-with-full-bar,13celsius.com,good,,no_menu,no_menu|no_menu,no_menu|no_menu
+Houston,DAIQUIRI  ISLAND,restaurant-with-full-bar,daiquiribus.com,good,,usable,menu_html|content_blind,menu_html|content_blind
+Houston,DAMIAN'S ICE HOUSE,restaurant-with-full-bar,westalabamaicehouse.net,good,,no_menu,no_menu,no_menu
+Houston,BISTRO PROVENCE,restaurant-with-full-bar,bistromistralhouston.com,good,,no_capture_in_window,,no 2024-25 captures
+Houston,BREWINGZ,restaurant-with-full-bar,brewingz.com,good,,usable,menu_html|content_blind|menu_html,menu_html|content_blind|menu_html
+Houston,BUCKHORN BAR,restaurant-with-full-bar,x.com,good,,social,,login/embed — content-blind
+Houston,GIACOMO'S CIBO E VINO,restaurant-with-full-bar,giacomosciboevino.com,good,,image,image|image|image,image|image|image
+Houston,IZAKAYA WA,restaurant-with-full-bar,izakayawa.com,good,,usable,menu_pdf,menu_pdf
+Houston,D & W LOUNGE & DRIVE IN,restaurant-with-full-bar,dw-lounge.profilesage.com,none,,no_capture_in_window,,no 2024-25 captures
+Seattle,EL MOOSE,bar/cocktail-forward,elmoose.com,good,,usable,menu_html,menu_html
+Seattle,ELLIOTT'S OYSTER HOUSE,bar/cocktail-forward,elliottsoysterhouse.com,good,,usable,menu_html|no_menu|no_menu,menu_html|no_menu|no_menu
+Seattle,BAD ALBERTS TAP AND GRILL,bar/cocktail-forward,badalberts.com,good,,no_menu,no_menu,no_menu
+Seattle,ENDOLYNE JOE'S,bar/cocktail-forward,endolynejoes.com,partial,,no_capture_in_window,,no 2024-25 captures
+Seattle,FUEL SPORT GRILL,bar/cocktail-forward,fuelseattle.com,good,,usable,menu_html|no_menu|no_menu,menu_html|no_menu|no_menu
+Seattle,"BLUE MOON, THE",bar/cocktail-forward,thebluemoonseattle.com,good,,usable,no_menu|no_menu|menu_html,no_menu|no_menu|menu_html
+Seattle,BLUWATER LESCHI,bar/cocktail-forward,bluwaterbistro.com,good,,no_menu,no_menu|no_menu|content_blind,no_menu|no_menu|content_blind
+Seattle,CANLIS RESTAURANT,bar/cocktail-forward,canlis.com,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu
+Seattle,KELLS RESTAURANT,bar/cocktail-forward,kellsseattle.com,good,,no_capture_in_window,,no 2024-25 captures
+LA,BERGIE'S BAR AND STEAKHOUSE,bar/cocktail-forward,bergies-bar-and-gril.com,partial,,no_menu,no_menu|no_menu,no_menu|no_menu
+LA,555 EAST,bar/cocktail-forward,kingsmenu.site,good,,usable,menu_pdf|no_menu|menu_pdf,menu_pdf|no_menu|menu_pdf
+LA,AGNES RESTAURANT & CHEESERY,bar/cocktail-forward,agnesla.com,good,,usable,no_menu|menu_html,no_menu|menu_html
+LA,ANTIGUA LATIN BISTRO,bar/cocktail-forward,antiguamilwaukee.com,good,,usable,menu_html|no_menu|no_menu,menu_html|no_menu|no_menu
+LA,APPLEBEES NEIGHBORHOOD BAR & GRILL,bar/cocktail-forward,applebees.com,good,,image,image|image|image,image|image|image
+LA,BACKROOM THE,bar/cocktail-forward,thedenverbooksociety.com,partial,,no_capture_in_window,,no 2024-25 captures
+LA,BAJA SHARKEEZ,bar/cocktail-forward,sharkeez.net,good,,no_capture_in_window,,no 2024-25 captures
+LA,BIG SHOTZ BAR & GRILL,bar/cocktail-forward,bsbg.rocks,good,,usable,menu_html,menu_html
+LA,BASIN 141,bar/cocktail-forward,basin141.com,good,,no_menu,no_menu|no_menu,no_menu|no_menu
+LA,ALIBI ROOM THE,restaurant-with-full-bar,alibiroomla.com,good,,usable,menu_html|no_menu,menu_html|no_menu
+LA,ERCOLES,restaurant-with-full-bar,ercoles1101.com,partial,,content_blind,content_blind,content_blind
+LA,GOLDDIGGERS BAR,restaurant-with-full-bar,royalstreetinn.com,good,,content_blind,content_blind|content_blind|no_menu,content_blind|content_blind|no_menu
+LA,BRIG THE,restaurant-with-full-bar,thebrig.com,good,,content_blind,content_blind|no_menu,content_blind|no_menu
+LA,HARVELLES,restaurant-with-full-bar,santamonica.harvelles.com,good,,usable,menu_html|no_menu,menu_html|no_menu
+LA,KEEGANS PUB,restaurant-with-full-bar,keeganssportsloungeandgrill.com,good,,content_blind,content_blind|no_menu,content_blind|no_menu
+LA,STAVE THE,restaurant-with-full-bar,thestavebar.com,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu
+LA,THE SAN FERNANDO,restaurant-with-full-bar,thesanfernando.com,good,,usable,content_blind|menu_html|no_menu,content_blind|menu_html|no_menu
+LA,DYNASTY CLUB,restaurant-with-full-bar,dynastyclub.com.hk,good,,usable,no_menu|menu_html|no_menu,no_menu|menu_html|no_menu
+LA,6740 THE,neighborhood/tavern,the6740.com,good,,content_blind,content_blind,content_blind
+LA,AJI PERUVIAN CUISINE,neighborhood/tavern,ajiperuviancuisine.com,partial,,content_blind,content_blind,content_blind
+LA,DISTRICT PUB,neighborhood/tavern,thedistrictpubandgrill.com,good,,usable,menu_pdf|menu_html,menu_pdf|menu_html
+LA,FRIENDS OF THE VINE,neighborhood/tavern,friendsofthevinewinebar.com,good,,no_menu,no_menu|content_blind,no_menu|content_blind
+Denver,ADVENTURE TIME,bar/cocktail-forward,adventuretimebar.com,partial,,no_menu,no_menu,no_menu
+Denver,AMERICAN ELM,bar/cocktail-forward,amelm.com,good,,usable,menu_html|menu_html,menu_html|menu_html
+Denver,APPALOOSA GRILL,bar/cocktail-forward,appaloosagrill.com,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu
+Denver,ATHMAR REST & LOUNGE,bar/cocktail-forward,denverdivebar.com,good,,no_menu,no_menu|content_blind,no_menu|content_blind
+Denver,AVANTI FOOD AND BEVERAGE,bar/cocktail-forward,avantifandb.com,good,,no_menu,no_menu|content_blind|no_menu,no_menu|content_blind|no_menu
+Denver,CON SAFOS & JAGUAR ROOM,bar/cocktail-forward,jaguarroomdenver.com,partial,60,content_blind,content_blind,content_blind
+Denver,BANNOCK STREET GARAGE,bar/cocktail-forward,bannockstreetgarage.com,error,,usable,menu_html|menu_html|no_menu,menu_html|menu_html|no_menu
+Denver,BAR CAR,bar/cocktail-forward,denverbarcar.com,good,,usable,no_menu|menu_html,no_menu|menu_html
+Denver,BEDLAM,bar/cocktail-forward,bedlampub.com,error,,content_blind,content_blind|no_menu|no_menu,content_blind|no_menu|no_menu
+Denver,BARCELONA WINE BAR,restaurant-with-full-bar,barcelonawinebar.com,good,,no_menu,no_menu|no_menu,no_menu|no_menu
+Denver,3 MARGARITAS FAMILY MEXICAN RESTAURANT,restaurant-with-full-bar,3margaritasdowntown.com,good,,usable,menu_html,menu_html
+Denver,7 LEGUAS MEXICAN GRILLE # 1,restaurant-with-full-bar,7leguasmexicangrille.com,good,,no_menu,no_menu,no_menu
+Denver,ACE,restaurant-with-full-bar,aceeatserve.com,good,,no_menu,no_menu|fetch_error|fetch_error,no_menu|fetch_error|fetch_error
+Denver,BROOKLYN'S AT THE PEPSI CENTER,restaurant-with-full-bar,brooklynsballarena.com,good,,content_blind,content_blind,content_blind
+Denver,ADOBO,restaurant-with-full-bar,marcuzboba.com,partial,,no_capture_in_window,,no 2024-25 captures
+Denver,ASH & AGAVE,restaurant-with-full-bar,ashagave.com,partial,,content_blind,content_blind,content_blind
+Denver,CAMPUS LOUNGE,restaurant-with-full-bar,campusdenver.com,partial,,usable,menu_html,menu_html
+Denver,CORRIDOR 44,restaurant-with-full-bar,corridor44.com,good,40,no_menu,no_menu|image|content_blind,no_menu|image|content_blind
+Denver,GUNNERS BAR & GRILL,neighborhood/tavern,theglennbarandgrill.com,good,,no_menu,no_menu|no_menu|image,no_menu|no_menu|image
+Denver,TAKI SUSHI,neighborhood/tavern,takisushi.com,good,10,usable,no_menu|image|menu_html,no_menu|image|menu_html
+Denver,POTAGER,neighborhood/tavern,potagerrestaurant.com,good,,image,image,image
+Denver,TASTE OF THAILAND,neighborhood/tavern,tasteofthailand.net,good,,no_menu,no_menu|no_menu|no_menu,no_menu|no_menu|no_menu

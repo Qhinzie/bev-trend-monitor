@@ -1,0 +1,23 @@
+name,stratum,menu_class,menu_url,source
+BERGIE'S BAR AND STEAKHOUSE,bar/cocktail-forward,html-menu,https://www.bergies-bar-and-gril.com/menu,swapped-in
+555 EAST,bar/cocktail-forward,pdf-menu,http://kingsmenu.site/menu/555%20East/555Wine.pdf,selected
+AGNES RESTAURANT & CHEESERY,bar/cocktail-forward,html-menu,https://www.agnesla.com/menu,selected
+ANTIGUA LATIN BISTRO,bar/cocktail-forward,html-menu,https://www.antiguamilwaukee.com/,selected
+APPLEBEES NEIGHBORHOOD BAR & GRILL,bar/cocktail-forward,html-menu,https://www.applebees.com/en/menu,selected
+BACKROOM THE,bar/cocktail-forward,html-menu,https://thedenverbooksociety.com/menu,selected
+BAJA SHARKEEZ,bar/cocktail-forward,html-menu,https://sharkeez.net/drinks/,selected
+BIG SHOTZ BAR & GRILL,bar/cocktail-forward,html-menu,https://bsbg.rocks/menus,swapped-in
+BASIN 141,bar/cocktail-forward,html-menu,https://www.basin141.com/montrose-menus/,selected
+ALIBI ROOM THE,restaurant-with-full-bar,html-menu,https://www.alibiroomla.com/los-angeles-alibi-room-food-menu,selected
+ERCOLES,restaurant-with-full-bar,html-menu,https://ercoles1101.com/menu,swapped-in
+GOLDDIGGERS BAR,restaurant-with-full-bar,html-menu,https://royalstreetinn.com/,swapped-in
+BRIG THE,restaurant-with-full-bar,html-menu,https://www.thebrig.com/venice-venice-the-brig-food-menu,selected
+HARVELLES,restaurant-with-full-bar,html-menu,https://santamonica.harvelles.com/pages/food,swapped-in
+KEEGANS PUB,restaurant-with-full-bar,html-menu,https://keeganssportsloungeandgrill.com/menu-1,swapped-in
+STAVE THE,restaurant-with-full-bar,html-menu,https://thestavebar.com/menu/,swapped-in
+THE SAN FERNANDO,restaurant-with-full-bar,html-menu,https://thesanfernando.com/#menu,swapped-in
+DYNASTY CLUB,restaurant-with-full-bar,html-menu,http://www.dynastyclub.com.hk/en/food-beverage,selected
+6740 THE,neighborhood/tavern,html-menu,https://www.the6740.com/#drinks-section,selected
+AJI PERUVIAN CUISINE,neighborhood/tavern,html-menu,https://www.ajiperuviancuisine.com/menus,selected
+DISTRICT PUB,neighborhood/tavern,html-menu,https://thedistrictpubandgrill.com/food-menu,selected
+FRIENDS OF THE VINE,neighborhood/tavern,html-menu,https://friendsofthevinewinebar.com/about-us/where-wine-and-friendship-flourish-6514376,selected

@@ -1,0 +1,32 @@
+{
+  "generated": "2026-11-18",
+  "captures_total": 805,
+  "broad_lexicon_terms": 38,
+  "broad_content_files": 605,
+  "broad_content_pct": 75.2,
+  "empty_files": 200,
+  "empty_size_distribution": {
+    "10-100KB": 48,
+    "<1KB stub": 86,
+    "1-10KB": 55,
+    "100KB+ shell": 11
+  },
+  "hugo_spritz_files": 0,
+  "hugo_hit_files": [],
+  "positive_controls": {
+    "beer": 96,
+    "cocktail": 31,
+    "martini": 11,
+    "vodka": 21,
+    "tequila": 43,
+    "old fashioned": 9,
+    "negroni": 3,
+    "espresso martini": 3,
+    "wine": 108,
+    "spritz": 2
+  },
+  "tracked_entities_scanned": 24,
+  "tracked_entity_present_files": 85,
+  "tracked_entity_present_pct": 10.6,
+  "correction_note": "The earlier \"122/805 = 15%\" figure used a 10-token drink-name list only; the broad lexicon (31 terms) is the content measure."
+}

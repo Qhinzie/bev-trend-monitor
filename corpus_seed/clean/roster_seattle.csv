@@ -1,0 +1,10 @@
+name,stratum,menu_class,menu_url,source
+EL MOOSE,bar/cocktail-forward,html-menu,https://elmoose.com/seattle-el-moose-food-menu,swapped-in
+ELLIOTT'S OYSTER HOUSE,bar/cocktail-forward,html-menu,https://elliottsoysterhouse.com/,swapped-in
+BAD ALBERTS TAP AND GRILL,bar/cocktail-forward,html-menu,https://badalberts.com/seattle-ballard-bad-albert-s-tap-and-grill-food-menu,selected
+ENDOLYNE JOE'S,bar/cocktail-forward,html-menu,https://endolynejoes.com/menu,swapped-in
+FUEL SPORT GRILL,bar/cocktail-forward,html-menu,https://www.fuelseattle.com/menu/,swapped-in
+"BLUE MOON, THE",bar/cocktail-forward,html-menu,https://www.thebluemoonseattle.com/menu,selected
+BLUWATER LESCHI,bar/cocktail-forward,html-menu,https://bluwaterbistro.com/menus/,selected
+CANLIS RESTAURANT,bar/cocktail-forward,html-menu,https://canlis.com/menu/,selected
+KELLS RESTAURANT,bar/cocktail-forward,html-menu,https://kellsseattle.com/pages/menu,swapped-in

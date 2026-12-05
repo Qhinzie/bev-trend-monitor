@@ -1,0 +1,121 @@
+{
+  "label": "SYNTHETIC \u2014 simulated week-1 demonstration (2026-11-18). NOT a real capture.",
+  "generated_by": "manual simulation for D60/D61 report testing; removed from live store (D62)",
+  "model": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+  "temperature": 0.4,
+  "evidence_rows": [
+    {
+      "id": 594,
+      "week": "week1",
+      "metro": "Austin",
+      "entity": "amaro",
+      "menu_incidence": 1,
+      "menu_total": 18,
+      "bluesky_count": 2,
+      "media_count": 0,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": 592,
+      "week": "week1",
+      "metro": "Chicago",
+      "entity": "amaro",
+      "menu_incidence": 3,
+      "menu_total": 18,
+      "bluesky_count": 6,
+      "media_count": 9,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": 593,
+      "week": "week1",
+      "metro": "Denver",
+      "entity": "amaro",
+      "menu_incidence": 2,
+      "menu_total": 22,
+      "bluesky_count": 1,
+      "media_count": 4,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": 591,
+      "week": "week1",
+      "metro": "NYC",
+      "entity": "amaro",
+      "menu_incidence": 4,
+      "menu_total": 18,
+      "bluesky_count": 12,
+      "media_count": 28,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": 597,
+      "week": "week1",
+      "metro": "Houston",
+      "entity": "highball",
+      "menu_incidence": 2,
+      "menu_total": 18,
+      "bluesky_count": 15,
+      "media_count": 1,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": 596,
+      "week": "week1",
+      "metro": "LA",
+      "entity": "highball",
+      "menu_incidence": 3,
+      "menu_total": 20,
+      "bluesky_count": 22,
+      "media_count": 0,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": 595,
+      "week": "week1",
+      "metro": "NYC",
+      "entity": "highball",
+      "menu_incidence": 5,
+      "menu_total": 18,
+      "bluesky_count": 48,
+      "media_count": 2,
+      "observed_at": "2026-11-25T00:00:00+00:00"
+    }
+  ],
+  "flags": [
+    {
+      "id": 15,
+      "week": "week1",
+      "entity": "amaro",
+      "flag": "emerging:media",
+      "lifecycle": "active",
+      "evidence": "[{\"emergence_month\": \"202507\", \"hits\": [[\"202507\", 64, 30, 39, 2.13, 1.64], [\"202508\", 42, 25, 26, 1.68, 1.62]], \"baseline_venues\": 3, \"channel\": \"media_cloud\", \"dominance\": \"attention-led\"}]",
+      "computed_at": "2026-11-25"
+    },
+    {
+      "id": 16,
+      "week": "week1",
+      "entity": "highball",
+      "flag": "emerging:bsky",
+      "lifecycle": "active",
+      "evidence": "[{\"hits\": [{\"axis\": \"vol30\", \"curr\": 200, \"prev\": 50, \"ratio\": 4.0}, {\"axis\": \"vol7\", \"curr\": 68, \"prev\": 27, \"ratio\": 2.5}], \"baseline_venues\": 3, \"channel\": \"bluesky\", \"dominance\": \"social-led\"}]",
+      "computed_at": "2026-11-25"
+    }
+  ],
+  "report": [
+    {
+      "id": 1,
+      "week": "week1",
+      "entity": "__batch__",
+      "prompt_hash": "a9ae629b8da79335",
+      "model": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+      "temperature": 0.4,
+      "max_tokens": 4000,
+      "text": "**amaro [emerging:media]**\nThis flag signals early-stage momentum where press coverage is accelerating faster than menu adoption. The media gate fired\u2014exact-phrase story count in a month is >= 1.5x the same month in EACH of the prior two years, above a per-regime floor, for two adjacent months; fires only when the entity was on FEWER than 5 menus at baseline\u2014while the drink sat on just three menus. Coverage is concentrated in NYC (28 stories) and Chicago (9), with social chatter lagging behind. Watch whether NYC bars add amaro to menus next week to convert this press buzz into pours.\n\n**highball [emerging:bsky]**\nThis flag indicates early-stage growth driven by social conversation rather than menu presence. The Bluesky delta gate fired\u2014social volume rose >=1.5x against the previous non-overlapping 7-day or 30-day bucket, from a non-zero base; same B precondition\u2014showing a 4.0x jump in monthly volume and 2.5x in weekly volume, while the drink remained on only three menus. Conversation is heaviest in NYC (48 mentions), followed by LA (22) and Houston (15), with almost no media coverage. Monitor whether the social spike in NYC pushes highball onto more menus next week.\n\n**Week Takeaway**\nBoth items show early-stage signals outpacing menu placement: amaro is building press traction while highball is surging on social. This pattern suggests these drinks are likely candidates for menu expansion in the near term as external interest begins to drive pour decisions.",
+      "status": "ok",
+      "created_at": "2026-11-20T03:18:53.076087+00:00"
+    }
+  ],
+  "report_note": "REFRESHED 2026-11-18 with the D63 bar-manager prompt (gate glossary, no comparison bloat, plain voice). Original D61-era report superseded; inputs unchanged. Generated on a scratch store; live store untouched.",
+  "report_refreshed_at": "2026-11-20T03:18:53.079029+00:00"
+}

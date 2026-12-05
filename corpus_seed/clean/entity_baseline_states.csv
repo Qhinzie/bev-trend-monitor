@@ -1,0 +1,25 @@
+entity_id,entity,venues,baseline_freq,initial_state,changed
+1,espresso martini,8,0.0734,established,False
+2,amaro,3,0.0275,established,True
+3,fat-wash,0,0.0,dormant,False
+4,spritz,11,0.1009,established,True
+5,old fashioned,14,0.1284,established,False
+6,negroni,6,0.055,established,False
+7,mezcal,9,0.0826,established,False
+8,tonic,5,0.0459,established,False
+9,highball,3,0.0275,established,False
+10,manhattan,7,0.0642,established,False
+11,vodka,24,0.2202,established,False
+12,margarita,15,0.1376,established,False
+13,martini,16,0.1468,established,True
+14,white sangria,1,0.0092,established,False
+15,ginger beer,15,0.1376,established,True
+16,moscow mule,8,0.0734,established,True
+17,sangria,10,0.0917,established,True
+18,paloma,7,0.0642,established,True
+19,cooler,2,0.0183,established,True
+20,mojito,4,0.0367,established,True
+21,tequila,20,0.1835,established,True
+22,maple bourbon,3,0.0275,established,True
+23,port,13,0.1193,established,True
+24,absinthe,4,0.0367,established,True

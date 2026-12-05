@@ -1,0 +1,19 @@
+metro,name,stratum,role,host,coverage,class,captures_checked,classes,note
+NYC,(ADD BAR -BACK AREA),bar/cocktail-forward,roster,instagram.com,good,social,,,menu lives behind login/embed — content-blind by construction
+NYC,(ADD BAR -SIDE AREA),bar/cocktail-forward,roster,instagram.com,good,social,,,menu lives behind login/embed — content-blind by construction
+NYC,The William Vale; Leuca; Little Fino; Turf Club; Vale Park; Vale Pool; Westlight,bar/cocktail-forward,roster,thewilliamvale.com,good,no_menu,3,no_menu|no_menu|no_menu,20240413=no_menu; 20240702=no_menu; 20251213=no_menu
+Chicago,10 PIN  BOWLING LOUNGE,bar/cocktail-forward,roster,10pinchicago.com,good,no_capture_in_window,,,0 captures in 2024-25
+Chicago,101 Club,bar/cocktail-forward,roster,labellachicago.com,good,no_menu,1,no_menu,20250313=no_menu
+Chicago,111TH STREET OTB,bar/cocktail-forward,roster,otbbk.com,good,no_menu,1,no_menu,20240117=no_menu
+Houston,AMF DIAMOND LANES,bar/cocktail-forward,roster,amf.com,good,usable,3,no_menu|menu_html|menu_html,20240120=no_menu; 20241107=menu_html; 20250105=menu_html
+Houston,HEARSAY,bar/cocktail-forward,roster,hearsaygastrolounge.com,good,usable,3,no_menu|menu_html|menu_html,20240425=no_menu; 20240924=menu_html; 20251230=menu_html
+Houston,Hot Dog Shop,bar/cocktail-forward,roster,hotdogshop.net,good,no_menu,1,no_menu,20250214=no_menu
+Seattle,EL MOOSE,bar/cocktail-forward,roster,elmoose.com,good,no_menu,1,no_menu,20250814=no_menu
+Seattle,ELLIOTT'S OYSTER HOUSE,bar/cocktail-forward,roster,elliottsoysterhouse.com,good,no_menu,3,no_menu|no_menu|no_menu,20240131=no_menu; 20240926=no_menu; 20250924=no_menu
+Seattle,BAD ALBERTS TAP AND GRILL,bar/cocktail-forward,roster,badalberts.com,good,no_menu,1,no_menu,20241015=no_menu
+LA,555 EAST,bar/cocktail-forward,roster,kingsmenu.site,good,usable,3,menu_pdf|menu_pdf|menu_pdf,20240529=menu_pdf; 20240714=menu_pdf; 20251209=menu_pdf
+LA,AGNES RESTAURANT & CHEESERY,bar/cocktail-forward,roster,agnesla.com,good,no_menu,2,no_menu|no_menu,20241210=no_menu; 20251201=no_menu
+LA,ANTIGUA LATIN BISTRO,bar/cocktail-forward,roster,antiguamilwaukee.com,good,usable,3,menu_html|no_menu|no_menu,20240229=menu_html; 20240814=no_menu; 20250813=no_menu
+Denver,AMERICAN ELM,bar/cocktail-forward,roster,amelm.com,good,usable,2,menu_html|menu_html,20241208=menu_html; 20250315=menu_html
+Denver,APPALOOSA GRILL,bar/cocktail-forward,roster,appaloosagrill.com,good,no_menu,3,no_menu|no_menu|no_menu,20240229=no_menu; 20240813=no_menu; 20250401=no_menu
+Denver,ATHMAR REST & LOUNGE,bar/cocktail-forward,roster,denverdivebar.com,good,no_menu,2,no_menu|no_menu,20240910=no_menu; 20250313=no_menu

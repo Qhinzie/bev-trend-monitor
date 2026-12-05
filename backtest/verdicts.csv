@@ -1,0 +1,4 @@
+trend,phase,emerging,adopting,diffusing,pass,note
+espresso martini,positive,,202404,,FAIL,FAIL E=∅ A=202404 D=∅
+hugo spritz,positive,,,,FAIL,FAIL E=∅ A=∅ D=∅
+aperol spritz,control,,,,PASS,PASS (control clean)

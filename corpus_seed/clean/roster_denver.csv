@@ -1,0 +1,23 @@
+name,stratum,menu_class,menu_url,source
+ADVENTURE TIME,bar/cocktail-forward,html-menu,https://www.adventuretimebar.com/mobile-menu,selected
+AMERICAN ELM,bar/cocktail-forward,html-menu,https://www.amelm.com/menu,selected
+APPALOOSA GRILL,bar/cocktail-forward,html-menu,https://appaloosagrill.com/menus/dine-in/,selected
+ATHMAR REST & LOUNGE,bar/cocktail-forward,html-menu,https://denverdivebar.com/,selected
+AVANTI FOOD AND BEVERAGE,bar/cocktail-forward,html-menu,https://www.avantifandb.com/denver-bar/,selected
+CON SAFOS & JAGUAR ROOM,bar/cocktail-forward,html-menu,https://www.jaguarroomdenver.com/menu,swapped-in
+BANNOCK STREET GARAGE,bar/cocktail-forward,html-menu,https://bannockstreetgarage.com/denver-the-golden-triangle-bannock-street-garage-food-menu,selected
+BAR CAR,bar/cocktail-forward,html-menu,https://denverbarcar.com/pages/drinks,selected
+BEDLAM,bar/cocktail-forward,html-menu,https://www.bedlampub.com/menu,selected
+BARCELONA WINE BAR,restaurant-with-full-bar,html-menu,https://barcelonawinebar.com/,swapped-in
+3 MARGARITAS FAMILY MEXICAN RESTAURANT,restaurant-with-full-bar,html-menu,https://3margaritasdowntown.com/denver-downtown-3-margaritas-downtown-food-menu,selected
+7 LEGUAS MEXICAN GRILLE # 1,restaurant-with-full-bar,html-menu,https://www.7leguasmexicangrille.com/menu.html,selected
+ACE,restaurant-with-full-bar,html-menu,https://www.aceeatserve.com/menu/,selected
+BROOKLYN'S AT THE PEPSI CENTER,restaurant-with-full-bar,html-menu,https://brooklynsballarena.com/brooklyns-menus,swapped-in
+ADOBO,restaurant-with-full-bar,html-menu,https://www.marcuzboba.com/our-menu/,selected
+ASH & AGAVE,restaurant-with-full-bar,html-menu,https://www.ashagave.com/menus,selected
+CAMPUS LOUNGE,restaurant-with-full-bar,html-menu,https://www.campusdenver.com/menu,swapped-in
+CORRIDOR 44,restaurant-with-full-bar,html-menu,https://www.corridor44.com/menu/,swapped-in
+GUNNERS BAR & GRILL,neighborhood/tavern,html-menu,https://www.theglennbarandgrill.com/menus/brunch/,selected
+TAKI SUSHI,neighborhood/tavern,html-menu,https://takisushi.com/menu,swapped-in
+POTAGER,neighborhood/tavern,html-menu,http://www.potagerrestaurant.com/Menu.html,selected
+TASTE OF THAILAND,neighborhood/tavern,html-menu,https://www.tasteofthailand.net/menus,swapped-in

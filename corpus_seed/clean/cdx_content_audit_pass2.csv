@@ -1,0 +1,21 @@
+metro,name,stratum,host,coverage,score,class,captures,note,class2,note2
+NYC,HARD ROCK STADIUM TENANT INC,bar/cocktail-forward,,nosite,,no_capture_in_window,,no 2024-25 captures,no_capture_in_window,no host / social
+NYC,Lonnie's,bar/cocktail-forward,lonniesnyc.com,partial,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+NYC,161 BAR & GRILL,restaurant-with-full-bar,161bargrill.com,thin,,no_capture_in_window,,no 2024-25 captures,no_menu,no_menu
+NYC,ADRIENNE'S,restaurant-with-full-bar,adriennes-nyc.com,partial,,no_capture_in_window,,no 2024-25 captures,no_menu,no_menu|no_menu
+NYC,PADDY'S ON THE BAY,restaurant-with-full-bar,paddysonthebay.com,good,,no_capture_in_window,,no 2024-25 captures,no_menu,no_menu|no_menu|content_blind
+NYC,ALBA PIZZA,restaurant-with-full-bar,order.alba.pizza,good,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+NYC,Voco Astoria,upscale/lounge/hotel,,nosite,,no_capture_in_window,,no 2024-25 captures,no_capture_in_window,no host / social
+Chicago,10 PIN  BOWLING LOUNGE,bar/cocktail-forward,10pinchicago.com,good,,no_capture_in_window,,no 2024-25 captures,usable,menu_html|content_blind
+Chicago,1056 LOUNGE,bar/cocktail-forward,martinichicago.com,thin,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+Chicago,3733 N. Halsted Corp / dba The North End,restaurant-with-full-bar,northendchicago.com,good,,no_capture_in_window,,no 2024-25 captures,content_blind,content_blind|no_menu|content_blind
+Chicago,3733 N. Halsted Corp.,restaurant-with-full-bar,northendchicago.com,good,,no_capture_in_window,,no 2024-25 captures,content_blind,content_blind|no_menu|content_blind
+Chicago,3733 N. Halsted Inc./The North End,restaurant-with-full-bar,northendchicago.com,good,,no_capture_in_window,,no 2024-25 captures,content_blind,content_blind|no_menu|content_blind
+Houston,HOUSTON WATCH COMPANY,bar/cocktail-forward,houstonwatchcompany.com,good,,no_capture_in_window,,no 2024-25 captures,no_menu,no_menu|no_menu
+Houston,BISTRO PROVENCE,restaurant-with-full-bar,bistromistralhouston.com,good,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+Houston,D & W LOUNGE & DRIVE IN,restaurant-with-full-bar,dw-lounge.profilesage.com,none,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+Seattle,ENDOLYNE JOE'S,bar/cocktail-forward,endolynejoes.com,partial,,no_capture_in_window,,no 2024-25 captures,content_blind,content_blind|no_menu|no_menu
+Seattle,KELLS RESTAURANT,bar/cocktail-forward,kellsseattle.com,good,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+LA,BACKROOM THE,bar/cocktail-forward,thedenverbooksociety.com,partial,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,
+LA,BAJA SHARKEEZ,bar/cocktail-forward,sharkeez.net,good,,no_capture_in_window,,no 2024-25 captures,content_blind,content_blind|no_menu|no_menu
+Denver,ADOBO,restaurant-with-full-bar,marcuzboba.com,partial,,no_capture_in_window,,no 2024-25 captures,confirmed_no_capture,

@@ -1,0 +1,23 @@
+name,stratum,menu_class,menu_url,source
+(ADD BAR -BACK AREA),bar/cocktail-forward,html-menu,https://www.instagram.com/accounts/login/?next=%2Ftipsy_bar_lounge_%3Figsh%3DdzkwenY5bDZpb3Q%253D%26utm_source%3Dqr&amp;source=desktop_nav,selected
+(ADD BAR -SIDE AREA),bar/cocktail-forward,html-menu,https://www.instagram.com/accounts/login/?next=%2Ftipsy_bar_lounge_%3Figsh%3DdzkwenY5bDZpb3Q%253D%26utm_source%3Dqr&amp;source=desktop_nav,selected
+(Northwest - Additional Bar),bar/cocktail-forward,html-menu,https://www.nbetween.bar/menu,selected
+The William Vale; Leuca; Little Fino; Turf Club; Vale Park; Vale Pool; Westlight,bar/cocktail-forward,html-menu,https://www.thewilliamvale.com/brooklyn-restaurants/,selected
+HARD ROCK STADIUM TENANT INC,bar/cocktail-forward,UNFILLED,,html-venue-no-replacement
+Lonnie's,bar/cocktail-forward,html-menu,https://www.lonniesnyc.com/menu,selected
+ADDL BAR IN POOL HALL,bar/cocktail-forward,html-menu,http://www.matchupspoolhall.com/menus.html,selected
+GRAND SLAM FAMILY CLUB CORPORATION,bar/cocktail-forward,html-menu,https://www.grandslamcoonrapids.com/menu,selected
+161 BAR & GRILL,restaurant-with-full-bar,html-menu,https://www.161bargrill.com/menu,selected
+Applebee's Neighborhood Grill & Bar,restaurant-with-full-bar,html-menu,https://www.applebees.com/en/menu,swapped-in
+ADRIENNE'S,restaurant-with-full-bar,html-menu,https://www.adriennes-nyc.com/allday,selected
+PADDY'S ON THE BAY,restaurant-with-full-bar,html-menu,https://paddysonthebay.com/#menu,swapped-in
+ALBA PIZZA,restaurant-with-full-bar,html-menu,https://order.alba.pizza/alba-delivery/menu,selected
+AQUA,restaurant-with-full-bar,html-menu,https://aquaspasinc.com/hot-tubs/getaway/bar-harbor-le/,selected
+PASQUALES RIGOLETTO,restaurant-with-full-bar,html-menu,http://www.pasqualesrigoletto.com/winelist.html,swapped-in
+PICO,restaurant-with-full-bar,pdf-menu,https://www.picorbny.com/menus/events.pdf,swapped-in
+PLAYOFFS SPORTS LOUNGE,restaurant-with-full-bar,html-menu,https://www.playoffsnyc.com/#menus,swapped-in
+Voco Astoria,upscale/lounge/hotel,UNFILLED,,blocked-or-error-no-replacement
+ARCHER SPORTS BAR,neighborhood/tavern,html-menu,https://www.instagram.com/accounts/login/?next=%2Farchersbar&amp;source=desktop_nav,selected
+BAY HOUSE LTD,neighborhood/tavern,html-menu,https://www.bayhousebreezypoint.com/menu,selected
+BKNY THAI CORPORATION,neighborhood/tavern,html-menu,https://bknythai.com/menu/,selected
+BOOGIE DOWN GRIND CAFE,neighborhood/tavern,html-menu,https://boogiedowngrind.com/menu,selected
