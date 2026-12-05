@@ -1,0 +1,9 @@
+# Tool runtime dependencies (Python 3.11+)
+fastapi
+uvicorn
+mediacloud>=3.0
+pypdf>=7.0            # D64: embedded-PDF menu extraction (read_body — 4 venues' snapshots are PDFs)
+
+# Development / test dependencies
+pytest
+httpx                 # FastAPI TestClient used by capture-integrity tests

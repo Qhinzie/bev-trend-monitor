@@ -1,0 +1,46 @@
+# Secrets & local state — never committed
+.env
+.env.*
+!.env.example
+*creds*.sh
+class-endpoints.txt
+
+# Runtime / derived
+# B3 (2026-11-26, Fresh-Clone Review): the PREBUILT store is shipped so a
+# fresh clone runs immediately (D83). It is the seeded 74-venue corpus +
+# baseline evidence + 0 real captures. Deliberately tracked.
+# Portfolio copy: third-party key strings from captured venue pages are redacted.
+data/*
+!data/monitor.db
+!data/aliases.json
+corpus_seed/*.csv
+corpus_seed/raw/**
+corpus_seed/baseline_snapshots/
+# pinned corpus-build record IS tracked (see below)
+runtime/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+
+# Scratch
+screenshots/
+
+# Deprecated / stale workspace docs — kept locally, not tracked
+proposal_draft.*
+spec.md
+youtube_live_context_summary.*
+submission_draft.md
+build_notes_storage_tokens.md
+md2spec.py
+proposal_spec.json
+render_youtube_summary.py
+GroupD_proposal.pdf
+youtube_live_context_summary_spec.json
