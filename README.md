@@ -25,8 +25,8 @@ Work I led or authored on this project, checked against the repository history a
 - **App flowchart** — `docs/APP_FLOWCHART.md`: initial author and maintainer through revision 8 (December 1 checkpoint; the rev-7 "MVP capture build" PR was merged).
 - **Negative-test plan** — `docs/NEGATIVE_TESTS.md`: initial author.
 - **Live test captures and diagnostics** — capture records in `docs/diagnostics/` (for example the diag-1129-c capture record and generated report), plus the review-queue tombstone lists and diagnostics that feed forward curation. The "capture results and generated report" PR was merged; the "diagnostic captures: review-queue tombstones + capture diagnostics" PR is open.
-- **Code reviews on the capture-integrity PR** — approved (twice) and commented on the capture-integrity implementation PR, and commented on the earlier capture re-run PR.
-- **Capture crash fix** — authored PR #7 fixing a closed-store crash in the event log path.
+- **Capture crash fix:** authored PR #7, a fix for a closed-store crash in the event log (not merged; the capture-integrity rework replaced it).
+- **Code reviews on the capture-integrity PR:** approved twice and commented on the capture-integrity PR, and reviewed the Windows test-capture PR.
 - **Data-source and venue research:** researched candidate data sources (including Bluesky, Media Cloud, YouTube and the Wayback Machine) and built the early venue shortlist that the final 74-venue roster grew from.
 - **Slide deck:** built the team's final presentation deck (not included in this repository).
 
